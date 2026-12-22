@@ -111,7 +111,7 @@ enum Signal: Int, CaseIterable, Identifiable {
         case .optical: return "Short recordings of changes in reflected light. Each recording groups optical packets less than two seconds apart."
         case .workoutPulse: return "The ring’s last workout BPM, shown when the phone first received each changed reading. The measurement can be older."
         case .oxygen: return "Experimental overnight SpO₂ samples. The ring looks for sleep and a stable signal. These values can differ from Oura’s nightly average."
-        case .captures: return "Sensor records grouped by estimated ring time. A single record can contain multiple samples."
+        case .captures: return "Ring records grouped by estimated ring time. A single record can contain multiple samples."
         case .sessions: return "Markers for sensor activity, including automatic starts and stops."
         }
     }
