@@ -56,6 +56,19 @@ final class RingLink: NSObject, ObservableObject, CBCentralManagerDelegate, CBPe
     @Published private(set) var current: RingQuery?
     @Published private(set) var versions: RingVersions?
     @Published private(set) var canVerifySavedKey = false
+    // The enrolled ring declined its key, as it should after a reset.
+    @Published private(set) var canRegisterAgain = false
+    // Saved, because the app can relaunch while the ring is being reset.
+    private var pausedByRejection: Bool {
+        get { UserDefaults.standard.bool(forKey: "pollingPausedByRejection") }
+        set { UserDefaults.standard.set(newValue, forKey: "pollingPausedByRejection") }
+    }
+    // Changing Auto-sync clears the flag, so the user's own choice stands.
+    private func pauseAfterRejection() {
+        guard automatic else { return }
+        automatic = false
+        pausedByRejection = true
+    }
     private enum Intent { case status, verify, afterReset }
     private var intent: Intent = .status
     private let approvedRing = "RingScope.authenticatedHardware"
@@ -479,6 +492,7 @@ final class RingLink: NSObject, ObservableObject, CBCentralManagerDelegate, CBPe
     @Published var automatic = !UserDefaults.standard.bool(forKey: "pollingPaused") {
         didSet {
             UserDefaults.standard.set(!automatic, forKey: "pollingPaused")
+            pausedByRejection = false
             nextSync = nil
             if automatic { poll() } else { stopStreaming() }
         }
@@ -797,6 +811,7 @@ final class RingLink: NSObject, ObservableObject, CBCentralManagerDelegate, CBPe
         versions = nil
         lastCheckedRing = nil
         canVerifySavedKey = false
+        canRegisterAgain = false
         hasSavedKey = false
         page = HistoryPage(start: 0)
         pages = 0
@@ -1497,15 +1512,25 @@ final class RingLink: NSObject, ObservableObject, CBCentralManagerDelegate, CBPe
             }
             step = .idle
             sessionKey = nil
+            if pausedByRejection { automatic = true }
             results.removeValue(forKey: .battery)
             results.removeValue(forKey: .heart)
             phase = .reading
             queryNext()
         case (.registering, .registered(let status)), (.proving, .authenticated(let status)), (_, .denied(let status)):
-            if hasActiveRing && !inBackground { automatic = false }
+            if hasActiveRing && !inBackground { pauseAfterRejection() }
             let label = step == .registering ? "Registration" : "Authentication"
             note("\(label) declined • status \(status)")
-            finish("\(label) declined (status \(status)). The ring did not accept the key.")
+            // The hardware matched before the key was used. Offer the same
+            // explicit registration that a ring without a dashboard gets.
+            let ring = fingerprint
+            let resettable = hasActiveRing && !inBackground && intent == .verify
+            finish("\(label) declined (status \(status)). The ring did not accept the key." +
+                   (resettable ? " If you factory reset this ring, register the saved key again." : ""))
+            if resettable {
+                lastCheckedRing = ring
+                canRegisterAgain = ring != nil
+            }
         default: break
         }
     }
