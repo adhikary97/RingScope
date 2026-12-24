@@ -2,6 +2,9 @@
 
 RingScope reads an enrolled Oura Ring directly over Bluetooth and stores the history on the iPhone. It has no Oura login, cloud sync, HealthKit dependency or web server. [Cracked Oura](https://github.com/EIrno/Cracked-Oura) works with data exports. RingScope uses a separate SwiftUI and CoreBluetooth implementation.
 
+TestFlight: https://testflight.apple.com/join/a7JVr3jY
+Please read through README for troubleshooting. 
+
 ## Connect an Oura Ring 4
 
 We tested a Ring 4 running firmware 2.9.8 with a powered, buttonless charging dock and an iPhone running iOS 27.3. The owner had never paired this ring with the Oura app. We kept the original firmware and connected without an Oura account.
