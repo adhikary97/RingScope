@@ -1,0 +1,27 @@
+src/App.tsx:      const from = gaps.length ? Math.min(...gaps.map((g) => g.startRt)) : 0;
+src/activityRun.ts:    all.push(...gefunden);
+src/awhr.ts: * steht nur die Arithmetik drumherum. Kein `Math.min/max(...arr)` (Call-Stack).
+src/calories.ts: * dekodierten MET-Werte (aus 0x50), je Bin eine Minute. KEIN `Math.max(...arr)`
+src/computeAll.ts:        // maxOf statt Math.max(...spread): bis ~1.440 Tageswerte — Spread-Argumente
+src/coremlBridge.ts: * OHNE `String.fromCharCode(...spread)` und ohne btoa-Binärstring: Der Spread
+src/cumulativeStress.ts: * Kein `Math.min/max(...array)` (Call-Stack) — Schleifen.
+src/debugBridge.ts:      orig(...args);
+src/dhrv.ts: * Kein `Math.min/max(...arr)` (Call-Stack).
+src/ecoreActivityScore.ts: * iOS-15.0-tauglich: kein Spread über Arrays (kein `Math.min/max(...arr)`),
+src/ecoreSleepScore.ts: * iOS-15.0-tauglich: kein Spread über Arrays (kein `Math.min/max(...arr)`),
+src/ee.ts:    out.push(...colStats(col));
+src/ee.ts:  feat.push(...blockStats(inp.motion, 8));
+src/ee.ts:  feat.push(...blockStats(inp.stepMotion, 11));
+src/ee.ts:  if (withHr) feat.push(...colStats(inp.hrBpm));   // bpm-Spalte
+src/illnessRun.ts:  for (const kanal of series) flach.push(...kanal);
+src/ouraBuild.ts:      if (vals.length) { N.spo2.push(...vals); N.spo2Ts.push([mod, mean(vals)!]); }
+src/ouraDecodersExt.ts: * (Lib: `decode_ppg_event_bytes(...)` @0x2c09d0, State liegt in
+src/ouraInsights.ts:    const best = Math.max(...sleep), worst = Math.min(...sleep);
+src/stBaselines.ts: * Baselines. Kein `Math.min/max(...arr)` (Call-Stack).
+src/stress.ts: * Kein `Math.min/max(...array)` (Call-Stack) — Schleifen bzw. util.ts.
+src/stressRun.ts: * Kein `Math.min/max(...array)` (Call-Stack) — Schleifen / util.ts.
+src/util.ts: * `minOf`/`maxOf` ersetzen `Math.min(...arr)` / `Math.max(...arr)`. Der
+src/v2/dspV2.ts:export function linspaceInt(start, stop, num){ // torch.linspace(...).to(int64)
+src/v2/featuresV2.ts:  const bed=inp.bed.data; const bmin=Math.min(...bed), bmax=Math.max(...bed);
+src/v2/featuresV2.ts:  const bed=inp.bed.data; const bmin=Math.min(...bed), bmax=Math.max(...bed);
+src/whrRun.ts:      g.tripel.push(...t); g.letzter = zaehler;

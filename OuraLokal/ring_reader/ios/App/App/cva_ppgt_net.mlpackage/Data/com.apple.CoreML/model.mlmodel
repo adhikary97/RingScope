@@ -1,0 +1,9381 @@
+”
+
+pulses*	
+€ €R
+
+embeddings*	
+€ €¢Ş¢:
+,com.github.apple.coremltools.conversion_date
+2020-01-01¢+
+$com.github.apple.coremltools.version9.0¢:
++com.github.apple.coremltools.source_dialectTorchScript¢3
+#com.github.apple.coremltools.sourcetorch==2.5.1²Ç¾Ù¼
+mainÏ¼
+
+pulses
+
+
+€CoreML6£¼
+CoreML6–¼
+embeddingsw
+const
+var_6
+
+€*:
+val3
+
+€*"
+@model_path/weights/weight.bin@*
+name
+
+
+"
+op_6†
+const
+var_7
+
+€
+€*B
+val;
+
+€
+€*#
+@model_path/weights/weight.bin€*
+name
+
+
+"
+op_7‡
+const
+var_8
+
+€
+€*C
+val<
+
+€
+€*$
+@model_path/weights/weight.binÀ…*
+name
+
+
+"
+op_8y
+const
+var_9
+
+€*<
+val5
+
+€*$
+@model_path/weights/weight.bin€†*
+name
+
+
+"
+op_9‰
+const
+var_10
+
+€
+€*C
+val<
+
+€
+€*$
+@model_path/weights/weight.binÀŠ*
+name
+
+	"
+op_10‰
+const
+var_11
+
+€
+€*C
+val<
+
+€
+€*$
+@model_path/weights/weight.bin€‹ *
+name
+
+	"
+op_11{
+const
+var_16
+
+€*<
+val5
+
+€*$
+@model_path/weights/weight.binÀ‹0*
+name
+
+	"
+op_16‰
+const
+var_17
+
+€
+€*C
+val<
+
+€
+€*$
+@model_path/weights/weight.bin€0*
+name
+
+	"
+op_17‰
+const
+var_18
+
+€
+€*C
+val<
+
+€
+€*$
+@model_path/weights/weight.binÀ<*
+name
+
+	"
+op_18{
+const
+var_19
+
+€*<
+val5
+
+€*$
+@model_path/weights/weight.bin€‘@*
+name
+
+	"
+op_19‰
+const
+var_20
+
+€
+€*C
+val<
+
+€
+€*$
+@model_path/weights/weight.binÀ•@*
+name
+
+	"
+op_20‰
+const
+var_21
+
+€
+€*C
+val<
+
+€
+€*$
+@model_path/weights/weight.bin€–P*
+name
+
+	"
+op_21{
+const
+var_26
+
+€*<
+val5
+
+€*$
+@model_path/weights/weight.binÀ–`*
+name
+
+	"
+op_26‰
+const
+var_27
+
+€
+€*C
+val<
+
+€
+€*$
+@model_path/weights/weight.bin€›`*
+name
+
+	"
+op_27‰
+const
+var_28
+
+€
+€*C
+val<
+
+€
+€*$
+@model_path/weights/weight.binÀ›l*
+name
+
+	"
+op_28{
+const
+var_29
+
+€*<
+val5
+
+€*$
+@model_path/weights/weight.bin€œp*
+name
+
+	"
+op_29‰
+const
+var_30
+
+€
+€*C
+val<
+
+€
+€*$
+@model_path/weights/weight.binÀ p*
+name
+
+	"
+op_30Š
+const
+var_31
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.bin€¡€*
+name
+
+	"
+op_31|
+const
+var_36
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.binÀ¡*
+name
+
+	"
+op_36Š
+const
+var_37
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.bin€¦*
+name
+
+	"
+op_37Š
+const
+var_38
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.binÀ¦œ*
+name
+
+	"
+op_38|
+const
+var_39
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.bin€§ *
+name
+
+	"
+op_39Š
+const
+var_40
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.binÀ« *
+name
+
+	"
+op_40Š
+const
+var_41
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.bin€¬°*
+name
+
+	"
+op_41|
+const
+var_46
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.binÀ¬À*
+name
+
+	"
+op_46Š
+const
+var_47
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.bin€±À*
+name
+
+	"
+op_47Š
+const
+var_48
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.binÀ±Ì*
+name
+
+	"
+op_48|
+const
+var_49
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.bin€²Ğ*
+name
+
+	"
+op_49Š
+const
+var_50
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.binÀ¶Ğ*
+name
+
+	"
+op_50Š
+const
+var_51
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.bin€·à*
+name
+
+	"
+op_51|
+const
+var_56
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.binÀ·ğ*
+name
+
+	"
+op_56Š
+const
+var_57
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.bin€¼ğ*
+name
+
+	"
+op_57Š
+const
+var_58
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.binÀ¼ü*
+name
+
+	"
+op_58|
+const
+var_59
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.bin€½€*
+name
+
+	"
+op_59Š
+const
+var_60
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.binÀÁ€*
+name
+
+	"
+op_60Š
+const
+var_61
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.bin€Â*
+name
+
+	"
+op_61|
+const
+var_66
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.binÀÂ *
+name
+
+	"
+op_66Š
+const
+var_67
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.bin€Ç *
+name
+
+	"
+op_67Š
+const
+var_68
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.binÀÇ¬*
+name
+
+	"
+op_68|
+const
+var_69
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.bin€È°*
+name
+
+	"
+op_69Š
+const
+var_70
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.binÀÌ°*
+name
+
+	"
+op_70Š
+const
+var_71
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.bin€ÍÀ*
+name
+
+	"
+op_71|
+const
+var_77
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.binÀÍĞ*
+name
+
+	"
+op_77O
+const
+var_79
+*
+val
+
+
+
+
+¬Å'7*
+name
+
+	"
+op_79Š
+const
+var_80
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.bin€ÒĞ*
+name
+
+	"
+op_80Š
+const
+var_84
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.binÀÒÜ*
+name
+
+	"
+op_84|
+const
+var_85
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.bin€Óà*
+name
+
+	"
+op_85Š
+const
+var_86
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.binÀ×à*
+name
+
+	"
+op_86Š
+const
+var_87
+
+€
+€*D
+val=
+
+€
+€*%
+@model_path/weights/weight.bin€Øğ*
+name
+
+	"
+op_87”
+const#
+var_100
+
+@
+
+*H
+valA
+
+@
+
+*%
+@model_path/weights/weight.binÀØ€*
+name
+
+
+"
+op_100|
+const
+var_101
+
+
+@*<
+val5
+
+
+@*%
+@model_path/weights/weight.bin€ï€*
+name
+
+
+"
+op_101–
+const$
+var_103
+
+€
+
+	*I
+valB
+
+€
+
+	*%
+@model_path/weights/weight.binÀñ€*
+name
+
+
+"
+op_103~
+const
+var_104
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.bin€–*
+name
+
+
+"
+op_104–
+const$
+var_106
+
+€
+
+*I
+valB
+
+€
+
+*%
+@model_path/weights/weight.binÀš*
+name
+
+
+"
+op_106~
+const
+var_107
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.bin€·*
+name
+
+
+"
+op_107–
+const$
+var_108
+
+€
+
+*I
+valB
+
+€
+
+*%
+@model_path/weights/weight.binÀ»*
+name
+
+
+"
+op_108~
+const
+var_109
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.bin€Ğ*
+name
+
+
+"
+op_109–
+const$
+var_110
+
+€
+
+*I
+valB
+
+€
+
+*%
+@model_path/weights/weight.binÀÔ*
+name
+
+
+"
+op_110~
+const
+var_111
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.bin€é*
+name
+
+
+"
+op_111–
+const$
+var_112
+
+€
+
+*I
+valB
+
+€
+
+*%
+@model_path/weights/weight.binÀí*
+name
+
+
+"
+op_112~
+const
+var_113
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.bin€ú*
+name
+
+
+"
+op_113—
+const$
+self_pe
+
+
+@
+€*I
+valB
+
+
+@
+€*%
+@model_path/weights/weight.binÀş*
+name
+
+"	
+self_pee
+const
+
+x_1_axes_0
+
+
+*
+val
+
+
+
+
+* 
+name
+
+"
+
+x_1_axes_0s
+expand_dims
+x
+
+
+pulses
+axes
+
+
+x_1_axes_0 
+x_1
+
+
+
+€*
+name
+	
+"
+x_1ª
+const.
+var_1215_fused_mul
+
+@
+
+*H
+valA
+
+@
+
+*%
+@model_path/weights/weight.bin€ÿƒ*'
+name
+
+"
+op_1215_fused_mul’
+const"
+var_1221_fused_add
+
+
+@*<
+val5
+
+
+@*%
+@model_path/weights/weight.binÀ„*'
+name
+
+"
+op_1221_fused_addb
+const
+x_3_pad_type_0
+*
+val
+
+
+"
+custom*$
+name
+
+"
+x_3_pad_type_0d
+const
+	x_3_pad_0
+
+
+*
+val
+
+
+
+
+*
+name
+
+"
+	x_3_pad_0k
+const
+x_3_strides_0
+
+
+*
+val
+
+
+
+
+*#
+name
+
+"
+x_3_strides_0o
+const
+x_3_dilations_0
+
+
+*
+val
+
+
+
+
+*%
+name
+
+"
+x_3_dilations_0Y
+const
+x_3_groups_0
+*
+val
+
+
+*"
+name
+
+"
+x_3_groups_0¥
+conv
+pad
+
+	x_3_pad_0
+groups
+
+x_3_groups_0
+strides
+
+x_3_strides_0 
+	dilations
+
+x_3_dilations_0
+x
+
+x_1
+pad_type
+
+x_3_pad_type_0 
+weight
+
+var_1215_fused_mul
+bias
+
+var_1221_fused_add 
+x_3
+
+
+@
+€*
+name
+	
+"
+x_3Y
+const
+
+x_7_mode_0
+*
+val
+
+	"
+EXACT* 
+name
+
+"
+
+x_7_mode_0i
+gelu
+mode
+
+
+x_7_mode_0
+x
+
+x_3 
+x_7
+
+
+@
+€*
+name
+	
+"
+x_7b
+const
+x_9_pad_type_0
+*
+val
+
+
+"
+custom*$
+name
+
+"
+x_9_pad_type_0d
+const
+	x_9_pad_0
+
+
+*
+val
+
+
+
+
+*
+name
+
+"
+	x_9_pad_0k
+const
+x_9_strides_0
+
+
+*
+val
+
+
+
+
+*#
+name
+
+"
+x_9_strides_0Y
+const
+x_9_groups_0
+*
+val
+
+
+@*"
+name
+
+"
+x_9_groups_0o
+const
+x_9_dilations_0
+
+
+*
+val
+
+
+
+
+*%
+name
+
+"
+x_9_dilations_0
+conv
+pad
+
+	x_9_pad_0
+groups
+
+x_9_groups_0
+strides
+
+x_9_strides_0 
+	dilations
+
+x_9_dilations_0
+x
+
+x_7
+pad_type
+
+x_9_pad_type_0
+weight
+	
+var_100
+bias
+	
+var_101 
+x_9
+
+
+@
+€*
+name
+	
+"
+x_9¬
+const/
+var_1227_fused_mul
+
+€
+@
+*I
+valB
+
+€
+@
+*%
+@model_path/weights/weight.bin€ „*'
+name
+
+"
+op_1227_fused_mul”
+const#
+var_1233_fused_add
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.binÀ †*'
+name
+
+"
+op_1233_fused_addc
+const
+x_11_pad_type_0
+*
+val
+
+	"
+valid*%
+name
+
+"
+x_11_pad_type_0m
+const
+x_11_strides_0
+
+
+*
+val
+
+
+
+
+*$
+name
+
+"
+x_11_strides_0f
+const
+
+x_11_pad_0
+
+
+*
+val
+
+
+
+
+  * 
+name
+
+"
+
+x_11_pad_0q
+const 
+x_11_dilations_0
+
+
+*
+val
+
+
+
+
+*&
+name
+
+"
+x_11_dilations_0[
+const
+x_11_groups_0
+*
+val
+
+
+*#
+name
+
+"
+x_11_groups_0­
+conv
+pad
+
+
+x_11_pad_0
+groups
+
+x_11_groups_0
+strides
+
+x_11_strides_0!
+	dilations
+
+x_11_dilations_0
+x
+
+x_9
+pad_type
+
+x_11_pad_type_0 
+weight
+
+var_1227_fused_mul
+bias
+
+var_1233_fused_add"
+x_11
+
+
+€
+€*
+name
+
+
+"
+x_11[
+const
+x_15_mode_0
+*
+val
+
+	"
+EXACT*!
+name
+
+"
+x_15_mode_0n
+gelu
+mode
+
+x_15_mode_0
+x
+
+x_11"
+x_15
+
+
+€
+€*
+name
+
+
+"
+x_15d
+const
+x_17_pad_type_0
+*
+val
+
+
+"
+custom*%
+name
+
+"
+x_17_pad_type_0f
+const
+
+x_17_pad_0
+
+
+*
+val
+
+
+
+
+* 
+name
+
+"
+
+x_17_pad_0m
+const
+x_17_strides_0
+
+
+*
+val
+
+
+
+
+*$
+name
+
+"
+x_17_strides_0\
+const
+x_17_groups_0
+*
+val
+
+
+€*#
+name
+
+"
+x_17_groups_0q
+const 
+x_17_dilations_0
+
+
+*
+val
+
+
+
+
+*&
+name
+
+"
+x_17_dilations_0˜
+conv
+pad
+
+
+x_17_pad_0
+groups
+
+x_17_groups_0
+strides
+
+x_17_strides_0!
+	dilations
+
+x_17_dilations_0
+x
+
+x_15
+pad_type
+
+x_17_pad_type_0
+weight
+	
+var_103
+bias
+	
+var_104"
+x_17
+
+
+€
+€*
+name
+
+
+"
+x_17®
+const0
+var_1239_fused_mul
+
+€
+€
+*J
+valC
+
+€
+€
+*%
+@model_path/weights/weight.bin€¥†*'
+name
+
+"
+op_1239_fused_mul”
+const#
+var_1245_fused_add
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.binÀ¥Š*'
+name
+
+"
+op_1245_fused_addc
+const
+x_19_pad_type_0
+*
+val
+
+	"
+valid*%
+name
+
+"
+x_19_pad_type_0m
+const
+x_19_strides_0
+
+
+*
+val
+
+
+
+
+*$
+name
+
+"
+x_19_strides_0f
+const
+
+x_19_pad_0
+
+
+*
+val
+
+
+
+
+  * 
+name
+
+"
+
+x_19_pad_0q
+const 
+x_19_dilations_0
+
+
+*
+val
+
+
+
+
+*&
+name
+
+"
+x_19_dilations_0[
+const
+x_19_groups_0
+*
+val
+
+
+*#
+name
+
+"
+x_19_groups_0®
+conv
+pad
+
+
+x_19_pad_0
+groups
+
+x_19_groups_0
+strides
+
+x_19_strides_0!
+	dilations
+
+x_19_dilations_0
+x
+
+x_17
+pad_type
+
+x_19_pad_type_0 
+weight
+
+var_1239_fused_mul
+bias
+
+var_1245_fused_add"
+x_19
+
+
+€
+€*
+name
+
+
+"
+x_19[
+const
+x_23_mode_0
+*
+val
+
+	"
+EXACT*!
+name
+
+"
+x_23_mode_0n
+gelu
+mode
+
+x_23_mode_0
+x
+
+x_19"
+x_23
+
+
+€
+€*
+name
+
+
+"
+x_23d
+const
+x_25_pad_type_0
+*
+val
+
+
+"
+custom*%
+name
+
+"
+x_25_pad_type_0f
+const
+
+x_25_pad_0
+
+
+*
+val
+
+
+
+
+* 
+name
+
+"
+
+x_25_pad_0m
+const
+x_25_strides_0
+
+
+*
+val
+
+
+
+
+*$
+name
+
+"
+x_25_strides_0\
+const
+x_25_groups_0
+*
+val
+
+
+€*#
+name
+
+"
+x_25_groups_0q
+const 
+x_25_dilations_0
+
+
+*
+val
+
+
+
+
+*&
+name
+
+"
+x_25_dilations_0—
+conv
+pad
+
+
+x_25_pad_0
+groups
+
+x_25_groups_0
+strides
+
+x_25_strides_0!
+	dilations
+
+x_25_dilations_0
+x
+
+x_23
+pad_type
+
+x_25_pad_type_0
+weight
+	
+var_106
+bias
+	
+var_107!
+x_25
+
+
+€
+@*
+name
+
+
+"
+x_25®
+const0
+var_1251_fused_mul
+
+€
+€
+*J
+valC
+
+€
+€
+*%
+@model_path/weights/weight.bin€ªŠ*'
+name
+
+"
+op_1251_fused_mul”
+const#
+var_1257_fused_add
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.binÀª*'
+name
+
+"
+op_1257_fused_addc
+const
+x_27_pad_type_0
+*
+val
+
+	"
+valid*%
+name
+
+"
+x_27_pad_type_0m
+const
+x_27_strides_0
+
+
+*
+val
+
+
+
+
+*$
+name
+
+"
+x_27_strides_0f
+const
+
+x_27_pad_0
+
+
+*
+val
+
+
+
+
+  * 
+name
+
+"
+
+x_27_pad_0q
+const 
+x_27_dilations_0
+
+
+*
+val
+
+
+
+
+*&
+name
+
+"
+x_27_dilations_0[
+const
+x_27_groups_0
+*
+val
+
+
+*#
+name
+
+"
+x_27_groups_0­
+conv
+pad
+
+
+x_27_pad_0
+groups
+
+x_27_groups_0
+strides
+
+x_27_strides_0!
+	dilations
+
+x_27_dilations_0
+x
+
+x_25
+pad_type
+
+x_27_pad_type_0 
+weight
+
+var_1251_fused_mul
+bias
+
+var_1257_fused_add!
+x_27
+
+
+€
+@*
+name
+
+
+"
+x_27[
+const
+x_31_mode_0
+*
+val
+
+	"
+EXACT*!
+name
+
+"
+x_31_mode_0m
+gelu
+mode
+
+x_31_mode_0
+x
+
+x_27!
+x_31
+
+
+€
+@*
+name
+
+
+"
+x_31d
+const
+x_33_pad_type_0
+*
+val
+
+
+"
+custom*%
+name
+
+"
+x_33_pad_type_0f
+const
+
+x_33_pad_0
+
+
+*
+val
+
+
+
+
+* 
+name
+
+"
+
+x_33_pad_0\
+const
+x_33_groups_0
+*
+val
+
+
+€*#
+name
+
+"
+x_33_groups_0m
+const
+x_33_strides_0
+
+
+*
+val
+
+
+
+
+*$
+name
+
+"
+x_33_strides_0q
+const 
+x_33_dilations_0
+
+
+*
+val
+
+
+
+
+*&
+name
+
+"
+x_33_dilations_0—
+conv
+pad
+
+
+x_33_pad_0
+groups
+
+x_33_groups_0
+strides
+
+x_33_strides_0!
+	dilations
+
+x_33_dilations_0
+x
+
+x_31
+pad_type
+
+x_33_pad_type_0
+weight
+	
+var_108
+bias
+	
+var_109!
+x_33
+
+
+€
+@*
+name
+
+
+"
+x_33®
+const0
+var_1263_fused_mul
+
+€
+€
+*J
+valC
+
+€
+€
+*%
+@model_path/weights/weight.bin€¯*'
+name
+
+"
+op_1263_fused_mul”
+const#
+var_1269_fused_add
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.binÀ¯’*'
+name
+
+"
+op_1269_fused_addc
+const
+x_35_pad_type_0
+*
+val
+
+	"
+valid*%
+name
+
+"
+x_35_pad_type_0m
+const
+x_35_strides_0
+
+
+*
+val
+
+
+
+
+*$
+name
+
+"
+x_35_strides_0f
+const
+
+x_35_pad_0
+
+
+*
+val
+
+
+
+
+  * 
+name
+
+"
+
+x_35_pad_0q
+const 
+x_35_dilations_0
+
+
+*
+val
+
+
+
+
+*&
+name
+
+"
+x_35_dilations_0[
+const
+x_35_groups_0
+*
+val
+
+
+*#
+name
+
+"
+x_35_groups_0­
+conv
+pad
+
+
+x_35_pad_0
+groups
+
+x_35_groups_0
+strides
+
+x_35_strides_0!
+	dilations
+
+x_35_dilations_0
+x
+
+x_33
+pad_type
+
+x_35_pad_type_0 
+weight
+
+var_1263_fused_mul
+bias
+
+var_1269_fused_add!
+x_35
+
+
+€
+@*
+name
+
+
+"
+x_35[
+const
+x_39_mode_0
+*
+val
+
+	"
+EXACT*!
+name
+
+"
+x_39_mode_0m
+gelu
+mode
+
+x_39_mode_0
+x
+
+x_35!
+x_39
+
+
+€
+@*
+name
+
+
+"
+x_39d
+const
+x_41_pad_type_0
+*
+val
+
+
+"
+custom*%
+name
+
+"
+x_41_pad_type_0f
+const
+
+x_41_pad_0
+
+
+*
+val
+
+
+
+
+* 
+name
+
+"
+
+x_41_pad_0\
+const
+x_41_groups_0
+*
+val
+
+
+€*#
+name
+
+"
+x_41_groups_0m
+const
+x_41_strides_0
+
+
+*
+val
+
+
+
+
+*$
+name
+
+"
+x_41_strides_0q
+const 
+x_41_dilations_0
+
+
+*
+val
+
+
+
+
+*&
+name
+
+"
+x_41_dilations_0—
+conv
+pad
+
+
+x_41_pad_0
+groups
+
+x_41_groups_0
+strides
+
+x_41_strides_0!
+	dilations
+
+x_41_dilations_0
+x
+
+x_39
+pad_type
+
+x_41_pad_type_0
+weight
+	
+var_110
+bias
+	
+var_111!
+x_41
+
+
+€
+@*
+name
+
+
+"
+x_41®
+const0
+var_1275_fused_mul
+
+€
+€
+*J
+valC
+
+€
+€
+*%
+@model_path/weights/weight.bin€´’*'
+name
+
+"
+op_1275_fused_mul”
+const#
+var_1281_fused_add
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.binÀ´–*'
+name
+
+"
+op_1281_fused_addc
+const
+x_43_pad_type_0
+*
+val
+
+	"
+valid*%
+name
+
+"
+x_43_pad_type_0m
+const
+x_43_strides_0
+
+
+*
+val
+
+
+
+
+*$
+name
+
+"
+x_43_strides_0f
+const
+
+x_43_pad_0
+
+
+*
+val
+
+
+
+
+  * 
+name
+
+"
+
+x_43_pad_0q
+const 
+x_43_dilations_0
+
+
+*
+val
+
+
+
+
+*&
+name
+
+"
+x_43_dilations_0[
+const
+x_43_groups_0
+*
+val
+
+
+*#
+name
+
+"
+x_43_groups_0­
+conv
+pad
+
+
+x_43_pad_0
+groups
+
+x_43_groups_0
+strides
+
+x_43_strides_0!
+	dilations
+
+x_43_dilations_0
+x
+
+x_41
+pad_type
+
+x_43_pad_type_0 
+weight
+
+var_1275_fused_mul
+bias
+
+var_1281_fused_add!
+x_43
+
+
+€
+@*
+name
+
+
+"
+x_43[
+const
+x_47_mode_0
+*
+val
+
+	"
+EXACT*!
+name
+
+"
+x_47_mode_0m
+gelu
+mode
+
+x_47_mode_0
+x
+
+x_43!
+x_47
+
+
+€
+@*
+name
+
+
+"
+x_47d
+const
+x_49_pad_type_0
+*
+val
+
+
+"
+custom*%
+name
+
+"
+x_49_pad_type_0f
+const
+
+x_49_pad_0
+
+
+*
+val
+
+
+
+
+* 
+name
+
+"
+
+x_49_pad_0\
+const
+x_49_groups_0
+*
+val
+
+
+€*#
+name
+
+"
+x_49_groups_0m
+const
+x_49_strides_0
+
+
+*
+val
+
+
+
+
+*$
+name
+
+"
+x_49_strides_0q
+const 
+x_49_dilations_0
+
+
+*
+val
+
+
+
+
+*&
+name
+
+"
+x_49_dilations_0—
+conv
+pad
+
+
+x_49_pad_0
+groups
+
+x_49_groups_0
+strides
+
+x_49_strides_0!
+	dilations
+
+x_49_dilations_0
+x
+
+x_47
+pad_type
+
+x_49_pad_type_0
+weight
+	
+var_112
+bias
+	
+var_113!
+x_49
+
+
+€
+@*
+name
+
+
+"
+x_49®
+const0
+var_1287_fused_mul
+
+€
+€
+*J
+valC
+
+€
+€
+*%
+@model_path/weights/weight.bin€¹–*'
+name
+
+"
+op_1287_fused_mul”
+const#
+var_1293_fused_add
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.binÀ¹š*'
+name
+
+"
+op_1293_fused_addc
+const
+x_51_pad_type_0
+*
+val
+
+	"
+valid*%
+name
+
+"
+x_51_pad_type_0m
+const
+x_51_strides_0
+
+
+*
+val
+
+
+
+
+*$
+name
+
+"
+x_51_strides_0f
+const
+
+x_51_pad_0
+
+
+*
+val
+
+
+
+
+  * 
+name
+
+"
+
+x_51_pad_0q
+const 
+x_51_dilations_0
+
+
+*
+val
+
+
+
+
+*&
+name
+
+"
+x_51_dilations_0[
+const
+x_51_groups_0
+*
+val
+
+
+*#
+name
+
+"
+x_51_groups_0­
+conv
+pad
+
+
+x_51_pad_0
+groups
+
+x_51_groups_0
+strides
+
+x_51_strides_0!
+	dilations
+
+x_51_dilations_0
+x
+
+x_49
+pad_type
+
+x_51_pad_type_0 
+weight
+
+var_1287_fused_mul
+bias
+
+var_1293_fused_add!
+x_51
+
+
+€
+@*
+name
+
+
+"
+x_51[
+const
+x_55_mode_0
+*
+val
+
+	"
+EXACT*!
+name
+
+"
+x_55_mode_0m
+gelu
+mode
+
+x_55_mode_0
+x
+
+x_51!
+x_55
+
+
+€
+@*
+name
+
+
+"
+x_55i
+const
+x_57_perm_0
+
+
+* 
+val
+
+
+	
+
+ *!
+name
+
+"
+x_57_perm_0z
+	transpose
+perm
+
+x_57_perm_0
+x
+
+x_55!
+x_57
+
+
+@
+€*"
+name
+
+"
+transpose_80k
+add
+y
+	
+self_pe
+x
+
+x_57$
+input_1
+
+
+@
+€*
+name
+
+"	
+input_1n
+const
+
+a_1_axes_0
+
+
+*'
+val 
+
+
+
+
+
+ÿÿÿÿÿÿÿÿÿ* 
+name
+
+"
+
+a_1_axes_0Ÿ
+
+layer_norm
+gamma
+
+
+var_77
+epsilon
+
+
+var_79
+x
+	
+input_1
+axes
+
+
+a_1_axes_0 
+a_1
+
+
+@
+€*
+name
+	
+"
+a_1
+const 
+linear_0_bias_0
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.bin€¾š*%
+name
+
+"
+linear_0_bias_0
+linear
+bias
+
+linear_0_bias_0
+weight
+
+
+var_80
+x
+
+a_1"
+qkv_1
+
+
+@
+€*
+name
+
+"
+
+linear_0b
+const
+tile_0
+
+
+*#
+val
+
+
+
+
+
+€€€*
+name
+
+
+"
+tile_0\
+const
+var_157_axis_0
+*
+val
+
+
+*#
+name
+
+"
+op_157_axis_0ä
+split
+split_sizes
+
+
+tile_0
+axis
+
+var_157_axis_0
+x	
+
+qkv_1&
+	var_157_0
+
+
+@
+€&
+	var_157_1
+
+
+@
+€&
+	var_157_2
+
+
+@
+€*
+name
+
+
+"
+op_157a
+const
+var_161
+
+
+*!
+val
+
+
+
+
+
+@*
+name
+
+
+"
+op_161|
+reshape
+shape
+	
+var_161
+x
+
+	var_157_0)
+var_162
+
+
+@
+
+*
+name
+
+
+"
+op_162|
+reshape
+shape
+	
+var_161
+x
+
+	var_157_1)
+var_164
+
+
+@
+
+*
+name
+
+
+"
+op_164|
+reshape
+shape
+	
+var_161
+x
+
+	var_157_2)
+var_166
+
+
+@
+
+*
+name
+
+
+"
+op_166h
+const
+
+v_3_perm_0
+
+
+*!
+val
+
+
+
+
+
+ * 
+name
+
+"
+
+v_3_perm_0V
+const
+	mul_2_y_0
+*
+val
+
+
+
+
+  €>*
+name
+
+"
+	mul_2_y_0q
+mul
+y
+
+	mul_2_y_0
+x
+	
+var_162'
+mul_2
+
+
+@
+
+*
+name
+
+	"
+mul_2m
+const
+matmul_0_transpose_y_0
+*
+val
+
+
+*,
+name$
+
+"
+matmul_0_transpose_y_0m
+const
+matmul_0_transpose_x_0
+*
+val
+
+
+ *,
+name$
+
+"
+matmul_0_transpose_x_0Œ
+const#
+transpose_32_perm_0
+
+
+*3
+val,
+
+
+
+
+ ıÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ*)
+name!
+
+"
+transpose_32_perm_0Œ
+const#
+transpose_33_perm_0
+
+
+*3
+val,
+
+
+
+
+ ıÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ*)
+name!
+
+"
+transpose_33_perm_0’
+	transpose
+perm
+
+transpose_33_perm_0
+x
+	
+var_164.
+transpose_33
+
+
+
+@
+*"
+name
+
+"
+transpose_77
+	transpose
+perm
+
+transpose_32_perm_0
+x	
+
+mul_2.
+transpose_32
+
+
+
+@
+*"
+name
+
+"
+transpose_78Ø
+matmul)
+transpose_y
+
+matmul_0_transpose_y_0
+y
+
+transpose_33)
+transpose_x
+
+matmul_0_transpose_x_0
+x
+
+transpose_32*
+matmul_0
+
+
+
+@
+@*
+name
+
+"
+
+matmul_0j
+const
+softmax_0_axis_0
+*
+val
+
+
+
+ÿÿÿÿÿÿÿÿÿ*&
+name
+
+"
+softmax_0_axis_0ˆ
+softmax
+axis
+
+softmax_0_axis_0
+x
+
+
+matmul_0+
+	softmax_0
+
+
+
+@
+@*
+name
+
+"
+	softmax_0e
+const
+y_15_transpose_x_0
+*
+val
+
+
+ *(
+name 
+
+"
+y_15_transpose_x_0e
+const
+y_15_transpose_y_0
+*
+val
+
+
+ *(
+name 
+
+"
+y_15_transpose_y_0€
+	transpose
+perm
+
+
+v_3_perm_0
+x
+	
+var_166%
+v_3
+
+
+
+@
+*"
+name
+
+"
+transpose_79¼
+matmul%
+transpose_y
+
+y_15_transpose_y_0
+y
+
+v_3%
+transpose_x
+
+y_15_transpose_x_0
+x
+
+	softmax_0&
+y_15
+
+
+
+@
+*
+name
+
+
+"
+y_15o
+const
+var_169_perm_0
+
+
+*!
+val
+
+
+
+
+
+ *#
+name
+
+"
+op_169_perm_0a
+const
+var_171
+
+
+*!
+val
+
+
+
+
+
+@€*
+name
+
+
+"
+op_171…
+	transpose
+perm
+
+var_169_perm_0
+x
+
+y_15)
+var_169
+
+
+@
+
+*"
+name
+
+"
+transpose_76p
+reshape
+shape
+	
+var_171
+x
+	
+var_169!
+y_17
+
+
+@
+€*
+name
+
+
+"
+y_17
+const 
+linear_1_bias_0
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.binÀÊš*%
+name
+
+"
+linear_1_bias_0
+linear
+bias
+
+linear_1_bias_0
+weight
+
+
+var_84
+x
+
+y_17!
+y_19
+
+
+@
+€*
+name
+
+"
+
+linear_1™
+const%
+const_32
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.bin€Ïš*
+name
+
+"
+
+const_32k
+sub
+y
+
+
+const_32
+x
+
+y_19$
+var_175
+
+
+@
+€*
+name
+
+
+"
+op_175™
+const%
+const_33
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.binÀÓš*
+name
+
+"
+
+const_33{
+mul
+y
+
+
+const_33
+x
+	
+var_175*
+_inversed_176
+
+
+@
+€*#
+name
+
+"
+_inversed_176t
+add
+y
+
+_inversed_176
+x
+	
+input_1$
+input_3
+
+
+@
+€*
+name
+
+"	
+input_3n
+const
+
+z_1_axes_0
+
+
+*'
+val 
+
+
+
+
+
+ÿÿÿÿÿÿÿÿÿ* 
+name
+
+"
+
+z_1_axes_0Ÿ
+
+layer_norm
+gamma
+
+
+var_85
+epsilon
+
+
+var_79
+x
+	
+input_3
+axes
+
+
+z_1_axes_0 
+z_1
+
+
+@
+€*
+name
+	
+"
+z_1
+const 
+linear_2_bias_0
+
+€*=
+val6
+
+€*%
+@model_path/weights/weight.bin€Øš*%
+name
+
+"
+linear_2_bias_0‹
+linear
+bias
+
+linear_2_bias_0
+weight
+
+
+var_86
+x
+
+z_1 
+z_3
+
+
+@
+€*
+name
+
+"
+
+linear_2Y
+const
+
+z_5_mode_0
+*
+val
+
+	"
+EXACT* 
+name
+
+"
+
+z_5_mode_0i
+gelu
+mode
+
+
+z_5_mode_0
+x
+
+z_3 
+z_5
+
+
+@
+€*
+name
+	
+"
+z_5™
+const%
+const_34
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.binÀèš*
+name
+
+"
+
+const_34j
+sub
+y
+
+
+const_34
+x
+
+z_5$
+var_183
+
+
+@
+€*
+name
+
+
+"
+op_183™
+const%
+const_35
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.bin€ùš*
+name
+
+"
+
+const_35{
+mul
+y
+
+
+const_35
+x
+	
+var_183*
+_inversed_184
+
+
+@
+€*#
+name
+
+"
+_inversed_184•
+linear
+bias
+
+linear_1_bias_0
+weight
+
+
+var_87
+x
+
+_inversed_184 
+z_9
+
+
+@
+€*
+name
+
+"
+
+linear_3j
+add
+y
+
+z_9
+x
+	
+input_3$
+input_5
+
+
+@
+€*
+name
+
+"	
+input_5n
+const
+
+a_3_axes_0
+
+
+*'
+val 
+
+
+
+
+
+ÿÿÿÿÿÿÿÿÿ* 
+name
+
+"
+
+a_3_axes_0Ÿ
+
+layer_norm
+gamma
+
+
+var_66
+epsilon
+
+
+var_79
+x
+	
+input_5
+axes
+
+
+a_3_axes_0 
+a_3
+
+
+@
+€*
+name
+	
+"
+a_3
+linear
+bias
+
+linear_0_bias_0
+weight
+
+
+var_67
+x
+
+a_3"
+qkv_3
+
+
+@
+€*
+name
+
+"
+
+linear_4b
+const
+tile_1
+
+
+*#
+val
+
+
+
+
+
+€€€*
+name
+
+
+"
+tile_1\
+const
+var_192_axis_0
+*
+val
+
+
+*#
+name
+
+"
+op_192_axis_0ä
+split
+split_sizes
+
+
+tile_1
+axis
+
+var_192_axis_0
+x	
+
+qkv_3&
+	var_192_0
+
+
+@
+€&
+	var_192_1
+
+
+@
+€&
+	var_192_2
+
+
+@
+€*
+name
+
+
+"
+op_192a
+const
+var_196
+
+
+*!
+val
+
+
+
+
+
+@*
+name
+
+
+"
+op_196|
+reshape
+shape
+	
+var_196
+x
+
+	var_192_0)
+var_197
+
+
+@
+
+*
+name
+
+
+"
+op_197|
+reshape
+shape
+	
+var_196
+x
+
+	var_192_1)
+var_199
+
+
+@
+
+*
+name
+
+
+"
+op_199|
+reshape
+shape
+	
+var_196
+x
+
+	var_192_2)
+var_201
+
+
+@
+
+*
+name
+
+
+"
+op_201h
+const
+
+v_7_perm_0
+
+
+*!
+val
+
+
+
+
+
+ * 
+name
+
+"
+
+v_7_perm_0V
+const
+	mul_5_y_0
+*
+val
+
+
+
+
+  €>*
+name
+
+"
+	mul_5_y_0q
+mul
+y
+
+	mul_5_y_0
+x
+	
+var_197'
+mul_5
+
+
+@
+
+*
+name
+
+	"
+mul_5m
+const
+matmul_1_transpose_y_0
+*
+val
+
+
+*,
+name$
+
+"
+matmul_1_transpose_y_0m
+const
+matmul_1_transpose_x_0
+*
+val
+
+
+ *,
+name$
+
+"
+matmul_1_transpose_x_0Œ
+const#
+transpose_34_perm_0
+
+
+*3
+val,
+
+
+
+
+ ıÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ*)
+name!
+
+"
+transpose_34_perm_0Œ
+const#
+transpose_35_perm_0
+
+
+*3
+val,
+
+
+
+
+ ıÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ*)
+name!
+
+"
+transpose_35_perm_0’
+	transpose
+perm
+
+transpose_35_perm_0
+x
+	
+var_199.
+transpose_35
+
+
+
+@
+*"
+name
+
+"
+transpose_73
+	transpose
+perm
+
+transpose_34_perm_0
+x	
+
+mul_5.
+transpose_34
+
+
+
+@
+*"
+name
+
+"
+transpose_74Ø
+matmul)
+transpose_y
+
+matmul_1_transpose_y_0
+y
+
+transpose_35)
+transpose_x
+
+matmul_1_transpose_x_0
+x
+
+transpose_34*
+matmul_1
+
+
+
+@
+@*
+name
+
+"
+
+matmul_1j
+const
+softmax_1_axis_0
+*
+val
+
+
+
+ÿÿÿÿÿÿÿÿÿ*&
+name
+
+"
+softmax_1_axis_0ˆ
+softmax
+axis
+
+softmax_1_axis_0
+x
+
+
+matmul_1+
+	softmax_1
+
+
+
+@
+@*
+name
+
+"
+	softmax_1e
+const
+y_23_transpose_x_0
+*
+val
+
+
+ *(
+name 
+
+"
+y_23_transpose_x_0e
+const
+y_23_transpose_y_0
+*
+val
+
+
+ *(
+name 
+
+"
+y_23_transpose_y_0€
+	transpose
+perm
+
+
+v_7_perm_0
+x
+	
+var_201%
+v_7
+
+
+
+@
+*"
+name
+
+"
+transpose_75¼
+matmul%
+transpose_y
+
+y_23_transpose_y_0
+y
+
+v_7%
+transpose_x
+
+y_23_transpose_x_0
+x
+
+	softmax_1&
+y_23
+
+
+
+@
+*
+name
+
+
+"
+y_23o
+const
+var_204_perm_0
+
+
+*!
+val
+
+
+
+
+
+ *#
+name
+
+"
+op_204_perm_0a
+const
+var_206
+
+
+*!
+val
+
+
+
+
+
+@€*
+name
+
+
+"
+op_206…
+	transpose
+perm
+
+var_204_perm_0
+x
+
+y_23)
+var_204
+
+
+@
+
+*"
+name
+
+"
+transpose_72p
+reshape
+shape
+	
+var_206
+x
+	
+var_204!
+y_25
+
+
+@
+€*
+name
+
+
+"
+y_25
+linear
+bias
+
+linear_1_bias_0
+weight
+
+
+var_68
+x
+
+y_25!
+y_27
+
+
+@
+€*
+name
+
+"
+
+linear_5™
+const%
+const_36
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.binÀ‰›*
+name
+
+"
+
+const_36k
+sub
+y
+
+
+const_36
+x
+
+y_27$
+var_210
+
+
+@
+€*
+name
+
+
+"
+op_210™
+const%
+const_37
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.bin€›*
+name
+
+"
+
+const_37{
+mul
+y
+
+
+const_37
+x
+	
+var_210*
+_inversed_211
+
+
+@
+€*#
+name
+
+"
+_inversed_211t
+add
+y
+
+_inversed_211
+x
+	
+input_5$
+input_7
+
+
+@
+€*
+name
+
+"	
+input_7p
+const
+z_11_axes_0
+
+
+*'
+val 
+
+
+
+
+
+ÿÿÿÿÿÿÿÿÿ*!
+name
+
+"
+z_11_axes_0¢
+
+layer_norm
+gamma
+
+
+var_69
+epsilon
+
+
+var_79
+x
+	
+input_7
+axes
+
+z_11_axes_0!
+z_11
+
+
+@
+€*
+name
+
+
+"
+z_11
+linear
+bias
+
+linear_2_bias_0
+weight
+
+
+var_70
+x
+
+z_11!
+z_13
+
+
+@
+€*
+name
+
+"
+
+linear_6[
+const
+z_15_mode_0
+*
+val
+
+	"
+EXACT*!
+name
+
+"
+z_15_mode_0m
+gelu
+mode
+
+z_15_mode_0
+x
+
+z_13!
+z_15
+
+
+@
+€*
+name
+
+
+"
+z_15™
+const%
+const_38
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.binÀ’›*
+name
+
+"
+
+const_38k
+sub
+y
+
+
+const_38
+x
+
+z_15$
+var_218
+
+
+@
+€*
+name
+
+
+"
+op_218™
+const%
+const_39
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.bin€£›*
+name
+
+"
+
+const_39{
+mul
+y
+
+
+const_39
+x
+	
+var_218*
+_inversed_219
+
+
+@
+€*#
+name
+
+"
+_inversed_219–
+linear
+bias
+
+linear_1_bias_0
+weight
+
+
+var_71
+x
+
+_inversed_219!
+z_19
+
+
+@
+€*
+name
+
+"
+
+linear_7k
+add
+y
+
+z_19
+x
+	
+input_7$
+input_9
+
+
+@
+€*
+name
+
+"	
+input_9n
+const
+
+a_5_axes_0
+
+
+*'
+val 
+
+
+
+
+
+ÿÿÿÿÿÿÿÿÿ* 
+name
+
+"
+
+a_5_axes_0Ÿ
+
+layer_norm
+gamma
+
+
+var_56
+epsilon
+
+
+var_79
+x
+	
+input_9
+axes
+
+
+a_5_axes_0 
+a_5
+
+
+@
+€*
+name
+	
+"
+a_5
+linear
+bias
+
+linear_0_bias_0
+weight
+
+
+var_57
+x
+
+a_5"
+qkv_5
+
+
+@
+€*
+name
+
+"
+
+linear_8b
+const
+tile_2
+
+
+*#
+val
+
+
+
+
+
+€€€*
+name
+
+
+"
+tile_2\
+const
+var_227_axis_0
+*
+val
+
+
+*#
+name
+
+"
+op_227_axis_0ä
+split
+split_sizes
+
+
+tile_2
+axis
+
+var_227_axis_0
+x	
+
+qkv_5&
+	var_227_0
+
+
+@
+€&
+	var_227_1
+
+
+@
+€&
+	var_227_2
+
+
+@
+€*
+name
+
+
+"
+op_227a
+const
+var_231
+
+
+*!
+val
+
+
+
+
+
+@*
+name
+
+
+"
+op_231|
+reshape
+shape
+	
+var_231
+x
+
+	var_227_0)
+var_232
+
+
+@
+
+*
+name
+
+
+"
+op_232|
+reshape
+shape
+	
+var_231
+x
+
+	var_227_1)
+var_234
+
+
+@
+
+*
+name
+
+
+"
+op_234|
+reshape
+shape
+	
+var_231
+x
+
+	var_227_2)
+var_236
+
+
+@
+
+*
+name
+
+
+"
+op_236j
+const
+v_11_perm_0
+
+
+*!
+val
+
+
+
+
+
+ *!
+name
+
+"
+v_11_perm_0V
+const
+	mul_8_y_0
+*
+val
+
+
+
+
+  €>*
+name
+
+"
+	mul_8_y_0q
+mul
+y
+
+	mul_8_y_0
+x
+	
+var_232'
+mul_8
+
+
+@
+
+*
+name
+
+	"
+mul_8m
+const
+matmul_2_transpose_y_0
+*
+val
+
+
+*,
+name$
+
+"
+matmul_2_transpose_y_0m
+const
+matmul_2_transpose_x_0
+*
+val
+
+
+ *,
+name$
+
+"
+matmul_2_transpose_x_0Œ
+const#
+transpose_36_perm_0
+
+
+*3
+val,
+
+
+
+
+ ıÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ*)
+name!
+
+"
+transpose_36_perm_0Œ
+const#
+transpose_37_perm_0
+
+
+*3
+val,
+
+
+
+
+ ıÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ*)
+name!
+
+"
+transpose_37_perm_0’
+	transpose
+perm
+
+transpose_37_perm_0
+x
+	
+var_234.
+transpose_37
+
+
+
+@
+*"
+name
+
+"
+transpose_69
+	transpose
+perm
+
+transpose_36_perm_0
+x	
+
+mul_8.
+transpose_36
+
+
+
+@
+*"
+name
+
+"
+transpose_70Ø
+matmul)
+transpose_y
+
+matmul_2_transpose_y_0
+y
+
+transpose_37)
+transpose_x
+
+matmul_2_transpose_x_0
+x
+
+transpose_36*
+matmul_2
+
+
+
+@
+@*
+name
+
+"
+
+matmul_2j
+const
+softmax_2_axis_0
+*
+val
+
+
+
+ÿÿÿÿÿÿÿÿÿ*&
+name
+
+"
+softmax_2_axis_0ˆ
+softmax
+axis
+
+softmax_2_axis_0
+x
+
+
+matmul_2+
+	softmax_2
+
+
+
+@
+@*
+name
+
+"
+	softmax_2e
+const
+y_31_transpose_x_0
+*
+val
+
+
+ *(
+name 
+
+"
+y_31_transpose_x_0e
+const
+y_31_transpose_y_0
+*
+val
+
+
+ *(
+name 
+
+"
+y_31_transpose_y_0‚
+	transpose
+perm
+
+v_11_perm_0
+x
+	
+var_236&
+v_11
+
+
+
+@
+*"
+name
+
+"
+transpose_71½
+matmul%
+transpose_y
+
+y_31_transpose_y_0
+y
+
+v_11%
+transpose_x
+
+y_31_transpose_x_0
+x
+
+	softmax_2&
+y_31
+
+
+
+@
+*
+name
+
+
+"
+y_31o
+const
+var_239_perm_0
+
+
+*!
+val
+
+
+
+
+
+ *#
+name
+
+"
+op_239_perm_0a
+const
+var_241
+
+
+*!
+val
+
+
+
+
+
+@€*
+name
+
+
+"
+op_241…
+	transpose
+perm
+
+var_239_perm_0
+x
+
+y_31)
+var_239
+
+
+@
+
+*"
+name
+
+"
+transpose_68p
+reshape
+shape
+	
+var_241
+x
+	
+var_239!
+y_33
+
+
+@
+€*
+name
+
+
+"
+y_33
+linear
+bias
+
+linear_1_bias_0
+weight
+
+
+var_58
+x
+
+y_33!
+y_35
+
+
+@
+€*
+name
+
+"
+
+linear_9™
+const%
+const_40
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.binÀ³›*
+name
+
+"
+
+const_40k
+sub
+y
+
+
+const_40
+x
+
+y_35$
+var_245
+
+
+@
+€*
+name
+
+
+"
+op_245™
+const%
+const_41
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.bin€¸›*
+name
+
+"
+
+const_41{
+mul
+y
+
+
+const_41
+x
+	
+var_245*
+_inversed_246
+
+
+@
+€*#
+name
+
+"
+_inversed_246v
+add
+y
+
+_inversed_246
+x
+	
+input_9%
+input_11
+
+
+@
+€*
+name
+
+"
+
+input_11p
+const
+z_21_axes_0
+
+
+*'
+val 
+
+
+
+
+
+ÿÿÿÿÿÿÿÿÿ*!
+name
+
+"
+z_21_axes_0£
+
+layer_norm
+gamma
+
+
+var_59
+epsilon
+
+
+var_79
+x
+
+
+input_11
+axes
+
+z_21_axes_0!
+z_21
+
+
+@
+€*
+name
+
+
+"
+z_21
+linear
+bias
+
+linear_2_bias_0
+weight
+
+
+var_60
+x
+
+z_21!
+z_23
+
+
+@
+€*
+name
+
+"
+	linear_10[
+const
+z_25_mode_0
+*
+val
+
+	"
+EXACT*!
+name
+
+"
+z_25_mode_0m
+gelu
+mode
+
+z_25_mode_0
+x
+
+z_23!
+z_25
+
+
+@
+€*
+name
+
+
+"
+z_25™
+const%
+const_42
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.binÀ¼›*
+name
+
+"
+
+const_42k
+sub
+y
+
+
+const_42
+x
+
+z_25$
+var_253
+
+
+@
+€*
+name
+
+
+"
+op_253™
+const%
+const_43
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.bin€Í›*
+name
+
+"
+
+const_43{
+mul
+y
+
+
+const_43
+x
+	
+var_253*
+_inversed_254
+
+
+@
+€*#
+name
+
+"
+_inversed_254—
+linear
+bias
+
+linear_1_bias_0
+weight
+
+
+var_61
+x
+
+_inversed_254!
+z_29
+
+
+@
+€*
+name
+
+"
+	linear_11n
+add
+y
+
+z_29
+x
+
+
+input_11%
+input_13
+
+
+@
+€*
+name
+
+"
+
+input_13n
+const
+
+a_7_axes_0
+
+
+*'
+val 
+
+
+
+
+
+ÿÿÿÿÿÿÿÿÿ* 
+name
+
+"
+
+a_7_axes_0 
+
+layer_norm
+gamma
+
+
+var_46
+epsilon
+
+
+var_79
+x
+
+
+input_13
+axes
+
+
+a_7_axes_0 
+a_7
+
+
+@
+€*
+name
+	
+"
+a_7
+linear
+bias
+
+linear_0_bias_0
+weight
+
+
+var_47
+x
+
+a_7"
+qkv_7
+
+
+@
+€*
+name
+
+"
+	linear_12b
+const
+tile_3
+
+
+*#
+val
+
+
+
+
+
+€€€*
+name
+
+
+"
+tile_3\
+const
+var_262_axis_0
+*
+val
+
+
+*#
+name
+
+"
+op_262_axis_0ä
+split
+split_sizes
+
+
+tile_3
+axis
+
+var_262_axis_0
+x	
+
+qkv_7&
+	var_262_0
+
+
+@
+€&
+	var_262_1
+
+
+@
+€&
+	var_262_2
+
+
+@
+€*
+name
+
+
+"
+op_262a
+const
+var_266
+
+
+*!
+val
+
+
+
+
+
+@*
+name
+
+
+"
+op_266|
+reshape
+shape
+	
+var_266
+x
+
+	var_262_0)
+var_267
+
+
+@
+
+*
+name
+
+
+"
+op_267|
+reshape
+shape
+	
+var_266
+x
+
+	var_262_1)
+var_269
+
+
+@
+
+*
+name
+
+
+"
+op_269|
+reshape
+shape
+	
+var_266
+x
+
+	var_262_2)
+var_271
+
+
+@
+
+*
+name
+
+
+"
+op_271j
+const
+v_15_perm_0
+
+
+*!
+val
+
+
+
+
+
+ *!
+name
+
+"
+v_15_perm_0X
+const
+
+mul_11_y_0
+*
+val
+
+
+
+
+  €>* 
+name
+
+"
+
+mul_11_y_0t
+mul
+y
+
+
+mul_11_y_0
+x
+	
+var_267(
+mul_11
+
+
+@
+
+*
+name
+
+
+"
+mul_11m
+const
+matmul_3_transpose_y_0
+*
+val
+
+
+*,
+name$
+
+"
+matmul_3_transpose_y_0m
+const
+matmul_3_transpose_x_0
+*
+val
+
+
+ *,
+name$
+
+"
+matmul_3_transpose_x_0Œ
+const#
+transpose_38_perm_0
+
+
+*3
+val,
+
+
+
+
+ ıÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ*)
+name!
+
+"
+transpose_38_perm_0Œ
+const#
+transpose_39_perm_0
+
+
+*3
+val,
+
+
+
+
+ ıÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ*)
+name!
+
+"
+transpose_39_perm_0’
+	transpose
+perm
+
+transpose_39_perm_0
+x
+	
+var_269.
+transpose_39
+
+
+
+@
+*"
+name
+
+"
+transpose_65‘
+	transpose
+perm
+
+transpose_38_perm_0
+x
+
+
+mul_11.
+transpose_38
+
+
+
+@
+*"
+name
+
+"
+transpose_66Ø
+matmul)
+transpose_y
+
+matmul_3_transpose_y_0
+y
+
+transpose_39)
+transpose_x
+
+matmul_3_transpose_x_0
+x
+
+transpose_38*
+matmul_3
+
+
+
+@
+@*
+name
+
+"
+
+matmul_3j
+const
+softmax_3_axis_0
+*
+val
+
+
+
+ÿÿÿÿÿÿÿÿÿ*&
+name
+
+"
+softmax_3_axis_0ˆ
+softmax
+axis
+
+softmax_3_axis_0
+x
+
+
+matmul_3+
+	softmax_3
+
+
+
+@
+@*
+name
+
+"
+	softmax_3e
+const
+y_39_transpose_x_0
+*
+val
+
+
+ *(
+name 
+
+"
+y_39_transpose_x_0e
+const
+y_39_transpose_y_0
+*
+val
+
+
+ *(
+name 
+
+"
+y_39_transpose_y_0‚
+	transpose
+perm
+
+v_15_perm_0
+x
+	
+var_271&
+v_15
+
+
+
+@
+*"
+name
+
+"
+transpose_67½
+matmul%
+transpose_y
+
+y_39_transpose_y_0
+y
+
+v_15%
+transpose_x
+
+y_39_transpose_x_0
+x
+
+	softmax_3&
+y_39
+
+
+
+@
+*
+name
+
+
+"
+y_39o
+const
+var_274_perm_0
+
+
+*!
+val
+
+
+
+
+
+ *#
+name
+
+"
+op_274_perm_0a
+const
+var_276
+
+
+*!
+val
+
+
+
+
+
+@€*
+name
+
+
+"
+op_276…
+	transpose
+perm
+
+var_274_perm_0
+x
+
+y_39)
+var_274
+
+
+@
+
+*"
+name
+
+"
+transpose_64p
+reshape
+shape
+	
+var_276
+x
+	
+var_274!
+y_41
+
+
+@
+€*
+name
+
+
+"
+y_41
+linear
+bias
+
+linear_1_bias_0
+weight
+
+
+var_48
+x
+
+y_41!
+y_43
+
+
+@
+€*
+name
+
+"
+	linear_13™
+const%
+const_44
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.binÀİ›*
+name
+
+"
+
+const_44k
+sub
+y
+
+
+const_44
+x
+
+y_43$
+var_280
+
+
+@
+€*
+name
+
+
+"
+op_280™
+const%
+const_45
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.bin€â›*
+name
+
+"
+
+const_45{
+mul
+y
+
+
+const_45
+x
+	
+var_280*
+_inversed_281
+
+
+@
+€*#
+name
+
+"
+_inversed_281w
+add
+y
+
+_inversed_281
+x
+
+
+input_13%
+input_15
+
+
+@
+€*
+name
+
+"
+
+input_15p
+const
+z_31_axes_0
+
+
+*'
+val 
+
+
+
+
+
+ÿÿÿÿÿÿÿÿÿ*!
+name
+
+"
+z_31_axes_0£
+
+layer_norm
+gamma
+
+
+var_49
+epsilon
+
+
+var_79
+x
+
+
+input_15
+axes
+
+z_31_axes_0!
+z_31
+
+
+@
+€*
+name
+
+
+"
+z_31
+linear
+bias
+
+linear_2_bias_0
+weight
+
+
+var_50
+x
+
+z_31!
+z_33
+
+
+@
+€*
+name
+
+"
+	linear_14[
+const
+z_35_mode_0
+*
+val
+
+	"
+EXACT*!
+name
+
+"
+z_35_mode_0m
+gelu
+mode
+
+z_35_mode_0
+x
+
+z_33!
+z_35
+
+
+@
+€*
+name
+
+
+"
+z_35™
+const%
+const_46
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.binÀæ›*
+name
+
+"
+
+const_46k
+sub
+y
+
+
+const_46
+x
+
+z_35$
+var_288
+
+
+@
+€*
+name
+
+
+"
+op_288™
+const%
+const_47
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.bin€÷›*
+name
+
+"
+
+const_47{
+mul
+y
+
+
+const_47
+x
+	
+var_288*
+_inversed_289
+
+
+@
+€*#
+name
+
+"
+_inversed_289—
+linear
+bias
+
+linear_1_bias_0
+weight
+
+
+var_51
+x
+
+_inversed_289!
+z_39
+
+
+@
+€*
+name
+
+"
+	linear_15n
+add
+y
+
+z_39
+x
+
+
+input_15%
+input_17
+
+
+@
+€*
+name
+
+"
+
+input_17n
+const
+
+a_9_axes_0
+
+
+*'
+val 
+
+
+
+
+
+ÿÿÿÿÿÿÿÿÿ* 
+name
+
+"
+
+a_9_axes_0 
+
+layer_norm
+gamma
+
+
+var_36
+epsilon
+
+
+var_79
+x
+
+
+input_17
+axes
+
+
+a_9_axes_0 
+a_9
+
+
+@
+€*
+name
+	
+"
+a_9
+linear
+bias
+
+linear_0_bias_0
+weight
+
+
+var_37
+x
+
+a_9"
+qkv_9
+
+
+@
+€*
+name
+
+"
+	linear_16b
+const
+tile_4
+
+
+*#
+val
+
+
+
+
+
+€€€*
+name
+
+
+"
+tile_4\
+const
+var_297_axis_0
+*
+val
+
+
+*#
+name
+
+"
+op_297_axis_0ä
+split
+split_sizes
+
+
+tile_4
+axis
+
+var_297_axis_0
+x	
+
+qkv_9&
+	var_297_0
+
+
+@
+€&
+	var_297_1
+
+
+@
+€&
+	var_297_2
+
+
+@
+€*
+name
+
+
+"
+op_297a
+const
+var_301
+
+
+*!
+val
+
+
+
+
+
+@*
+name
+
+
+"
+op_301|
+reshape
+shape
+	
+var_301
+x
+
+	var_297_0)
+var_302
+
+
+@
+
+*
+name
+
+
+"
+op_302|
+reshape
+shape
+	
+var_301
+x
+
+	var_297_1)
+var_304
+
+
+@
+
+*
+name
+
+
+"
+op_304|
+reshape
+shape
+	
+var_301
+x
+
+	var_297_2)
+var_306
+
+
+@
+
+*
+name
+
+
+"
+op_306j
+const
+v_19_perm_0
+
+
+*!
+val
+
+
+
+
+
+ *!
+name
+
+"
+v_19_perm_0X
+const
+
+mul_14_y_0
+*
+val
+
+
+
+
+  €>* 
+name
+
+"
+
+mul_14_y_0t
+mul
+y
+
+
+mul_14_y_0
+x
+	
+var_302(
+mul_14
+
+
+@
+
+*
+name
+
+
+"
+mul_14m
+const
+matmul_4_transpose_y_0
+*
+val
+
+
+*,
+name$
+
+"
+matmul_4_transpose_y_0m
+const
+matmul_4_transpose_x_0
+*
+val
+
+
+ *,
+name$
+
+"
+matmul_4_transpose_x_0Œ
+const#
+transpose_40_perm_0
+
+
+*3
+val,
+
+
+
+
+ ıÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ*)
+name!
+
+"
+transpose_40_perm_0Œ
+const#
+transpose_41_perm_0
+
+
+*3
+val,
+
+
+
+
+ ıÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ*)
+name!
+
+"
+transpose_41_perm_0’
+	transpose
+perm
+
+transpose_41_perm_0
+x
+	
+var_304.
+transpose_41
+
+
+
+@
+*"
+name
+
+"
+transpose_61‘
+	transpose
+perm
+
+transpose_40_perm_0
+x
+
+
+mul_14.
+transpose_40
+
+
+
+@
+*"
+name
+
+"
+transpose_62Ø
+matmul)
+transpose_y
+
+matmul_4_transpose_y_0
+y
+
+transpose_41)
+transpose_x
+
+matmul_4_transpose_x_0
+x
+
+transpose_40*
+matmul_4
+
+
+
+@
+@*
+name
+
+"
+
+matmul_4j
+const
+softmax_4_axis_0
+*
+val
+
+
+
+ÿÿÿÿÿÿÿÿÿ*&
+name
+
+"
+softmax_4_axis_0ˆ
+softmax
+axis
+
+softmax_4_axis_0
+x
+
+
+matmul_4+
+	softmax_4
+
+
+
+@
+@*
+name
+
+"
+	softmax_4e
+const
+y_47_transpose_x_0
+*
+val
+
+
+ *(
+name 
+
+"
+y_47_transpose_x_0e
+const
+y_47_transpose_y_0
+*
+val
+
+
+ *(
+name 
+
+"
+y_47_transpose_y_0‚
+	transpose
+perm
+
+v_19_perm_0
+x
+	
+var_306&
+v_19
+
+
+
+@
+*"
+name
+
+"
+transpose_63½
+matmul%
+transpose_y
+
+y_47_transpose_y_0
+y
+
+v_19%
+transpose_x
+
+y_47_transpose_x_0
+x
+
+	softmax_4&
+y_47
+
+
+
+@
+*
+name
+
+
+"
+y_47o
+const
+var_309_perm_0
+
+
+*!
+val
+
+
+
+
+
+ *#
+name
+
+"
+op_309_perm_0a
+const
+var_311
+
+
+*!
+val
+
+
+
+
+
+@€*
+name
+
+
+"
+op_311…
+	transpose
+perm
+
+var_309_perm_0
+x
+
+y_47)
+var_309
+
+
+@
+
+*"
+name
+
+"
+transpose_60p
+reshape
+shape
+	
+var_311
+x
+	
+var_309!
+y_49
+
+
+@
+€*
+name
+
+
+"
+y_49
+linear
+bias
+
+linear_1_bias_0
+weight
+
+
+var_38
+x
+
+y_49!
+y_51
+
+
+@
+€*
+name
+
+"
+	linear_17™
+const%
+const_48
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.binÀ‡œ*
+name
+
+"
+
+const_48k
+sub
+y
+
+
+const_48
+x
+
+y_51$
+var_315
+
+
+@
+€*
+name
+
+
+"
+op_315™
+const%
+const_49
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.bin€Œœ*
+name
+
+"
+
+const_49{
+mul
+y
+
+
+const_49
+x
+	
+var_315*
+_inversed_316
+
+
+@
+€*#
+name
+
+"
+_inversed_316w
+add
+y
+
+_inversed_316
+x
+
+
+input_17%
+input_19
+
+
+@
+€*
+name
+
+"
+
+input_19p
+const
+z_41_axes_0
+
+
+*'
+val 
+
+
+
+
+
+ÿÿÿÿÿÿÿÿÿ*!
+name
+
+"
+z_41_axes_0£
+
+layer_norm
+gamma
+
+
+var_39
+epsilon
+
+
+var_79
+x
+
+
+input_19
+axes
+
+z_41_axes_0!
+z_41
+
+
+@
+€*
+name
+
+
+"
+z_41
+linear
+bias
+
+linear_2_bias_0
+weight
+
+
+var_40
+x
+
+z_41!
+z_43
+
+
+@
+€*
+name
+
+"
+	linear_18[
+const
+z_45_mode_0
+*
+val
+
+	"
+EXACT*!
+name
+
+"
+z_45_mode_0m
+gelu
+mode
+
+z_45_mode_0
+x
+
+z_43!
+z_45
+
+
+@
+€*
+name
+
+
+"
+z_45™
+const%
+const_50
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.binÀœ*
+name
+
+"
+
+const_50k
+sub
+y
+
+
+const_50
+x
+
+z_45$
+var_323
+
+
+@
+€*
+name
+
+
+"
+op_323™
+const%
+const_51
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.bin€¡œ*
+name
+
+"
+
+const_51{
+mul
+y
+
+
+const_51
+x
+	
+var_323*
+_inversed_324
+
+
+@
+€*#
+name
+
+"
+_inversed_324—
+linear
+bias
+
+linear_1_bias_0
+weight
+
+
+var_41
+x
+
+_inversed_324!
+z_49
+
+
+@
+€*
+name
+
+"
+	linear_19n
+add
+y
+
+z_49
+x
+
+
+input_19%
+input_21
+
+
+@
+€*
+name
+
+"
+
+input_21p
+const
+a_11_axes_0
+
+
+*'
+val 
+
+
+
+
+
+ÿÿÿÿÿÿÿÿÿ*!
+name
+
+"
+a_11_axes_0£
+
+layer_norm
+gamma
+
+
+var_26
+epsilon
+
+
+var_79
+x
+
+
+input_21
+axes
+
+a_11_axes_0!
+a_11
+
+
+@
+€*
+name
+
+
+"
+a_11
+linear
+bias
+
+linear_0_bias_0
+weight
+
+
+var_27
+x
+
+a_11#
+qkv_11
+
+
+@
+€*
+name
+
+"
+	linear_20b
+const
+tile_5
+
+
+*#
+val
+
+
+
+
+
+€€€*
+name
+
+
+"
+tile_5\
+const
+var_332_axis_0
+*
+val
+
+
+*#
+name
+
+"
+op_332_axis_0å
+split
+split_sizes
+
+
+tile_5
+axis
+
+var_332_axis_0
+x
+
+
+qkv_11&
+	var_332_0
+
+
+@
+€&
+	var_332_1
+
+
+@
+€&
+	var_332_2
+
+
+@
+€*
+name
+
+
+"
+op_332a
+const
+var_336
+
+
+*!
+val
+
+
+
+
+
+@*
+name
+
+
+"
+op_336|
+reshape
+shape
+	
+var_336
+x
+
+	var_332_0)
+var_337
+
+
+@
+
+*
+name
+
+
+"
+op_337|
+reshape
+shape
+	
+var_336
+x
+
+	var_332_1)
+var_339
+
+
+@
+
+*
+name
+
+
+"
+op_339|
+reshape
+shape
+	
+var_336
+x
+
+	var_332_2)
+var_341
+
+
+@
+
+*
+name
+
+
+"
+op_341j
+const
+v_23_perm_0
+
+
+*!
+val
+
+
+
+
+
+ *!
+name
+
+"
+v_23_perm_0X
+const
+
+mul_17_y_0
+*
+val
+
+
+
+
+  €>* 
+name
+
+"
+
+mul_17_y_0t
+mul
+y
+
+
+mul_17_y_0
+x
+	
+var_337(
+mul_17
+
+
+@
+
+*
+name
+
+
+"
+mul_17m
+const
+matmul_5_transpose_y_0
+*
+val
+
+
+*,
+name$
+
+"
+matmul_5_transpose_y_0m
+const
+matmul_5_transpose_x_0
+*
+val
+
+
+ *,
+name$
+
+"
+matmul_5_transpose_x_0Œ
+const#
+transpose_42_perm_0
+
+
+*3
+val,
+
+
+
+
+ ıÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ*)
+name!
+
+"
+transpose_42_perm_0Œ
+const#
+transpose_43_perm_0
+
+
+*3
+val,
+
+
+
+
+ ıÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ*)
+name!
+
+"
+transpose_43_perm_0’
+	transpose
+perm
+
+transpose_43_perm_0
+x
+	
+var_339.
+transpose_43
+
+
+
+@
+*"
+name
+
+"
+transpose_57‘
+	transpose
+perm
+
+transpose_42_perm_0
+x
+
+
+mul_17.
+transpose_42
+
+
+
+@
+*"
+name
+
+"
+transpose_58Ø
+matmul)
+transpose_y
+
+matmul_5_transpose_y_0
+y
+
+transpose_43)
+transpose_x
+
+matmul_5_transpose_x_0
+x
+
+transpose_42*
+matmul_5
+
+
+
+@
+@*
+name
+
+"
+
+matmul_5j
+const
+softmax_5_axis_0
+*
+val
+
+
+
+ÿÿÿÿÿÿÿÿÿ*&
+name
+
+"
+softmax_5_axis_0ˆ
+softmax
+axis
+
+softmax_5_axis_0
+x
+
+
+matmul_5+
+	softmax_5
+
+
+
+@
+@*
+name
+
+"
+	softmax_5e
+const
+y_55_transpose_x_0
+*
+val
+
+
+ *(
+name 
+
+"
+y_55_transpose_x_0e
+const
+y_55_transpose_y_0
+*
+val
+
+
+ *(
+name 
+
+"
+y_55_transpose_y_0‚
+	transpose
+perm
+
+v_23_perm_0
+x
+	
+var_341&
+v_23
+
+
+
+@
+*"
+name
+
+"
+transpose_59½
+matmul%
+transpose_y
+
+y_55_transpose_y_0
+y
+
+v_23%
+transpose_x
+
+y_55_transpose_x_0
+x
+
+	softmax_5&
+y_55
+
+
+
+@
+*
+name
+
+
+"
+y_55o
+const
+var_344_perm_0
+
+
+*!
+val
+
+
+
+
+
+ *#
+name
+
+"
+op_344_perm_0a
+const
+var_346
+
+
+*!
+val
+
+
+
+
+
+@€*
+name
+
+
+"
+op_346…
+	transpose
+perm
+
+var_344_perm_0
+x
+
+y_55)
+var_344
+
+
+@
+
+*"
+name
+
+"
+transpose_56p
+reshape
+shape
+	
+var_346
+x
+	
+var_344!
+y_57
+
+
+@
+€*
+name
+
+
+"
+y_57
+linear
+bias
+
+linear_1_bias_0
+weight
+
+
+var_28
+x
+
+y_57!
+y_59
+
+
+@
+€*
+name
+
+"
+	linear_21™
+const%
+const_52
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.binÀ±œ*
+name
+
+"
+
+const_52k
+sub
+y
+
+
+const_52
+x
+
+y_59$
+var_350
+
+
+@
+€*
+name
+
+
+"
+op_350™
+const%
+const_53
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.bin€¶œ*
+name
+
+"
+
+const_53{
+mul
+y
+
+
+const_53
+x
+	
+var_350*
+_inversed_351
+
+
+@
+€*#
+name
+
+"
+_inversed_351w
+add
+y
+
+_inversed_351
+x
+
+
+input_21%
+input_23
+
+
+@
+€*
+name
+
+"
+
+input_23p
+const
+z_51_axes_0
+
+
+*'
+val 
+
+
+
+
+
+ÿÿÿÿÿÿÿÿÿ*!
+name
+
+"
+z_51_axes_0£
+
+layer_norm
+gamma
+
+
+var_29
+epsilon
+
+
+var_79
+x
+
+
+input_23
+axes
+
+z_51_axes_0!
+z_51
+
+
+@
+€*
+name
+
+
+"
+z_51
+linear
+bias
+
+linear_2_bias_0
+weight
+
+
+var_30
+x
+
+z_51!
+z_53
+
+
+@
+€*
+name
+
+"
+	linear_22[
+const
+z_55_mode_0
+*
+val
+
+	"
+EXACT*!
+name
+
+"
+z_55_mode_0m
+gelu
+mode
+
+z_55_mode_0
+x
+
+z_53!
+z_55
+
+
+@
+€*
+name
+
+
+"
+z_55™
+const%
+const_54
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.binÀºœ*
+name
+
+"
+
+const_54k
+sub
+y
+
+
+const_54
+x
+
+z_55$
+var_358
+
+
+@
+€*
+name
+
+
+"
+op_358™
+const%
+const_55
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.bin€Ëœ*
+name
+
+"
+
+const_55{
+mul
+y
+
+
+const_55
+x
+	
+var_358*
+_inversed_359
+
+
+@
+€*#
+name
+
+"
+_inversed_359—
+linear
+bias
+
+linear_1_bias_0
+weight
+
+
+var_31
+x
+
+_inversed_359!
+z_59
+
+
+@
+€*
+name
+
+"
+	linear_23n
+add
+y
+
+z_59
+x
+
+
+input_23%
+input_25
+
+
+@
+€*
+name
+
+"
+
+input_25p
+const
+a_13_axes_0
+
+
+*'
+val 
+
+
+
+
+
+ÿÿÿÿÿÿÿÿÿ*!
+name
+
+"
+a_13_axes_0£
+
+layer_norm
+gamma
+
+
+var_16
+epsilon
+
+
+var_79
+x
+
+
+input_25
+axes
+
+a_13_axes_0!
+a_13
+
+
+@
+€*
+name
+
+
+"
+a_13
+linear
+bias
+
+linear_0_bias_0
+weight
+
+
+var_17
+x
+
+a_13#
+qkv_13
+
+
+@
+€*
+name
+
+"
+	linear_24b
+const
+tile_6
+
+
+*#
+val
+
+
+
+
+
+€€€*
+name
+
+
+"
+tile_6\
+const
+var_367_axis_0
+*
+val
+
+
+*#
+name
+
+"
+op_367_axis_0å
+split
+split_sizes
+
+
+tile_6
+axis
+
+var_367_axis_0
+x
+
+
+qkv_13&
+	var_367_0
+
+
+@
+€&
+	var_367_1
+
+
+@
+€&
+	var_367_2
+
+
+@
+€*
+name
+
+
+"
+op_367a
+const
+var_371
+
+
+*!
+val
+
+
+
+
+
+@*
+name
+
+
+"
+op_371|
+reshape
+shape
+	
+var_371
+x
+
+	var_367_0)
+var_372
+
+
+@
+
+*
+name
+
+
+"
+op_372|
+reshape
+shape
+	
+var_371
+x
+
+	var_367_1)
+var_374
+
+
+@
+
+*
+name
+
+
+"
+op_374|
+reshape
+shape
+	
+var_371
+x
+
+	var_367_2)
+var_376
+
+
+@
+
+*
+name
+
+
+"
+op_376j
+const
+v_27_perm_0
+
+
+*!
+val
+
+
+
+
+
+ *!
+name
+
+"
+v_27_perm_0X
+const
+
+mul_20_y_0
+*
+val
+
+
+
+
+  €>* 
+name
+
+"
+
+mul_20_y_0t
+mul
+y
+
+
+mul_20_y_0
+x
+	
+var_372(
+mul_20
+
+
+@
+
+*
+name
+
+
+"
+mul_20m
+const
+matmul_6_transpose_y_0
+*
+val
+
+
+*,
+name$
+
+"
+matmul_6_transpose_y_0m
+const
+matmul_6_transpose_x_0
+*
+val
+
+
+ *,
+name$
+
+"
+matmul_6_transpose_x_0Œ
+const#
+transpose_44_perm_0
+
+
+*3
+val,
+
+
+
+
+ ıÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ*)
+name!
+
+"
+transpose_44_perm_0Œ
+const#
+transpose_45_perm_0
+
+
+*3
+val,
+
+
+
+
+ ıÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ*)
+name!
+
+"
+transpose_45_perm_0’
+	transpose
+perm
+
+transpose_45_perm_0
+x
+	
+var_374.
+transpose_45
+
+
+
+@
+*"
+name
+
+"
+transpose_53‘
+	transpose
+perm
+
+transpose_44_perm_0
+x
+
+
+mul_20.
+transpose_44
+
+
+
+@
+*"
+name
+
+"
+transpose_54Ø
+matmul)
+transpose_y
+
+matmul_6_transpose_y_0
+y
+
+transpose_45)
+transpose_x
+
+matmul_6_transpose_x_0
+x
+
+transpose_44*
+matmul_6
+
+
+
+@
+@*
+name
+
+"
+
+matmul_6j
+const
+softmax_6_axis_0
+*
+val
+
+
+
+ÿÿÿÿÿÿÿÿÿ*&
+name
+
+"
+softmax_6_axis_0ˆ
+softmax
+axis
+
+softmax_6_axis_0
+x
+
+
+matmul_6+
+	softmax_6
+
+
+
+@
+@*
+name
+
+"
+	softmax_6e
+const
+y_63_transpose_x_0
+*
+val
+
+
+ *(
+name 
+
+"
+y_63_transpose_x_0e
+const
+y_63_transpose_y_0
+*
+val
+
+
+ *(
+name 
+
+"
+y_63_transpose_y_0‚
+	transpose
+perm
+
+v_27_perm_0
+x
+	
+var_376&
+v_27
+
+
+
+@
+*"
+name
+
+"
+transpose_55½
+matmul%
+transpose_y
+
+y_63_transpose_y_0
+y
+
+v_27%
+transpose_x
+
+y_63_transpose_x_0
+x
+
+	softmax_6&
+y_63
+
+
+
+@
+*
+name
+
+
+"
+y_63o
+const
+var_379_perm_0
+
+
+*!
+val
+
+
+
+
+
+ *#
+name
+
+"
+op_379_perm_0a
+const
+var_381
+
+
+*!
+val
+
+
+
+
+
+@€*
+name
+
+
+"
+op_381…
+	transpose
+perm
+
+var_379_perm_0
+x
+
+y_63)
+var_379
+
+
+@
+
+*"
+name
+
+"
+transpose_52p
+reshape
+shape
+	
+var_381
+x
+	
+var_379!
+y_65
+
+
+@
+€*
+name
+
+
+"
+y_65
+linear
+bias
+
+linear_1_bias_0
+weight
+
+
+var_18
+x
+
+y_65!
+y_67
+
+
+@
+€*
+name
+
+"
+	linear_25™
+const%
+const_56
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.binÀÛœ*
+name
+
+"
+
+const_56k
+sub
+y
+
+
+const_56
+x
+
+y_67$
+var_385
+
+
+@
+€*
+name
+
+
+"
+op_385™
+const%
+const_57
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.bin€àœ*
+name
+
+"
+
+const_57{
+mul
+y
+
+
+const_57
+x
+	
+var_385*
+_inversed_386
+
+
+@
+€*#
+name
+
+"
+_inversed_386w
+add
+y
+
+_inversed_386
+x
+
+
+input_25%
+input_27
+
+
+@
+€*
+name
+
+"
+
+input_27p
+const
+z_61_axes_0
+
+
+*'
+val 
+
+
+
+
+
+ÿÿÿÿÿÿÿÿÿ*!
+name
+
+"
+z_61_axes_0£
+
+layer_norm
+gamma
+
+
+var_19
+epsilon
+
+
+var_79
+x
+
+
+input_27
+axes
+
+z_61_axes_0!
+z_61
+
+
+@
+€*
+name
+
+
+"
+z_61
+linear
+bias
+
+linear_2_bias_0
+weight
+
+
+var_20
+x
+
+z_61!
+z_63
+
+
+@
+€*
+name
+
+"
+	linear_26[
+const
+z_65_mode_0
+*
+val
+
+	"
+EXACT*!
+name
+
+"
+z_65_mode_0m
+gelu
+mode
+
+z_65_mode_0
+x
+
+z_63!
+z_65
+
+
+@
+€*
+name
+
+
+"
+z_65™
+const%
+const_58
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.binÀäœ*
+name
+
+"
+
+const_58k
+sub
+y
+
+
+const_58
+x
+
+z_65$
+var_393
+
+
+@
+€*
+name
+
+
+"
+op_393™
+const%
+const_59
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.bin€õœ*
+name
+
+"
+
+const_59{
+mul
+y
+
+
+const_59
+x
+	
+var_393*
+_inversed_394
+
+
+@
+€*#
+name
+
+"
+_inversed_394—
+linear
+bias
+
+linear_1_bias_0
+weight
+
+
+var_21
+x
+
+_inversed_394!
+z_69
+
+
+@
+€*
+name
+
+"
+	linear_27n
+add
+y
+
+z_69
+x
+
+
+input_27%
+input_29
+
+
+@
+€*
+name
+
+"
+
+input_29j
+const
+a_axes_0
+
+
+*'
+val 
+
+
+
+
+
+ÿÿÿÿÿÿÿÿÿ*
+name
+
+"
+
+a_axes_0™
+
+layer_norm
+gamma	
+
+var_6
+epsilon
+
+
+var_79
+x
+
+
+input_29
+axes
+
+
+a_axes_0
+a
+
+
+@
+€*
+name
+
+"
+a‰
+linear
+bias
+
+linear_0_bias_0
+weight	
+
+var_7
+
+x
+
+a 
+qkv
+
+
+@
+€*
+name
+
+"
+	linear_28b
+const
+tile_7
+
+
+*#
+val
+
+
+
+
+
+€€€*
+name
+
+
+"
+tile_7\
+const
+var_402_axis_0
+*
+val
+
+
+*#
+name
+
+"
+op_402_axis_0â
+split
+split_sizes
+
+
+tile_7
+axis
+
+var_402_axis_0
+x
+
+qkv&
+	var_402_0
+
+
+@
+€&
+	var_402_1
+
+
+@
+€&
+	var_402_2
+
+
+@
+€*
+name
+
+
+"
+op_402a
+const
+var_406
+
+
+*!
+val
+
+
+
+
+
+@*
+name
+
+
+"
+op_406|
+reshape
+shape
+	
+var_406
+x
+
+	var_402_0)
+var_407
+
+
+@
+
+*
+name
+
+
+"
+op_407|
+reshape
+shape
+	
+var_406
+x
+
+	var_402_1)
+var_409
+
+
+@
+
+*
+name
+
+
+"
+op_409|
+reshape
+shape
+	
+var_406
+x
+
+	var_402_2)
+var_411
+
+
+@
+
+*
+name
+
+
+"
+op_411d
+const
+v_perm_0
+
+
+*!
+val
+
+
+
+
+
+ *
+name
+
+"
+
+v_perm_0X
+const
+
+mul_23_y_0
+*
+val
+
+
+
+
+  €>* 
+name
+
+"
+
+mul_23_y_0t
+mul
+y
+
+
+mul_23_y_0
+x
+	
+var_407(
+mul_23
+
+
+@
+
+*
+name
+
+
+"
+mul_23m
+const
+matmul_7_transpose_y_0
+*
+val
+
+
+*,
+name$
+
+"
+matmul_7_transpose_y_0m
+const
+matmul_7_transpose_x_0
+*
+val
+
+
+ *,
+name$
+
+"
+matmul_7_transpose_x_0Œ
+const#
+transpose_46_perm_0
+
+
+*3
+val,
+
+
+
+
+ ıÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ*)
+name!
+
+"
+transpose_46_perm_0Œ
+const#
+transpose_47_perm_0
+
+
+*3
+val,
+
+
+
+
+ ıÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿ*)
+name!
+
+"
+transpose_47_perm_0’
+	transpose
+perm
+
+transpose_47_perm_0
+x
+	
+var_409.
+transpose_47
+
+
+
+@
+*"
+name
+
+"
+transpose_49‘
+	transpose
+perm
+
+transpose_46_perm_0
+x
+
+
+mul_23.
+transpose_46
+
+
+
+@
+*"
+name
+
+"
+transpose_50Ø
+matmul)
+transpose_y
+
+matmul_7_transpose_y_0
+y
+
+transpose_47)
+transpose_x
+
+matmul_7_transpose_x_0
+x
+
+transpose_46*
+matmul_7
+
+
+
+@
+@*
+name
+
+"
+
+matmul_7j
+const
+softmax_7_axis_0
+*
+val
+
+
+
+ÿÿÿÿÿÿÿÿÿ*&
+name
+
+"
+softmax_7_axis_0ˆ
+softmax
+axis
+
+softmax_7_axis_0
+x
+
+
+matmul_7+
+	softmax_7
+
+
+
+@
+@*
+name
+
+"
+	softmax_7e
+const
+y_71_transpose_x_0
+*
+val
+
+
+ *(
+name 
+
+"
+y_71_transpose_x_0e
+const
+y_71_transpose_y_0
+*
+val
+
+
+ *(
+name 
+
+"
+y_71_transpose_y_0|
+	transpose
+perm
+
+
+v_perm_0
+x
+	
+var_411#
+v
+
+
+
+@
+*"
+name
+
+"
+transpose_51º
+matmul%
+transpose_y
+
+y_71_transpose_y_0
+
+y
+
+v%
+transpose_x
+
+y_71_transpose_x_0
+x
+
+	softmax_7&
+y_71
+
+
+
+@
+*
+name
+
+
+"
+y_71o
+const
+var_414_perm_0
+
+
+*!
+val
+
+
+
+
+
+ *#
+name
+
+"
+op_414_perm_0a
+const
+var_416
+
+
+*!
+val
+
+
+
+
+
+@€*
+name
+
+
+"
+op_416…
+	transpose
+perm
+
+var_414_perm_0
+x
+
+y_71)
+var_414
+
+
+@
+
+*"
+name
+
+"
+transpose_48p
+reshape
+shape
+	
+var_416
+x
+	
+var_414!
+y_73
+
+
+@
+€*
+name
+
+
+"
+y_73
+linear
+bias
+
+linear_1_bias_0
+weight	
+
+var_8
+x
+
+y_73!
+y_75
+
+
+@
+€*
+name
+
+"
+	linear_29™
+const%
+const_60
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.binÀ…*
+name
+
+"
+
+const_60k
+sub
+y
+
+
+const_60
+x
+
+y_75$
+var_420
+
+
+@
+€*
+name
+
+
+"
+op_420™
+const%
+const_61
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.bin€Š*
+name
+
+"
+
+const_61{
+mul
+y
+
+
+const_61
+x
+	
+var_420*
+_inversed_421
+
+
+@
+€*#
+name
+
+"
+_inversed_421q
+add
+y
+
+_inversed_421
+x
+
+
+input_29"
+input
+
+
+@
+€*
+name
+
+	"
+inputp
+const
+z_71_axes_0
+
+
+*'
+val 
+
+
+
+
+
+ÿÿÿÿÿÿÿÿÿ*!
+name
+
+"
+z_71_axes_0Ÿ
+
+layer_norm
+gamma	
+
+var_9
+epsilon
+
+
+var_79
+x	
+
+input
+axes
+
+z_71_axes_0!
+z_71
+
+
+@
+€*
+name
+
+
+"
+z_71
+linear
+bias
+
+linear_2_bias_0
+weight
+
+
+var_10
+x
+
+z_71!
+z_73
+
+
+@
+€*
+name
+
+"
+	linear_30[
+const
+z_75_mode_0
+*
+val
+
+	"
+EXACT*!
+name
+
+"
+z_75_mode_0m
+gelu
+mode
+
+z_75_mode_0
+x
+
+z_73!
+z_75
+
+
+@
+€*
+name
+
+
+"
+z_75™
+const%
+const_62
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.binÀ*
+name
+
+"
+
+const_62k
+sub
+y
+
+
+const_62
+x
+
+z_75$
+var_428
+
+
+@
+€*
+name
+
+
+"
+op_428™
+const%
+const_63
+
+
+
+€*I
+valB
+
+
+
+€*%
+@model_path/weights/weight.bin€Ÿ*
+name
+
+"
+
+const_63{
+mul
+y
+
+
+const_63
+x
+	
+var_428*
+_inversed_429
+
+
+@
+€*#
+name
+
+"
+_inversed_429”
+linear
+bias
+
+linear_1_bias_0
+weight
+
+
+var_11
+x
+
+_inversed_429
+z
+
+
+@
+€*
+name
+
+"
+	linear_31Z
+add
+
+y
+
+z
+x	
+
+input
+x
+
+
+@
+€*
+name
+
+"
+xl
+const
+var_433_axes_0
+
+
+*
+val
+
+
+
+
+*#
+name
+
+"
+op_433_axes_0f
+const
+var_433_keep_dims_0
+*
+val
+
+
+ *(
+name 
+
+"
+op_433_keep_dims_0œ
+reduce_mean$
+	keep_dims
+
+var_433_keep_dims_0
+
+x
+
+x
+axes
+
+var_433_axes_0!
+
+embeddings
+
+
+€*
+name
+
+
+"
+op_433"å
+	buildInfo×"
+
+
+Ä"Á
+6
+!
+
+"
+coremltools-version
+	
+"
+9.0
+@
+)
+!
+"
+coremltools-component-torch
+
+	"
+2.5.1
+E
+(
+ 
+"
+coremltools-source-dialect
+
+"
+TorchScript

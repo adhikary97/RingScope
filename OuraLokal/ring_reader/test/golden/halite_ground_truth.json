@@ -1,0 +1,42 @@
+{
+ "quelle": {
+  "generator": "synth/ppg.py",
+  "seed": 42,
+  "modell": "halite_1_2_0.pt",
+  "version": "1.2.0",
+  "aggregate_method": "weighted_mean",
+  "thresholds": [
+   0.45,
+   0.6
+  ]
+ },
+ "demographics": {
+  "sex": 1.0,
+  "age": 35.0,
+  "heightM": 1.75,
+  "weightKg": 75.0
+ },
+ "user_info": [
+  1.0,
+  35.0,
+  1.75,
+  75.0,
+  -999.0,
+  -999.0,
+  -999.0,
+  -999.0
+ ],
+ "baselines": [
+  -999.0,
+  -999.0,
+  -999.0,
+  -999.0
+ ],
+ "ppg_score": 0.17170843482017517,
+ "raw_score": 0.11828044056892395,
+ "calibrated": 0.12512464821338654,
+ "risk_level": 0.0,
+ "calibrated_x100": 12.512464821338654,
+ "ppg_score_direkt": 0.17170843482017517,
+ "raw_score_direkt": 0.11828044056892395
+}

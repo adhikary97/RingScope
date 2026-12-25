@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+ring_reader/node_modules/
+
+# Build outputs
+build-*/
+ring_reader/build-*/
+ring_reader/dist/
+ring_reader/ios/App/App/public/
+*.log
+*.log.*
+
+# Xcode
+xcuserdata/
+DerivedData/
+*.xcuserstate
+*.xcworkspace/xcuserdata/
+
+# macOS
+.DS_Store
+
+# Runtime data (NEVER commit)
+oura_history*.ndjson
+oura_computed*.json
+oura_debug*.json
+oura_console.log
+oura_perf_log.json
+oura_auth_key
+oura_device_id
+oura_cloud_token
+
+# Locally supplied upstream and derived model assets (never publish).
+
+__pycache__/
+*.pyc
+node_modules/
+dist/
+output/
+.venv/

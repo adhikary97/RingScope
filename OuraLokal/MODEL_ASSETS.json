@@ -1,0 +1,401 @@
+{
+ "format": 1,
+ "files": {
+  "decompiled/oura_app/com/ouraring/core/model/backend/FeatureDefinitions.java": {
+   "group": "reference",
+   "sha256": "128fa47b261daad82f9a4eba1727352ec625f6bfc7a599fc6efaf21250f9d516"
+  },
+  "decompiled/oura_app/com/ouraring/ecorelibrary/EcoreEncoder.java": {
+   "group": "reference",
+   "sha256": "27e08a313e704f09a54940f6fe73afa9ce2c44920ef82b487932583a58220128"
+  },
+  "decompiled/oura_app/com/ouraring/ecorelibrary/EcoreWrapper.java": {
+   "group": "reference",
+   "sha256": "14a0e41aa423789bfd083eba61e9ccecf599a62bf0b067754140455339b3cd13"
+  },
+  "decompiled/oura_app/com/ouraring/oura/activity/data/workout/j.java": {
+   "group": "reference",
+   "sha256": "89d950a1fbe5bc4ff439da4e7d45256ea334843e73b18da877177e4ab937d331"
+  },
+  "decompiled/oura_app/com/ouraring/oura/activity/realstep/calculation/c.java": {
+   "group": "reference",
+   "sha256": "a4d495660afeb8500f250f45e50f672247799485ed580efb25cf181d4d0b8554"
+  },
+  "decompiled/oura_app/com/ouraring/oura/activity/realstep/calculation/e.java": {
+   "group": "reference",
+   "sha256": "cae4ea3080a7c0c078ddfd0a7b84fa6ce17fb20aad80dc6af72db188ee3616c2"
+  },
+  "decompiled/oura_app/com/ouraring/oura/activity/realstep/model/StepCounterPyTorchModel.java": {
+   "group": "reference",
+   "sha256": "a4431a649a7001bf630fff29383d9747894792e028ede9e65e2103505ce136a1"
+  },
+  "decompiled/oura_app/com/ouraring/oura/activity/realstep/model/StepMotionDecoderPyTorchModel.java": {
+   "group": "reference",
+   "sha256": "cae63629e784722383c18cb35421fb104535c938f1d2daaf5b962188f89d31ef"
+  },
+  "decompiled/oura_app/com/ouraring/oura/activity/workout/o.java": {
+   "group": "reference",
+   "sha256": "2c533b5afc429da56d9b9ed5d0f32cac9cfffd123b5da1e293db0ac4a894f23c"
+  },
+  "decompiled/oura_app/com/ouraring/oura/healthconnect/importexport/steps/GoogleHealthConnectManagerStepsImportKt.java": {
+   "group": "reference",
+   "sha256": "80598e264daa85d1911d5e634037e5b34ea680f2c093a628b2f9e12655a7a06c"
+  },
+  "decompiled/oura_app/com/ouraring/ringeventparser/data/RingEventType.java": {
+   "group": "reference",
+   "sha256": "3dc1e6a6981ce229be027c39ddaa0ff23a71d05886036e35cf66cd285330ccc9"
+  },
+  "models/native/libappecore.so": {
+   "group": "reference",
+   "sha256": "ed18679c385b1941c4303069bf5409c7224746e61add537267eefb58bfe4d05a"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/astd_event_detection_0_1_0.pt": {
+   "group": "reference",
+   "sha256": "cdd99b135ae63992bd27d9c43db636ec196f7aa49b6f495d400c95d6f7cc8a84"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/atlas_2_1_0.pt": {
+   "group": "reference",
+   "sha256": "b6ec5cf66096aaf3bb0aeb9114ba5f6e1bc7ccc9fad24f3ad62620db26535f7e"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/atlas_trendline_1_0_0.pt": {
+   "group": "reference",
+   "sha256": "625399970842f33f29eccca2b2601f2101734ec2adbdb284c9c425fb54d0dae8"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/automatic_activity_detection_3_0_8.pt": {
+   "group": "reference",
+   "sha256": "b10d1ad2f1d40300afe8e37461158baa870a07800233aafedf07ae0a321b87f8"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/automatic_activity_detection_3_1_11.pt": {
+   "group": "reference",
+   "sha256": "130d8a20ee0958b79cd19945a227665fcea709a81867e7d2c4a3aa83324e1159"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/automatic_activity_detection_3_1_12.pt": {
+   "group": "reference",
+   "sha256": "bbeac29cc154b307a7ad7e02bbe54e1e328c4209a50a06dbbfa3464aeefddb30"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/awhr_imputation_1_2_0.pt": {
+   "group": "reference",
+   "sha256": "d52f3fd28611f210ae16fdf9fd03d7387457b3821fc07a508ba6d077c946855c"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/awhr_profile_selector_1_0_1.pt": {
+   "group": "reference",
+   "sha256": "337046911cdbe4fd6820b068dfb7fa8ccb89fc2d765322c82ee9859a4ab38e58"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/cumulative_stress_1_2_2.pt": {
+   "group": "reference",
+   "sha256": "8102cba7432cbef691da2b38a4cfdc9ea40f80a0998ed121c10fd632c17a94cf"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/cva_1_3_0.pt": {
+   "group": "reference",
+   "sha256": "c67b03c772fb086e456604c2fa747bf448fbe93302e0e9436151eed33261fdb0"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/cva_2_1_0.pt": {
+   "group": "reference",
+   "sha256": "b41b69845270952a6dca948c0e6e388433effaee739bc01c44597272b2fba2f0"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/cva_calibrator_1_3_0.pt": {
+   "group": "reference",
+   "sha256": "8ec4cfb45248a7e09489194c1345235e7222407222766558fa22c092141e2635"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/daily_medians_1_1_0.pt": {
+   "group": "reference",
+   "sha256": "9f116ffb05f9f7164a3f0c7c9c087901ce14232e85c003961ee4faf87dba40ba"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/daily_short_term_baselines_1_1_0.pt": {
+   "group": "reference",
+   "sha256": "44fc52459f146b4267eda280103acda113c2fd86b3592eedc45377281054ae35"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/dhrv_imputation_1_1_0.pt": {
+   "group": "reference",
+   "sha256": "a97ca28b6b30fe12612b750445a195da73c73ec714ac1dc553e9dfb57b5caf6a"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/energy_expenditure_1_0_0.pt": {
+   "group": "reference",
+   "sha256": "77592d7c7bfecf640a4047895440b03901bd0561fdfdb7f789f719a8596a3cfc"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/halite_1_2_0.pt": {
+   "group": "reference",
+   "sha256": "1a61c6b23e6f1b0a4a92e2b33b2cc045e0eee13cf540c02b4cb199a6582b0ea5"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/illness_detection_0_5_1.pt": {
+   "group": "reference",
+   "sha256": "eb6541c5c65f2c8df98686a976ecd3a5882ecfddf16ec1b74d6fac21b3088520"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/meal_timing_0_1_0.pt": {
+   "group": "reference",
+   "sha256": "a889531e259228021b286802ab473ac78b275d889c152d1a2d4185954466a31a"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/popsicle_1_6_0.pt": {
+   "group": "reference",
+   "sha256": "9109e2090638153a6f2c4b7aec05cf7b880d954e00e2175e49bcd61e550861ff"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/popsicle_1_8_1.pt": {
+   "group": "reference",
+   "sha256": "69710d7cd0c8cc58c90bef05db0b00567d8f6b5f75b79de3444bb6109d3d0ad3"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/pregnancy_biometrics_0_4_0.pt": {
+   "group": "reference",
+   "sha256": "97434fb945ecad34b98744a1b6e2f48b1dbc7be83d86fdc6bda6ce5dd3dbff78"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/sleepnet_bdi_0_3_0.pt": {
+   "group": "reference",
+   "sha256": "7737509050663ee6f75e473a80ed8963ee6cf032e7e6730ae66f81af7e3026f8"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/sleepnet_bdi_0_4_0.pt": {
+   "group": "reference",
+   "sha256": "02be4bc57ce428fef2c077e61fbc696441cbdeb493074fe1d4af99ca5c09788c"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/sleepnet_moonstone_1_2_0.pt": {
+   "group": "reference",
+   "sha256": "22f16f662efcd35f45de872f931ead508fb2c94d904653657647bcbe93280668"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/sleepstaging_2_6_0.pt": {
+   "group": "reference",
+   "sha256": "08b0df59b7332ed2e78fadda65cb4923ffe521e14b3e8ec06ef62b215283df60"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/step_counter_1_3_0.pt": {
+   "group": "reference",
+   "sha256": "e062373c0b74a281c6aeca098af3fc9a43dbd829147acd13910281f54c29857d"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/steps_motion_decoder_2_0_0.pt": {
+   "group": "reference",
+   "sha256": "4e57aba04b767a68e786fca83ae563a753dc0ae737861035b003d1ad89547989"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/stress_daytime_sensing_1_1_0.pt": {
+   "group": "reference",
+   "sha256": "db132c391f4c3c008532f0c3c9e007419593e042ca8076f254728ac0277e4752"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/stress_resilience_2_2_1.pt": {
+   "group": "reference",
+   "sha256": "51716eb0702a7f3255c275871e8422aabc5c0653e99ad4b6c730268df8c11068"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/training_stress_score_0_2_1.pt": {
+   "group": "reference",
+   "sha256": "b4fc02625b695c1d7d56d613fb93df5fb8d80216e6961310be2182f0864d599f"
+  },
+  "models/originals/apk_7.12.1_und_7.15.0/whr_2_7_1.pt": {
+   "group": "reference",
+   "sha256": "a5ca4f5b903d7dae8509e84c29f357b1190134d61dd6da29fb253142883c06d6"
+  },
+  "models/originals/apk_7.23.0/automatic_activity_detection_3_1_12.pt": {
+   "group": "reference",
+   "sha256": "bbeac29cc154b307a7ad7e02bbe54e1e328c4209a50a06dbbfa3464aeefddb30"
+  },
+  "models/originals/apk_7.23.0/cva_2_1_5.pt": {
+   "group": "reference",
+   "sha256": "e999c6df5c831a672c57a3bce945daea294853ef57427264468df5150b214113"
+  },
+  "models/originals/apk_7.23.0/energy_expenditure_2_1_1.pt": {
+   "group": "reference",
+   "sha256": "10b09196c1818ab800460a7d0d4f1464b1d90d4048bb380ef1e90eaeeb7a0852"
+  },
+  "models/originals/apk_7.23.0/step_counter_1_3_0.pt": {
+   "group": "reference",
+   "sha256": "e062373c0b74a281c6aeca098af3fc9a43dbd829147acd13910281f54c29857d"
+  },
+  "models/originals/apk_7.23.0/steps_motion_decoder_2_0_0.pt": {
+   "group": "reference",
+   "sha256": "4e57aba04b767a68e786fca83ae563a753dc0ae737861035b003d1ad89547989"
+  },
+  "models/originals/apk_7.23.0/stress_resilience_2_2_2.pt": {
+   "group": "reference",
+   "sha256": "e21ff1ef22f363f9524af4500e5c485e1dbda5e4d1d3eac74dc87aac1e83aef8"
+  },
+  "models/originals/apk_7.23.0/training_stress_score_0_2_2.pt": {
+   "group": "reference",
+   "sha256": "d3e3b32a17ee9da67bbb961960a085d3ac4f02fb1d3db41fce8e037b78cccfe8"
+  },
+  "ring_reader/ios/App/App/aad_predictor.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+   "group": "runtime",
+   "sha256": "f699b395d7afdbbe20c2f5769a6fcc250992b45b4d9a26088cd45c7f0ae52819"
+  },
+  "ring_reader/ios/App/App/aad_predictor.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+   "group": "runtime",
+   "sha256": "52c125c6776bc9bb7e87fd7bab6786059f509b01e5a2d1f0ab562ec36008899d"
+  },
+  "ring_reader/ios/App/App/aad_predictor.mlpackage/Manifest.json": {
+   "group": "runtime",
+   "sha256": "c609b9d9bc0f82096a716b0a326172d55ea5eb63a30077d44c6e21b497727936"
+  },
+  "ring_reader/ios/App/App/aad_predictor_hist.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+   "group": "runtime",
+   "sha256": "fa40daf00c51b0b998ee0f6ffa52ddb316dc902ef29192c16d172c0a0b6b52cd"
+  },
+  "ring_reader/ios/App/App/aad_predictor_hist.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+   "group": "runtime",
+   "sha256": "52c125c6776bc9bb7e87fd7bab6786059f509b01e5a2d1f0ab562ec36008899d"
+  },
+  "ring_reader/ios/App/App/aad_predictor_hist.mlpackage/Manifest.json": {
+   "group": "runtime",
+   "sha256": "db83df8eea95f641064ebd8465dbf8ecd3c893a24b4e4c685898e2e42eb89219"
+  },
+  "ring_reader/ios/App/App/aad_segmentation.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+   "group": "runtime",
+   "sha256": "a092c6558b63fcbabc6be379a66e3a6481b5f452e67a149ce20d20cfa7f8cda8"
+  },
+  "ring_reader/ios/App/App/aad_segmentation.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+   "group": "runtime",
+   "sha256": "1e9c28b75336ba89358af1cce3d7a5d926ca87b3e1dad29315b0cbf57812ff97"
+  },
+  "ring_reader/ios/App/App/aad_segmentation.mlpackage/Manifest.json": {
+   "group": "runtime",
+   "sha256": "0847d5df0514aea0b1044113ad68d5df43bf338843f04752df813b19e89bce5f"
+  },
+  "ring_reader/ios/App/App/awhr_impute.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+   "group": "runtime",
+   "sha256": "acd2d145d7c430590926cf81ec21b5854d823b9b17a6caf427a41fb57248e704"
+  },
+  "ring_reader/ios/App/App/awhr_impute.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+   "group": "runtime",
+   "sha256": "3b6bbf9208ebd710fa4dc0bbe193952c37fbb9354e977326e03159ef248223a0"
+  },
+  "ring_reader/ios/App/App/awhr_impute.mlpackage/Manifest.json": {
+   "group": "runtime",
+   "sha256": "df4caa6ef06e832bd7a49fad0ad82c9054975dd0a1b3d0925a848aa286a4dfa7"
+  },
+  "ring_reader/ios/App/App/cva_ppgt_net.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+   "group": "runtime",
+   "sha256": "5f53b328aadd3b6a56bb2a8091bf85d0399d5f8dfd68643ddd7316313d33939b"
+  },
+  "ring_reader/ios/App/App/cva_ppgt_net.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+   "group": "runtime",
+   "sha256": "cd027d117cc5e3ab43d470bdfa23f84e86927be2219484ee6ce6104d5618f465"
+  },
+  "ring_reader/ios/App/App/cva_ppgt_net.mlpackage/Manifest.json": {
+   "group": "runtime",
+   "sha256": "ba8f92161c8393d8f50396643f4bb24ee8d08aafa9438d867a84b5b5c581dd48"
+  },
+  "ring_reader/ios/App/App/ee_hr.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+   "group": "runtime",
+   "sha256": "2cf528220c51a85c5db57d348d239847f7b89d7327f400080fa2b918dd62b5b1"
+  },
+  "ring_reader/ios/App/App/ee_hr.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+   "group": "runtime",
+   "sha256": "d9bb08c0464b60cfee09d83866694e37535ee4d0874c786935f7f0d7e2b8c85a"
+  },
+  "ring_reader/ios/App/App/ee_hr.mlpackage/Manifest.json": {
+   "group": "runtime",
+   "sha256": "d71a4a0f8e34795ca754a83635b42897e3895e01e5d01ffb04acc00e1834dffc"
+  },
+  "ring_reader/ios/App/App/ee_no_hr.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+   "group": "runtime",
+   "sha256": "c045c4cb11fcbc33c2cb8f8c4d55f6b7c4843a371f9d126f45919bd4bcbf7aaf"
+  },
+  "ring_reader/ios/App/App/ee_no_hr.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+   "group": "runtime",
+   "sha256": "1b809764e261ccd1cabfb8dc198dad744d27ae17ea3ea112ff473e857602a7e8"
+  },
+  "ring_reader/ios/App/App/ee_no_hr.mlpackage/Manifest.json": {
+   "group": "runtime",
+   "sha256": "ac499453666793485c6a799c86333d7f85f54093561a0d7215dee3dcba16de28"
+  },
+  "ring_reader/ios/App/App/halite_pulsenet.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+   "group": "runtime",
+   "sha256": "b7540a34280b92f3b9f26dda3c5134a67e5fe9b71e1db0144b9af16f1a95d023"
+  },
+  "ring_reader/ios/App/App/halite_pulsenet.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+   "group": "runtime",
+   "sha256": "35f3a6c57098ad325de3ebb992beffe753d50cbe15460a5fc76f7d7e8cd97503"
+  },
+  "ring_reader/ios/App/App/halite_pulsenet.mlpackage/Manifest.json": {
+   "group": "runtime",
+   "sha256": "9fe19d28dc33464b38c8bc8a96c7d8be53ed000f37f15204ed61bbb7f18f6c8a"
+  },
+  "ring_reader/ios/App/App/illness_net.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+   "group": "runtime",
+   "sha256": "b7d842209568057ebd7db2b6237ff91bf41c908fefde2da4661f6797e1ef725f"
+  },
+  "ring_reader/ios/App/App/illness_net.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+   "group": "runtime",
+   "sha256": "46793916d1f383aebc2ca49b1f38e713108d0013c922ecce3ae93cad8b60afb2"
+  },
+  "ring_reader/ios/App/App/illness_net.mlpackage/Manifest.json": {
+   "group": "runtime",
+   "sha256": "c4346cb532f44c882abe8fc03b896f98936588792e6dc9650fe22c1e9d83d220"
+  },
+  "ring_reader/ios/App/App/sleepnet_bdi_net.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+   "group": "runtime",
+   "sha256": "1236f2daa1ec08a32ee14d86ac1ef44e6f33fe728bbf0cb5d98a501d5d51c385"
+  },
+  "ring_reader/ios/App/App/sleepnet_bdi_net.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+   "group": "runtime",
+   "sha256": "66df22c4d1329aac0ecafedf093d471b36b335ec762b1032af2b7eee6f30a3a2"
+  },
+  "ring_reader/ios/App/App/sleepnet_bdi_net.mlpackage/Manifest.json": {
+   "group": "runtime",
+   "sha256": "0d4c0957594ad71d5799a07abebf8bf1c8a3b22795467792e9f80f96079a2cf8"
+  },
+  "ring_reader/ios/App/App/sleepnet_moonstone_net.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+   "group": "runtime",
+   "sha256": "0c055c089862a652499ffa269a96e558599a20da6e0c842e6a51c602948a11be"
+  },
+  "ring_reader/ios/App/App/sleepnet_moonstone_net.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+   "group": "runtime",
+   "sha256": "69f907362d0c13c354f2bc28c15e999f660aa117addeeb65091330941eb89ffd"
+  },
+  "ring_reader/ios/App/App/sleepnet_moonstone_net.mlpackage/Manifest.json": {
+   "group": "runtime",
+   "sha256": "17a331e56ac1c0bd6f8fae4160488bbf05d65197f7bada9ce335774ab2b14a06"
+  },
+  "ring_reader/ios/App/App/whr_unet.mlpackage/Data/com.apple.CoreML/model.mlmodel": {
+   "group": "runtime",
+   "sha256": "1b564c03320d3a093e26b63d055c6d5fe5816f412ff83454332f6659cae51e94"
+  },
+  "ring_reader/ios/App/App/whr_unet.mlpackage/Data/com.apple.CoreML/weights/weight.bin": {
+   "group": "runtime",
+   "sha256": "fe2854ffb6f6f52f16724e3aa5cb2a35eeeedb403e8985d13f8dc3d8e0a7b81b"
+  },
+  "ring_reader/ios/App/App/whr_unet.mlpackage/Manifest.json": {
+   "group": "runtime",
+   "sha256": "82e41516e7f7e488fa9ac240a16596d486c180557ab6fac1bd6da5a5f8ed1d4f"
+  },
+  "ring_reader/public/v2ir.bin.gz": {
+   "group": "runtime",
+   "sha256": "784b2b0d0b95623007628f4a49c903ce213ec8c34652f04d24568d10542e54f0"
+  },
+  "ring_reader/src/aadAnchors.ts": {
+   "group": "runtime",
+   "sha256": "1e5ac3214125e5ef2d2852ad89139f877a9b040d9426b33cbc9ffb298b90a07f",
+   "size": 287498
+  },
+  "ring_reader/src/aadHistoryWeights.ts": {
+   "group": "runtime",
+   "sha256": "1317c2fac8781a954da2312782dd54e1133ccc87babecebdba2cdc65722f7784",
+   "size": 124369
+  },
+  "ring_reader/src/cvaWeights.ts": {
+   "group": "runtime",
+   "sha256": "a15563789f57739987639382580c60ab9df65189785578adecd496888c5d9856",
+   "size": 45564
+  },
+  "ring_reader/src/dhrvWeights.ts": {
+   "group": "runtime",
+   "sha256": "17a2fa1dd4d75f87bb085271dc7fe2b4651240fed5a909396dc949ed1d0584d9",
+   "size": 94689
+  },
+  "ring_reader/src/eeFeatures.ts": {
+   "group": "runtime",
+   "sha256": "b621130ba128f04ce95eabbb02ce57c283dae9e469f0bdb6e9440b6f602a60ac",
+   "size": 2704
+  },
+  "ring_reader/src/haliteWeights.ts": {
+   "group": "runtime",
+   "sha256": "ed0e5ea0fd8e44578870a68ce2f6778a056f27bf13338308104956a3a397d5b5",
+   "size": 122143
+  },
+  "ring_reader/src/stepsWeights.ts": {
+   "group": "runtime",
+   "sha256": "6a4bbfdca67b94d731f7c138fa7ccaf07c84f0d5d51747543cb00f60aad63b05",
+   "size": 167628
+  },
+  "ring_reader/src/trainingStressWeights.ts": {
+   "group": "runtime",
+   "sha256": "28a2aefd2a7f158d7125aa4cb27c1715b73ace44dc0a8faa82a9f35d3a8b0ce1",
+   "size": 13910
+  },
+  "tools/aad_build/aad_3_1_12_ohne_append.pt": {
+   "group": "reference",
+   "sha256": "87c3e868c6adcb5435d0ef2be8f86c6a8184e829853c8855a1c7f0d9570fc654"
+  }
+ }
+}
