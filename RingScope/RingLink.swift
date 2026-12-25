@@ -597,6 +597,14 @@ final class RingLink: NSObject, ObservableObject, CBCentralManagerDelegate, CBPe
         } catch { return false }
     }
 
+    // Returns nil if the walk or the count can't support a calibration.
+    func calibrateSteps(with walk: ActivityLog, counted: Int) throws -> Int? {
+        guard let archive else { throw RingArchive.Failure.storage }
+        let steps = try archive.calibrateSteps(with: walk, counted: counted)
+        if steps != nil { try updateOverview(archive) }
+        return steps
+    }
+
     private func saveReading(_ feature: RingFeature, data: Data, bpm: Int) -> Bool {
         let hex = data.dropFirst(7).map { String(format: "%02x", $0) }.joined()
         guard heartReadings.last(where: { $0.feature == feature })?.hex != hex else { return true }

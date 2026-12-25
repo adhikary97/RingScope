@@ -525,6 +525,60 @@ func testStepActivity() throws {
 }
 try testStepActivity()
 print("Delayed activity, missing bins, step calibration, replay, storage and ring isolation passed")
+func testWalkCalibration() throws {
+    func check(_ passed: Bool, line: UInt = #line) { precondition(passed, "Failed at line \(line)") }
+    let root = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
+    defer { try? FileManager.default.removeItem(at: root) }
+    let id = Data([97]), now = Date(timeIntervalSince1970: 1_800_000_000)
+    let body = String(repeating: "01", count: 14)
+    let walked = [(400,0x47,"1b0000001c"),(700,0x47,"1600000012"),(250,0x7e,body),(251,0x7f,body),
+                  (550,0x7e,body),(551,0x7f,body)].map { SensorRecord(ringTicks: $0.0, type: $0.1, payloadHex: $0.2) }
+    let db = try RingArchive(id, directory: root)
+    _ = try db.saveBatch(.init(id: id, start: 0, last: 700, records: walked, received: now))
+    try db.markSynced(at: now, battery: 70)
+    let from = now.addingTimeInterval(-60), to = now.addingTimeInterval(1)
+    let walk = ActivityLog(kind: .walk, start: from, firstBoundary: 0, end: to, lastBoundary: 700)
+    // Activity levels arrive minutes after a walk. Wait for them.
+    check(try db.calibrateSteps(with: walk, counted: 100) == nil)
+    _ = try db.saveBatch(.init(id: id, start: 700, last: 1900,
+        records: [SensorRecord(ringTicks: 1900, type: 0x50, payloadHex: "0025ff0c")], received: now))
+    let running = ActivityLog(kind: .walk, start: from, firstBoundary: 0, end: nil, lastBoundary: nil)
+    let workout = ActivityLog(kind: .workout, start: from, firstBoundary: 0, end: to, lastBoundary: 700)
+    check(try db.calibrateSteps(with: running, counted: 100) == nil)
+    check(try db.calibrateSteps(with: workout, counted: 100) == nil)
+    check(try db.calibrateSteps(with: walk, counted: 5) == nil && db.stepCalibration == nil)
+    check(try db.calibrateSteps(with: walk, counted: 100) == 100)
+    check(try db.estimatedSteps(in: walk) == 100)
+
+    // The clock origin is late when the first sync finds only older events.
+    // The result must still describe the windows that the walk's row sums.
+    let late = try RingArchive(Data([96]), directory: root)
+    var events = [SensorRecord(ringTicks: 1, type: 0x46, payloadHex: "800c")]
+    for i in 1...12 {
+        let tick = UInt32(i * 300)
+        events.append(.init(ringTicks: tick, type: 0x47, payloadHex: "1b0000001c"))
+        for part in [100, 160] as [UInt32] {
+            events.append(.init(ringTicks: tick - part, type: 0x7e, payloadHex: body))
+            events.append(.init(ringTicks: tick - part + 1, type: 0x7f, payloadHex: body))
+        }
+    }
+    _ = try late.saveBatch(.init(id: Data([96]), start: 0, last: 600, records: events.filter { $0.ringTicks <= 600 }, received: now))
+    try late.markSynced(at: now.addingTimeInterval(45), battery: 70)
+    try late.startActivity(.walk, at: now.addingTimeInterval(45))
+    _ = try late.saveBatch(.init(id: Data([96]), start: 600, last: 3600, records: events, received: now))
+    try late.markSynced(at: now.addingTimeInterval(300), battery: 70)
+    try late.endActivity(at: now.addingTimeInterval(300))
+    let levels = SensorRecord(ringTicks: 4200, type: 0x50, payloadHex: "00" + String(repeating: "25", count: 8))
+    _ = try late.saveBatch(.init(id: Data([96]), start: 3600, last: 4200, records: [levels], received: now))
+    let logged = try late.activities()[0]
+    let estimate = try late.estimatedSteps(in: logged) ?? 0
+    let result = try late.calibrateSteps(with: logged, counted: estimate + 40)
+    precondition(estimate > 400 && result != nil)
+    check(try late.estimatedSteps(in: logged) == result)
+}
+try testWalkCalibration()
+print("Calibration from a finished walk passed")
+
 
 func testSustainedPulse() {
     let start = Date(timeIntervalSince1970:1_800_000_000)

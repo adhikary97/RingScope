@@ -335,9 +335,14 @@ extension RingArchive {
     // Only calibrate a verified continuous walk with activity coverage.
     // Recompute from unscaled data so a replay can never compound the factor.
     func calibrateSteps(in interval: DateInterval, measured: Int) throws -> Int? {
-        guard let epoch, (40...5000).contains(measured) else { return nil }
+        guard let epoch else { return nil }
         let first = UInt32(clamping: Int64((interval.start.timeIntervalSince1970 - epoch)*10))
         let last = UInt32(clamping: Int64((interval.end.timeIntervalSince1970 - epoch)*10))
+        return try calibrateSteps(from: first, through: last, measured: measured)
+    }
+
+    private func calibrateSteps(from first: UInt32, through last: UInt32, measured: Int) throws -> Int? {
+        guard (40...5000).contains(measured), first <= last else { return nil }
         let context = try records(from: UInt32(clamping:Int64(first)-StepEstimate.context),
                                   through: UInt32(clamping:Int64(last)+StepEstimate.context), kind:.walk)
         let model = StepEstimate.evaluate(context)
@@ -364,6 +369,13 @@ extension RingArchive {
             throw error
         }
         return result
+    }
+
+    // Use the walk's own tick boundaries, which estimatedSteps sums. Dates are
+    // estimates and can be off by enough to take in a different set of windows.
+    func calibrateSteps(with walk: ActivityLog, counted: Int) throws -> Int? {
+        guard walk.kind == .walk, let last = walk.lastBoundary, last > walk.firstBoundary else { return nil }
+        return try calibrateSteps(from: walk.firstBoundary + 1, through: last, measured: counted)
     }
 
     func estimatedSteps(in session: ActivityLog) throws -> Int? {

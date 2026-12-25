@@ -337,7 +337,8 @@ struct MetricView: View {
                                 Text("No readings between these syncs.").foregroundStyle(.secondary)
                             }
                         }
-                        if kind != .walk { RecordSections(records: interval, readings: samples, epoch: link.archive?.epoch) }
+                        if kind == .walk { WalkCalibration(walk: activity, link: link) }
+                        else { RecordSections(records: interval, readings: samples, epoch: link.archive?.epoch) }
                     }.navigationTitle(activity.label)
                 } label: {
                     HStack {
@@ -354,6 +355,52 @@ struct MetricView: View {
             }
         } header: { Text("Manual sessions") }
         footer: { Text("Starting and ending a session triggers a sync. Your label groups ring records between those two syncs. Wait for each sync to finish. The ring chooses when to sample.") }
+    }
+}
+
+// Lets one walk with a known count adjust the estimate.
+private struct WalkCalibration: View {
+    let walk: ActivityLog
+    @ObservedObject var link: RingLink
+    @State private var entry = ""
+    @State private var feedback: String?
+    @State private var failed = false
+    @FocusState private var editing: Bool
+
+    // Number pads can enter digits other than 0 to 9.
+    private var counted: Int? {
+        let digits = entry.trimmingCharacters(in: .whitespaces).map(\.wholeNumberValue)
+        guard (1...4).contains(digits.count), digits.allSatisfy({ (0...9).contains($0 ?? -1) }) else { return nil }
+        return digits.reduce(0) { $0 * 10 + ($1 ?? 0) }
+    }
+
+    private func calibrate() {
+        editing = false
+        failed = true
+        guard let counted, (40...5000).contains(counted) else {
+            feedback = "Enter a whole number from 40 to 5,000."
+            return
+        }
+        do {
+            guard let steps = try link.calibrateSteps(with: walk, counted: counted) else {
+                feedback = "This walk can’t be used with that count. If it just ended, sync again about 15 minutes later, when its activity levels have arrived. Walks with a stop, or a slow or very fast stretch, can’t be used, and the count must be close to the estimate."
+                return
+            }
+            failed = false
+            feedback = "Calibrated. This walk is now \(steps.formatted()) steps. Walks at a similar pace were updated."
+            entry = ""
+        } catch { feedback = "Couldn’t complete the calibration. Unlock the iPhone and try again." }
+    }
+
+    var body: some View {
+        Section {
+            TextField("Steps you counted", text: $entry).keyboardType(.numberPad).focused($editing)
+            Button("Calibrate with this walk", action: calibrate).disabled(entry.isEmpty || link.syncing).tint(mint)
+            if let feedback { Text(feedback).font(.caption).foregroundStyle(failed ? Color.orange : .secondary) }
+        } header: { Text("Calibrate steps") }
+        footer: {
+            Text("Count your steps on a steady, brisk walk of a few minutes without stops. Your count must be between 30% below and 40% above the uncalibrated estimate. A new calibration replaces the last one.")
+        }
     }
 }
 
