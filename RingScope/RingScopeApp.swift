@@ -355,6 +355,16 @@ private struct Dashboard: View {
             if let issue = link.issue {
                 Text(issue).font(.caption).foregroundStyle(.orange)
             }
+            if link.canRegisterAgain {
+                Button("Set up after a factory reset") { link.afterReset() }.tint(mint).padding(.vertical, 10)
+            }
+            if link.phase == .offerSetup {
+                Text(link.message).font(.subheadline)
+                HStack(spacing: 20) {
+                    Button("Register saved key") { link.setUpThisRing() }.tint(mint)
+                    Button("Skip setup") { link.skipSetup() }.tint(.white)
+                }.padding(.vertical, 10)
+            }
             if link.phase == .choosing {
                 ForEach(link.candidates) { item in
                     Button("\(item.name) · \(item.signal)") { link.connect(item) }.tint(mint)
@@ -642,9 +652,14 @@ private struct Dashboard: View {
                         Text("Includes connection status, versions and any battery level. Includes record counts. Excludes keys, device identifiers and raw readings.")
                     }
                 }
-                if link.canVerifySavedKey {
+                if link.canVerifySavedKey || link.canRegisterAgain {
                     Section {
-                        Button("Set up after a factory reset") { showSession = false; link.afterReset() }
+                        Button("Set up after a factory reset") {
+                            // The confirmation is on the overview.
+                            showSession = false
+                            selectedMetric = nil
+                            link.afterReset()
+                        }
                     } footer: {
                         Text("For the same ring after a completed factory reset. The app will ask before sending the saved key.")
                     }
