@@ -1,0 +1,6 @@
+# Tested on macOS arm64 with Python 3.12.13. Reference engines stay local.
+torch==2.5.1
+numpy==2.5.1
+scikit-image==0.26.0
+unicorn==2.1.4
+capstone==5.0.7

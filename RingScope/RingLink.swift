@@ -421,12 +421,12 @@ final class RingLink: NSObject, ObservableObject, CBCentralManagerDelegate, CBPe
     private func reportCoverage(_ store: RingArchive) {
         let args = CommandLine.arguments
         if let i = args.firstIndex(of: "-auditPulseUntil"), i+1 < args.count,
-           let reference = Double(args[i+1]), let epoch = store.epoch,
+           let reference = Double(args[i+1]), let clock = store.clock,
            let events = try? store.records(in: DateInterval(start: Date(timeIntervalSince1970: reference-3600),
                                                            end: Date(timeIntervalSince1970: reference))) {
             let study = Coverage(records: events)
             func stamp(_ tick: UInt32) -> String {
-                Date(timeIntervalSince1970: epoch + Double(tick)/10).formatted(date: .omitted, time: .standard)
+                clock.date(at: tick).formatted(date: .omitted, time: .standard)
             }
             for gap in study.gaps {
                 note("Pulse gap \(stamp(gap.start)) – \(stamp(gap.end)) · \(gap.duration) · \(gap.rejected) rejected · \(gap.unsupported) undecoded · \(gap.other) other · \(gap.motion) motion")
@@ -1408,8 +1408,8 @@ final class RingLink: NSObject, ObservableObject, CBCentralManagerDelegate, CBPe
             note("Exercise sensor packets · \(rawRecords.filter { $0.type == 0x73 || $0.type == 0x74 }.count)")
             for category in grouped.keys.sorted() { note("\(category) records • \(grouped[category]!.count)") }
             note("Heart samples · \(overview[.pulse]?.count ?? 0) in current chart")
-            if let epoch = archive.epoch, let saved = try? archive.state() {
-                let lag = Date().timeIntervalSince1970 - (epoch + Double(saved.cursor)/10)
+            if let clock = archive.clock, let saved = try? archive.state() {
+                let lag = Date().timeIntervalSince(clock.date(at: saved.cursor))
                 note("Estimated clock offset · \(Int(lag)) s at last event")
                 let n = overview.values.reduce(0) { $0 + $1.points.count }
                 note("Chart bins · \(n)")

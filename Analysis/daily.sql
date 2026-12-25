@@ -22,7 +22,8 @@ WITH series(code, name, units, is_total) AS (
            CASE WHEN s.is_total THEN sum(p.total) ELSE sum(p.total) / sum(p.n) END AS result,
            CASE WHEN NOT s.is_total THEN min(p.low) END AS low,
            CASE WHEN NOT s.is_total THEN max(p.high) END AS high
-    FROM points p JOIN series s ON s.code = p.channel CROSS JOIN mapping m
+    FROM points p JOIN series s ON s.code = p.channel JOIN mapping m ON m.first_tick=(
+        SELECT max(first_tick) FROM mapping WHERE first_tick<=p.tick)
     GROUP BY day, s.code
     UNION ALL
     SELECT date(observed,'unixepoch','localtime') AS day, 'Battery', 'percent',
@@ -35,7 +36,9 @@ WITH series(code, name, units, is_total) AS (
     UNION ALL
     SELECT date(m.origin + o.tick / 10.0,'unixepoch','localtime') AS day, 'Optical recordings', 'recordings',
            count(*), 'total', count(*), NULL, NULL
-    FROM optical_starts o CROSS JOIN mapping m GROUP BY day
+    FROM optical_starts o JOIN mapping m ON m.first_tick=(
+        SELECT max(first_tick) FROM mapping WHERE first_tick<=o.tick)
+    GROUP BY day
 )
 SELECT day, name, units, observations, aggregation, round(result, 2) AS value, low, high
 FROM daily ORDER BY day, name;

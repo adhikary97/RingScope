@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0b0e14;
+  --color-bg2: #11151f;
+  --color-card: #151a26;
+  --color-card2: #1b2130;
+  --color-line: #232a3a;
+  --color-tx: #eef2fb;
+  --color-mut: #8b94a9;
+  --color-faint: #5f6980;
+  --color-readiness: #7c5cff;
+  --color-sleep: #4aa8ff;
+  --color-activity: #22c58b;
+  --color-warn: #ffb020;
+  --color-coral: #ff6b6b;
+}
+
+/* Helle Palette (Einstellungen → Darstellung „Hell" bzw. „System" bei hellem OS). Überschreibt die @theme-Variablen. */
+[data-theme="light"] {
+  --color-bg: #f3f5fa;
+  --color-bg2: #e8ecf4;
+  --color-card: #ffffff;
+  --color-card2: #eef1f7;
+  --color-line: #d7dde9;
+  --color-tx: #151b2b;
+  --color-mut: #566079;
+  --color-faint: #8790a6;
+  --color-readiness: #6247e6;
+  --color-sleep: #2d86dd;
+  --color-activity: #159f6d;
+  --color-warn: #cf8a00;
+  --color-coral: #dc5050;
+  color-scheme: light;
+}
+[data-theme="light"] .starry-sky { opacity: 0.25; }
+
+html,
+body,
+#root {
+  min-height: 100%;
+  /* Nichts darf die Seite breiter als den Bildschirm machen — sonst verschiebt
+     sich das ganze Layout seitlich und Text wird am Rand abgeschnitten. */
+  max-width: 100%;
+  overflow-x: hidden;
+}
+html {
+  background-color: var(--color-bg);
+}
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  background-image:
+    radial-gradient(1100px 560px at 50% -8%, #141a2b 0%, rgba(20, 26, 43, 0) 62%);
+  background-attachment: fixed;
+  color: var(--color-tx);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+.tnum {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- Ruhiger Sternenhimmel (nur Heute-Seite) --------------------------------
+   Eine FIXE Ebene hinter dem Inhalt: dezenter Verlauf + ein paar Sterne (als
+   SVG, siehe StarrySky in oura.tsx). position:fixed → wird beim Scrollen NICHT
+   neu gezeichnet (kein Ruckeln), pointer-events:none → fängt keine Tipps ab,
+   z-index:-1 → liegt über dem Body-Hintergrund, aber unter allen Karten.
+   Kein Bild, self-contained, theme-tauglich. */
+.starry-sky {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(130% 90% at 50% -12%, #182034 0%, rgba(11, 14, 20, 0) 58%),
+    radial-gradient(80% 55% at 82% 6%, rgba(124, 92, 255, 0.1) 0%, rgba(11, 14, 20, 0) 60%),
+    radial-gradient(70% 45% at 12% 4%, rgba(74, 168, 255, 0.07) 0%, rgba(11, 14, 20, 0) 60%);
+}
+.starry-sky svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+@keyframes star-tw {
+  0%, 100% { opacity: 0.18; }
+  50% { opacity: 0.7; }
+}
+.star-tw {
+  animation: star-tw 4.5s ease-in-out infinite;
+}
+/* Ruhe-Wunsch respektieren: kein Funkeln, wenn der Nutzer weniger Bewegung will. */
+@media (prefers-reduced-motion: reduce) {
+  .star-tw { animation: none; }
+}
+/* Heller OS-Modus: den Nachthimmel deutlich zurücknehmen, damit er nicht stört. */
+@media (prefers-color-scheme: light) {
+  .starry-sky { opacity: 0.4; }
+}
+
+/* Seitenmenü gleitet von links herein. */
+@keyframes drawer-in {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+.drawer-in {
+  animation: drawer-in 0.24s cubic-bezier(0.3, 0.8, 0.3, 1);
+}
+@media (prefers-reduced-motion: reduce) {
+  .drawer-in { animation: none; }
+}

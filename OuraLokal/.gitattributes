@@ -1,0 +1,17 @@
+# Normalize line endings
+* text=auto eol=lf
+
+# Binary files
+*.mlpackage/** binary
+*.pt binary
+*.so binary
+*.ipa binary
+*.npy binary
+*.bin binary
+*.png binary
+*.jpg binary
+*.pdf binary
+
+# Ensure model bundles do not confuse diff
+models/** -diff
+ring_reader/ios/**/*.mlpackage/** -diff

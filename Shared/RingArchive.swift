@@ -7,7 +7,7 @@ final class RingArchive {
     private var db: OpaquePointer?
     private static let transient = unsafeBitCast(-1, to: sqlite3_destructor_type.self)
     let id: Data
-    private(set) var epoch: TimeInterval?
+    private(set) var clock: RingClock?
     private(set) var stepCalibration: StepEstimate.Calibration?
 
     init(_ id: Data, directory: URL = .applicationSupportDirectory) throws {
@@ -48,7 +48,7 @@ final class RingArchive {
                                     activity:sqlite3_column_double(s,2))
         }
         try migrate()
-        try rows("SELECT origin FROM mapping LIMIT 1") { epoch = sqlite3_column_double($0, 0) }
+        try loadClock()
     }
 
     deinit { sqlite3_close(db) }
@@ -138,13 +138,35 @@ final class RingArchive {
         do {
             try execute("""
                 UPDATE sync SET updated=\(now),battery=\(level) WHERE singleton=1;
-                INSERT OR IGNORE INTO mapping SELECT 1, updated-checkpoint/10.0
+                INSERT OR IGNORE INTO mapping(id,origin) SELECT 1, updated-checkpoint/10.0
                     FROM sync WHERE checkpoint>0;
                 INSERT OR REPLACE INTO polls VALUES(\(now),\(level));
                 """)
+            try followStoppedClock(at: now)
             try execute("COMMIT")
         } catch { try? execute("ROLLBACK"); throw error }
-        try rows("SELECT origin FROM mapping LIMIT 1") { epoch = sqlite3_column_double($0, 0) }
+        try loadClock()
+    }
+
+    private func loadClock() throws {
+        var segments = [RingClock.Segment]()
+        try rows("SELECT first_tick,origin FROM mapping") { s in
+            segments.append(.init(first: UInt32(clamping: sqlite3_column_int64(s, 0)), origin: sqlite3_column_double(s, 1)))
+        }
+        clock = RingClock(segments)
+    }
+
+    // A delay alone could be a quiet ring. Start a new segment only if the ring
+    // also reported that it was shutting down since the last known origin.
+    private func followStoppedClock(at now: TimeInterval) throws {
+        try execute("""
+            INSERT INTO mapping(id,first_tick,origin)
+            SELECT m.id+1, stop.tick+1, \(now)-s.checkpoint/10.0
+            FROM sync s, (SELECT id,first_tick,origin FROM mapping ORDER BY first_tick DESC LIMIT 1) m,
+                 (SELECT max(tick) tick FROM records WHERE tag=69 AND body LIKE '__\(SensorRecord.hibernation)') stop
+            WHERE stop.tick>=m.first_tick AND stop.tick<s.checkpoint
+              AND \(now)-s.checkpoint/10.0 > m.origin+\(RingClock.tolerance)
+            """)
     }
 
     func records(from: UInt32 = 0, through: UInt32 = .max, limit: Int? = nil, kind: Metric = .all, signal: Signal? = nil) throws -> [SensorRecord] {
@@ -230,7 +252,7 @@ extension RingArchive {
     private func migrate() throws {
         var version: Int32 = 0
         try rows("PRAGMA user_version") { version = sqlite3_column_int($0, 0) }
-        guard version <= 3 else { throw Failure.storage }
+        guard version <= 4 else { throw Failure.storage }
         if version == 1 || version == 2 {
             // Existing installs already have raw history and all other
             // indexes. Backfill just the new series in the same transaction.
@@ -243,14 +265,29 @@ extension RingArchive {
                 try? execute("ROLLBACK")
                 throw error
             }
+            version = 3
+        }
+        if version == 3 {
+            // The existing origin covers all earlier ticks.
+            try execute("BEGIN IMMEDIATE")
+            do {
+                try execute("""
+                    ALTER TABLE mapping ADD COLUMN first_tick INTEGER NOT NULL DEFAULT 0;
+                    PRAGMA user_version=4;
+                    """)
+                try execute("COMMIT")
+            } catch {
+                try? execute("ROLLBACK")
+                throw error
+            }
             return
         }
         guard version == 0 else { return }
         try execute("BEGIN IMMEDIATE")
         do {
             try execute("""
-                CREATE TABLE mapping(id INTEGER PRIMARY KEY, origin REAL NOT NULL);
-                INSERT INTO mapping SELECT 1,updated-checkpoint/10.0 FROM sync
+                CREATE TABLE mapping(id INTEGER PRIMARY KEY, origin REAL NOT NULL, first_tick INTEGER NOT NULL DEFAULT 0);
+                INSERT INTO mapping(id,origin) SELECT 1,updated-checkpoint/10.0 FROM sync
                     WHERE checkpoint>0 AND updated IS NOT NULL;
                 CREATE TABLE polls(observed REAL PRIMARY KEY, level INTEGER);
                 INSERT INTO polls SELECT updated,battery FROM sync WHERE updated IS NOT NULL;
@@ -262,7 +299,7 @@ extension RingArchive {
                 CREATE TABLE counts(tag INTEGER PRIMARY KEY, n INTEGER NOT NULL);
                 """)
             try index(records())
-            try execute("PRAGMA user_version=3")
+            try execute("PRAGMA user_version=4")
             try execute("COMMIT")
         } catch {
             try? execute("ROLLBACK")
@@ -335,9 +372,10 @@ extension RingArchive {
     // Only calibrate a verified continuous walk with activity coverage.
     // Recompute from unscaled data so a replay can never compound the factor.
     func calibrateSteps(in interval: DateInterval, measured: Int) throws -> Int? {
-        guard let epoch, (40...5000).contains(measured) else { return nil }
-        let first = UInt32(clamping: Int64((interval.start.timeIntervalSince1970 - epoch)*10))
-        let last = UInt32(clamping: Int64((interval.end.timeIntervalSince1970 - epoch)*10))
+        guard let clock, (40...5000).contains(measured) else { return nil }
+        let ranges = clock.ticks(in: interval)
+        guard ranges.count == 1 else { return nil }
+        let first = ranges[0].lowerBound, last = ranges[0].upperBound
         let context = try records(from: UInt32(clamping:Int64(first)-StepEstimate.context),
                                   through: UInt32(clamping:Int64(last)+StepEstimate.context), kind:.walk)
         let model = StepEstimate.evaluate(context)
@@ -395,12 +433,12 @@ extension RingArchive {
         """
 
     func opticalStarts(in period: DateInterval) throws -> [UInt32] {
-        guard let epoch else { return [] }
-        let from = (period.start.timeIntervalSince1970-epoch)*10
-        let until = (period.end.timeIntervalSince1970-epoch)*10
+        guard let clock else { return [] }
         var starts = [UInt32]()
-        try rows("\(Self.opticalStarts) AND r.tick>=\(from) AND r.tick<\(until) ORDER BY r.tick DESC") { s in
-            starts.append(UInt32(clamping:sqlite3_column_int64(s,0)))
+        for range in clock.ticks(in: period).reversed() {
+            try rows("\(Self.opticalStarts) AND r.tick BETWEEN \(range.lowerBound) AND \(range.upperBound) ORDER BY r.tick DESC") { s in
+                starts.append(UInt32(clamping:sqlite3_column_int64(s,0)))
+            }
         }
         return starts
     }
@@ -442,8 +480,6 @@ extension RingArchive {
         let phoneTime = signal == .charge || signal == .workoutPulse
         let scale = phoneTime ? 1.0 : 10.0
         let begin = end.timeIntervalSince1970 - horizon.span
-        let lower = (begin - (phoneTime ? 0 : epoch ?? 0)) * scale
-        let upper = lower + horizon.span * scale
         let step = horizon.interval * scale
         let source: String
         switch signal {
@@ -456,27 +492,41 @@ extension RingArchive {
         default: source = "points"
         }
         let predicate = source == "points" ? "channel=\(signal.rawValue) AND " : ""
-        let first = compare ? lower - horizon.span * scale : lower
-        let sql = """
-            SELECT CAST((tick-(\(first)))/\(step) AS INTEGER),sum(total),sum(n),min(low),max(high)
-            FROM \(source) WHERE \(predicate) tick>=\(first) AND tick<\(upper) GROUP BY 1 ORDER BY 1
-            """
+        let spans = phoneTime ? [RingClock.Span(ticks:0...UInt32.max,origin:0)]
+            : clock?.spans ?? [RingClock.Span(ticks:0...UInt32.max,origin:0)]
+        // Two segments can meet inside one bucket.
+        var bins = [Int:(sum: Double, n: Int, low: Double, high: Double)]()
+        for span in spans {
+            let lower = (begin - span.origin) * scale
+            let upper = lower + horizon.span * scale
+            let first = compare ? lower - horizon.span * scale : lower
+            let sql = """
+                SELECT CAST((tick-(\(first)))/\(step) AS INTEGER),sum(total),sum(n),min(low),max(high)
+                FROM \(source) WHERE \(predicate) tick>=\(max(first,Double(span.ticks.lowerBound)))
+                AND tick<\(min(upper,Double(span.ticks.upperBound)+1)) GROUP BY 1
+                """
+            try rows(sql) { s in
+                let i = Int(sqlite3_column_int(s,0)) - (compare ? horizon.bins : 0)
+                let sum = sqlite3_column_double(s,1), n = Int(sqlite3_column_int64(s,2))
+                guard n > 0 else { return }
+                let low = sqlite3_column_double(s,3), high = sqlite3_column_double(s,4)
+                let bin = bins[i] ?? (0,0,low,high)
+                bins[i] = (bin.sum+sum,bin.n+n,min(bin.low,low),max(bin.high,high))
+            }
+        }
         var points = [Bucket]()
         var previousSum = 0.0, previousCount = 0, previousBins = 0
-        try rows(sql) { s in
-            let i = Int(sqlite3_column_int(s,0)) - (compare ? horizon.bins : 0)
-            let sum = sqlite3_column_double(s,1), n = Int(sqlite3_column_int64(s,2))
-            guard n > 0 else { return }
+        for (i,(sum,n,least,most)) in bins.sorted(by: { $0.key < $1.key }) {
             if i < 0 {
                 previousSum += sum
                 previousCount += n
                 previousBins += 1
-                return
+                continue
             }
             let date = Date(timeIntervalSince1970: begin + (Double(i)+0.5)*horizon.interval)
             let value = signal.isTotal ? sum : sum/Double(n)
-            let low = signal.isTotal ? value : sqlite3_column_double(s,3)
-            let high = signal.isTotal ? value : sqlite3_column_double(s,4)
+            let low = signal.isTotal ? value : least
+            let high = signal.isTotal ? value : most
             points.append(Bucket(date: date, value: value, low: low, high: high, count: n))
         }
         let previous = previousBins < 3 ? nil : (signal.isTotal ? previousSum : previousSum/Double(previousCount))
@@ -494,11 +544,15 @@ extension RingArchive {
     }
 
     func records(in interval: DateInterval, limit: Int? = nil, kind: Metric = .all, signal: Signal? = nil) throws -> [SensorRecord] {
-        guard let epoch else { return [] }
-        let first = Int64(ceil((interval.start.timeIntervalSince1970 - epoch) * 10))
-        let last = Int64(ceil((interval.end.timeIntervalSince1970 - epoch) * 10))-1
-        guard last >= first, last >= 0 else { return [] }
-        return try records(from: UInt32(clamping: first), through: UInt32(clamping: last), limit: limit, kind: kind, signal: signal)
+        guard let clock else { return [] }
+        var items = [SensorRecord]()
+        // A limit keeps the newest records, so read the latest segment first.
+        for range in clock.ticks(in: interval).reversed() {
+            let remaining = limit.map { max($0,0) - items.count }
+            if let remaining, remaining <= 0 { break }
+            items = try records(from: range.lowerBound, through: range.upperBound, limit: remaining, kind: kind, signal: signal) + items
+        }
+        return items
     }
 
     func readings(in interval: DateInterval, limit: Int? = nil, feature: RingFeature? = nil) throws -> [HeartReading] {

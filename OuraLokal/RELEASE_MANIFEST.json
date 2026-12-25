@@ -1,0 +1,1570 @@
+{
+  "format": 1,
+  "scope": "source release; local model assets excluded",
+  "files": {
+    ".gitattributes": {
+      "sha256": "6af53305887bb29ba26b0c91ca72b3811c535dd383890a07a8babdbfa0118adc",
+      "kind": "source-or-documentation"
+    },
+    ".gitignore": {
+      "sha256": "f472efa8c9536d3a064582ee373572c7a47197ab7836a4c849a42ea2292f004f",
+      "kind": "source-or-documentation"
+    },
+    "GITHUB_README.md": {
+      "sha256": "7b503bdc83e961b0dd179f72042b86dafb1a65acb3519143f8ac7d3bb8f5d911",
+      "kind": "source-or-documentation"
+    },
+    "HANDOVER.md": {
+      "sha256": "78eee756c7c74f62c300e70d3bcce2e3d0b34aa02b5819dbcf052594d4260e3e",
+      "kind": "source-or-documentation"
+    },
+    "INDEX.md": {
+      "sha256": "2e78d5bd15270140743928b58c3c4660e4f9c524b8634d2ef4e34548e6b9f614",
+      "kind": "source-or-documentation"
+    },
+    "LICENSE_NOTICE.md": {
+      "sha256": "821189bf1eb511aa8ee23a26707c4cc449c41e4e2bf3df70ed93b924f95e418b",
+      "kind": "source-or-documentation"
+    },
+    "MODEL_ASSETS.json": {
+      "sha256": "2799ce610dc53033ca26578942f6b17d3975db45dc98e40463a7a17675749a4d",
+      "kind": "source-or-documentation"
+    },
+    "MODEL_SETUP.md": {
+      "sha256": "431840f055e1226d5d717d559dbc1981a9a02b2ea52bae9274b136554582ec8d",
+      "kind": "source-or-documentation"
+    },
+    "README.md": {
+      "sha256": "7b503bdc83e961b0dd179f72042b86dafb1a65acb3519143f8ac7d3bb8f5d911",
+      "kind": "source-or-documentation"
+    },
+    "examples/sample_history/README.md": {
+      "sha256": "c0bdae7ced7a3a973244b37022d423ebeb965feede04e1e8aa6b85eec0da0261",
+      "kind": "synthetic-fixture"
+    },
+    "examples/sample_history/sample.ndjson": {
+      "sha256": "a3bd818b0e660ac19058fdbc876473bbf7571bb97b68c2d2639e8525a7593a67",
+      "kind": "synthetic-fixture"
+    },
+    "reference/ARCHITECTURE.md": {
+      "sha256": "ea846bce6e65c6f63ff8ebda06bc07b1d70cbaec9bf763a3dcfad449893d7e0a",
+      "kind": "source-or-documentation"
+    },
+    "reference/AUTH_KEY_EXTRACTION.md": {
+      "sha256": "67c2205bbf1a650e7d0b7e513d491b9cf58d3d59c2a50e296cca06886a534fd6",
+      "kind": "source-or-documentation"
+    },
+    "reference/COMPUTATION.md": {
+      "sha256": "c570d487fee293837eada99e67e5f0b28a1cbb71c658c5021b8fbe929ac9a632",
+      "kind": "source-or-documentation"
+    },
+    "reference/MODELS.md": {
+      "sha256": "4b4189c116c5c6388fcb946a6d46de8e8db08d86c4107a53d4e9eac0641fee5c",
+      "kind": "source-or-documentation"
+    },
+    "reference/PITFALLS.md": {
+      "sha256": "a91d6a923e39d2d56e760469e7954d19bf941e99c92adafb3ee3f00f9ea37e0b",
+      "kind": "source-or-documentation"
+    },
+    "reference/PROTOCOL.md": {
+      "sha256": "08cba030f1d39e09846c167e79cffaaf9347b28eacd22274f873541e1b864e08",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/.gitignore": {
+      "sha256": "08a46b1ebcd5ac82891ed34393e35c495d8a200b5fb39462b6c51e6612e0172c",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/.node-version": {
+      "sha256": "5e85e63df33336f4b4a3cdb56cf46a4c8e43a04991b4ccde958d2c32523dda81",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/.oxlintrc.json": {
+      "sha256": "b4d344818a1e1bf43997e4744a9153c8eef770c98b58229cd86363dabb85ded4",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/README.md": {
+      "sha256": "c1722ab31c113a8c12d43de5c68356bd21ef8ae8ca05a21db997aa4a686ee8cb",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/build-ipa.sh": {
+      "sha256": "71d0580c9b5fd1725b14a72e04815738afe8d9d65e9e9be29a508638e6ccf063",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/capacitor.config.ts": {
+      "sha256": "e58490bea5e6610b4a62afeb41cca6515b547f094e4ed14b6c25c411ecd09c32",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/index.html": {
+      "sha256": "78baac9ffb6654004eaf9c864be9ddf9e300acdfaf3857b312d9174ad1e935f5",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/.gitignore": {
+      "sha256": "2b7132a9943d2622e51e656897ca5162f56b121b40b423dedce1fbc699dba88a",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App.xcodeproj/project.pbxproj": {
+      "sha256": "1820d451b1a5a36c620b0e521d73b556e2a3c6b12af9a7c670d2a28ece8f244c",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist": {
+      "sha256": "dfa0f9bb85b95ccba9c6811adadf8cb407fb5d52088e89db83ebc308ec448542",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved": {
+      "sha256": "a2cef0bcb769279d990453bca97f77d28fe522c15df1e8744fabd13e93c678de",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App/App.entitlements": {
+      "sha256": "e0a80804107890905f8417a4acc30effa28c9259ef6da011b7e18fb7b2614330",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App/AppDelegate.swift": {
+      "sha256": "de028ca115403a9a794f53871ab91f67a19a8e067571cf21020cfc906485bc3c",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png": {
+      "sha256": "a7fa7ae26c13bb696a86304c0046ce69a78bde035905a4cdc0c545f448847825",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App/Assets.xcassets/AppIcon.appiconset/Contents.json": {
+      "sha256": "5c09bec6eede599b14fa9e4c44b03e7febebc930615a0cd70f02981c09dfe48a",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App/Assets.xcassets/Contents.json": {
+      "sha256": "972ec1fd42325872438eb085ac29e94f51c10788ec18ec5549439950866c541d",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App/Assets.xcassets/Splash.imageset/Contents.json": {
+      "sha256": "041481917eb249533ac6dd63d283bc6190b2d0642a93deda11b2ed0f6f7b605a",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App/Assets.xcassets/Splash.imageset/splash-2732x2732-1.png": {
+      "sha256": "514fe78cab1509d119c7731279c8d1a24640428959da4491aef8ef9188f6d9d1",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App/Assets.xcassets/Splash.imageset/splash-2732x2732-2.png": {
+      "sha256": "514fe78cab1509d119c7731279c8d1a24640428959da4491aef8ef9188f6d9d1",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App/Assets.xcassets/Splash.imageset/splash-2732x2732.png": {
+      "sha256": "514fe78cab1509d119c7731279c8d1a24640428959da4491aef8ef9188f6d9d1",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App/Base.lproj/LaunchScreen.storyboard": {
+      "sha256": "87a42e842164d75f39cca56a2cf743652f4d8e858f2eba12ae21a8ddcd9a21c6",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App/Base.lproj/Main.storyboard": {
+      "sha256": "30822224f6b91f6ea1d189333ddc74b3bc35bd636516b59130c48f610d9f0257",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App/CoreMLRunnerPlugin.swift": {
+      "sha256": "6f9833456590ec7f6228d3b91fcfe940a3a7e9ff6b83216494d1a37d5757daa7",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App/HealthKitExportPlugin.swift": {
+      "sha256": "0f825511630bbc56ed0aa05c85c9093bc4982cc1e354662a73180428e738434d",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App/Info.plist": {
+      "sha256": "077e5c6556ce437571782367e0fb89cb443019bb38a40f8460b1ddcd43a3f199",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App/MainViewController.swift": {
+      "sha256": "f3f52152e09d567174affbf58bab316d8d395d2a401dd3dfa9b1c2d8c9556558",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App/OrdnerSicherungPlugin.swift": {
+      "sha256": "ead645b6945c00d006e43936b9dc90d7b6593a96cb85842ad0455479eef9e8b0",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App/PdfExportPlugin.swift": {
+      "sha256": "1d07ef13ae1916b9b1de0e8673ba41b73e2bd0f9487e919ce3c9cf708b5f1f78",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/App/WidgetBridgePlugin.swift": {
+      "sha256": "c04a8280fa6278793dc3f236a65ce0f1e26f0708886032a5d6dbd1c57868044c",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/CapApp-SPM/.gitignore": {
+      "sha256": "4b958e2b4dd57319aadef2551153c74b9cb5ffe9f89d6e3e491122a94913f016",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/CapApp-SPM/Package.swift": {
+      "sha256": "2e691a12fb815e30f1844477b08bac1c48c6dd550bcecd09c2f31e074eca1652",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/CapApp-SPM/README.md": {
+      "sha256": "42c535861f4a866e35f85764ed6af1ea046d6a409bf9852ecb00e5d292a1626e",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/CapApp-SPM/Sources/CapApp-SPM/CapApp-SPM.swift": {
+      "sha256": "70bf9dafddc35e3877dfb133a996f5be7ccd1e132897a98fdbf4869ff605ece9",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/OuraWidget/Info.plist": {
+      "sha256": "f98f0d2bb3bf1fc780a1afa1c38d49ff92973790689070e31c3319b2b643a360",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/OuraWidget/OuraWidget.entitlements": {
+      "sha256": "b158727c50f591c880abab173f2b2921d0803ab9254b8911738c605dac477a56",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/OuraWidget/OuraWidget.swift": {
+      "sha256": "53bddddbed2569af40635455e2632b7370f3ad3ba9fe0171749ef61668d5f9f6",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/App/Shared/AppGruppe.swift": {
+      "sha256": "8c20d533e691fcf3220dc93f690c58dee05b6293a31bba7881abcc433ecf60ef",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/ios/debug.xcconfig": {
+      "sha256": "4838938a72b913b99cfda54a43bbe73f05893071dc6e3702b0adc44794b64272",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/package-lock.json": {
+      "sha256": "592178d24e8c0c35d70d6f05bb2e08f724833957421643c185fb840f478b0bfd",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/package.json": {
+      "sha256": "48305a2bfbe08bd97792f7a05ad67fa2636edd1c33bae10acc172bad0307b6ba",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/public/favicon.svg": {
+      "sha256": "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/public/icons.svg": {
+      "sha256": "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/App.tsx": {
+      "sha256": "f075a01fe741e4c0e42bbcc07bc119dda905e444a9e229221d7bf4fb1995698f",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ErrorBoundary.tsx": {
+      "sha256": "14393a293f84fa001333ed8e9de27a94d308029ce0127c3b9ebb679bcc682fe1",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ProfileEditor.tsx": {
+      "sha256": "ae84b1bb30ac949c2c9261d1e8509a7515c6c7cdda3413c1af91b71af68a31df",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/aadClassify.ts": {
+      "sha256": "d92b92496f379abe2d311ed689da0509a91cd38df876e8f3b142437acb427dd7",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/aadCloudSeed.ts": {
+      "sha256": "d014dba472626aef07556b53fa6b6ac781407236173bedf18cc3fcec8570b66e",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/aadFeatures.ts": {
+      "sha256": "efc694f0793ddd67d46529da49ba85da351f8cc8dda33886195e9dbc1a70ffbe",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/aadFills.ts": {
+      "sha256": "1360ff34cad67b408a4bb038a779eca5f51efca4eeeb13bbc747b7b0f50f48da",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/aadHistory.ts": {
+      "sha256": "def964d8bf28792bd3ff524a5c4fb4c7bbbc650aa8cef463b801377b2fb7bb2f",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/aadInputs.ts": {
+      "sha256": "79533c90a0ed6635a9a56271b1f7a1d3cebe140dc283c2c86cc66931ec1515ca",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/aadLocation.ts": {
+      "sha256": "f46d63496406ecd80865190fc2bf3f7058069862290859357e14a02b519b48ac",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/aadPost.ts": {
+      "sha256": "9bc9a7004216a200ff98a1a78cca80acbf36ff80c9d91a620f6409e1b0619e66",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/aadPre.ts": {
+      "sha256": "fd4d3cc8ebd95d3d77998cabecb5473ee117ff5673eb0118978406f62cbb3279",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/aadSeg.ts": {
+      "sha256": "0a1b1472ae6a5d16198858b17cd00d19d5f113b9daa2b6dd5550775c2fd6b9c1",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/activityRun.ts": {
+      "sha256": "5067785f7710344e5d874c3803e2f501b9d227427fb8f9dff93c71879dd20d34",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/assets/hero.png": {
+      "sha256": "881ffbcaafc212e49addad08846a5b82761355fa20624253af3477ba33262c5c",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/assets/react.svg": {
+      "sha256": "35ef61ed53b323ae94a16a8ec659b3d0af3880698791133f23b084085ab1c2e5",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/assets/vite.svg": {
+      "sha256": "5be21acd42eb7b896e517f4e0f0f11eb5c5d9e54fbbcebe9453f033008fcca6f",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/awhr.ts": {
+      "sha256": "c21522a8ba0f633de1fb1bd48929091735e12423319f459bff5b7975920195d9",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/awhrRun.ts": {
+      "sha256": "c0cf2c50b12a86374ab17229ba126f79819b04f603cfbbcc4741d51ddd4c18de",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/bdi.ts": {
+      "sha256": "b99adaf2c86b37daac20b0e0de46a0c40cd538c7b81c11f43b7df319f8af829d",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/bdiRun.ts": {
+      "sha256": "0ccee3962e49f87232a3533b4cae3153d2f44afe63d46e3926345156716bd1f6",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/benachrichtigungen.ts": {
+      "sha256": "5c4acdbacdbfd868a02957320f32f1003ca634b7076f61a1f0623d9bccb7d408",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/buildId.d.ts": {
+      "sha256": "929199f24089107d36c193202e3557ea537cbd00fab0891173321305690f8968",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/calories.ts": {
+      "sha256": "efe93d73fde76d1f4f70f2ef85bc6caea47d30ca230458086021038e5601acd0",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/caloriesRun.ts": {
+      "sha256": "57c9ccdbee71fa1d0dcd74c818a72d8c6eb9e57d0c851f3c5964da70fb9c99d3",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/components/Card.tsx": {
+      "sha256": "c0a77145d698b480d04780a33f9bd0aeebe657c87a3e1343e5995e369d95541d",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/components/RingGauge.tsx": {
+      "sha256": "e186f459c4de7538390e69cb98832cc2856400dce92ffb1799ee7fe6a7fc4acf",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/components/Sparkline.tsx": {
+      "sha256": "e19c4398151469c2f2d909aaaabc556a1a91c2262c15360091918c42808480f0",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/components/StageBar.tsx": {
+      "sha256": "376ef0216422ee9cfd37c1560d47b672bc2b7a46fe132cfa1f4266a25a4800a1",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/computeAll.ts": {
+      "sha256": "851331e05a0387c267d13bf47653ba3d47fab73b92fd41a3f0cab34feb7b56a6",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/config/userProfile.ts": {
+      "sha256": "01efcc08349ee0d61c2a87fe902534ba6dce8283eb36f830672b11609adf1676",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/coremlBridge.ts": {
+      "sha256": "53ff1b9aa394e61c65da06e3d0a80f2f8bfceef00355302b03eeeeb01fe3bd35",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/crashWache.ts": {
+      "sha256": "2cf676d35a74286219919c4d01f2d9854448a3677c665d0a11a68d77b90e4fee",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/cumulativeStress.ts": {
+      "sha256": "41fafa6e9199e376a55a0d2e22ad49c74b970ca6758f40b6b49fa0d83efcd22c",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/cumulativeStressRun.ts": {
+      "sha256": "d915f931844dc0b7323bcfc9fe69a5a87c1112e1ff144708a0f2d2c303de66f5",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/cva.ts": {
+      "sha256": "e7b963273fbce472959aba29c2dd38209818b4843bc2cc6330fd63d19e92dba7",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/cvaCalibrator.ts": {
+      "sha256": "8622b7840ff28d784f496419c7ba226a77085cea2c576928061578d4715facf5",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/cvaRun.ts": {
+      "sha256": "97b830fd92d99792bdf886a426e2d0b53a1e1b0561e803663bf5acc443465f5b",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/dailyMedians.ts": {
+      "sha256": "48b9837130bc2dc9a6aae25073ce46ab86fa3dd5f6ebe4d8ffa5678429c682da",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/debugBridge.ts": {
+      "sha256": "e7d0b96aa73386cc0900595e0fe24cfcb23a3a4c1e20c208f251547431f86097",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/dhrv.ts": {
+      "sha256": "cd0f39950982d689e36235d03f95c0867942d3c066a2918cffc4e83e6bce04ee",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ecoreActinfo.ts": {
+      "sha256": "b5db51736a15663f01bc3419f3edc534e4e12d24c52f4653cc7ae880803a46f8",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ecoreActivityScore.ts": {
+      "sha256": "c9d76e2bca4209030bdd8bcf3b67d475ec5112ab855786f48af3a697ebc46162",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ecoreBaseline.ts": {
+      "sha256": "48d2966053affe90371ac5725e28d7bddf495de66fbde9f0a07da6853ab4cb7e",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ecoreReadinessScore.ts": {
+      "sha256": "4c034936b7460af90544f58c4f9bcb3e40179a490fb3a5110592ece0da72e467",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ecoreSleepScore.ts": {
+      "sha256": "d194f5e8415a43f4cebffceb275ad8a7a8f2e8964f468a3f9fc87cbd6d587e83",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ee.ts": {
+      "sha256": "2fc4c940c54f4de26486a365507cd093bfbd746cb424004f1a43f19a18db9d1e",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/eeRun.ts": {
+      "sha256": "5f7bb72a4c1fb24c319d2adad6e9a84f29e04f7d4d332f918ed9fbdccdca8805",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/exportData.ts": {
+      "sha256": "f4ac4475f4d635a4e10b9b831b1f3da657122478b6396ebd528d30fd695124e8",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/halite.ts": {
+      "sha256": "bba38457acd2cc490efe9d797f2c5c0d15c92564a0923ec07b8faea3b6176e1b",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/haliteRun.ts": {
+      "sha256": "6ecd8a099bf6d195d1aef157c32c5758fef95cea5920e518c5dc16243a341808",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/healthExport.ts": {
+      "sha256": "8a71e3140d8729c0a8b12f7c11764d224d21135435d158b6d90d76878cb570c4",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/historyGaps.ts": {
+      "sha256": "1490c351f649772df5f046b0536393c7e953d48796389b8c520b78e08e98e608",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/illness.ts": {
+      "sha256": "fb7f94b8a72cf9615d92e61a5f220059c3ba22be5ae01bfd6ae2423d0119b6a8",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/illnessRun.ts": {
+      "sha256": "478599219eb7cf6a116e48642a08eb7be80b4f2ffd161c25c8d02fdc69e3a353",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/index.css": {
+      "sha256": "65cfb097b5a77ffe22e5bee2e374b05c0268399130503c76328b37a3f71a5c51",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/kaltLauf.ts": {
+      "sha256": "3166f1fbdbeb2c72968616db3cde906b3a477e513aff40a5c5c110403297a35a",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/main.tsx": {
+      "sha256": "6d1304c73ba3d80b283d23cb5fece7253593181d4a5d0fd3713bda9f9032f556",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/nightlyTemp.ts": {
+      "sha256": "34c3d920056daedccf100ddca688e274ea3ce21fd46bb09eb0970426de5787af",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ordnerSicherung.ts": {
+      "sha256": "347a6d5cda891953ecf58df3dc4285442aa65040ddfe42a830a17a0d5273de83",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/oura.tsx": {
+      "sha256": "2f9ba837dba194721dce1729c44dc60cc6f8b70e88f4f2e5733f5c3881dcf723",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ouraAnalysis.ts": {
+      "sha256": "33f525cbddafbd50371ef0d7f6ebe63867aa0c95ae9bd5c5483b2f5e771c5961",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ouraBle.ts": {
+      "sha256": "3ddb818ddf204e7a58edadbd2851bfd64e17251163f56e75b400439c0ac808fc",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ouraBuild.ts": {
+      "sha256": "e01d287137ac32b2e52843153459be9180d6a63a2e0bd7382dd4debbed33d471",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ouraCloud.ts": {
+      "sha256": "d363fc842978d7b14185d439c20446477743fa9d40ef9399c101d329be1576e8",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ouraDb.ts": {
+      "sha256": "6f90f6f90d8b62eacd02ea326e9dae44d638f106d98159de9ec7b4fe9c897b07",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ouraDbCore.ts": {
+      "sha256": "c986f541ea24edef8be8cb2fa39d09a73c22311749ac203d2949563f2c3aec0a",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ouraDecoders.ts": {
+      "sha256": "8cbb2cbc4b45aea4db0e947e50e0ed22c507612716acac3fb05f7763042740e5",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ouraDecodersExt.ts": {
+      "sha256": "1a5199c75a057d483c1917d62a54081f5b80a39ee364863c99e0b39d3272ee72",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ouraEqDistance.ts": {
+      "sha256": "757e46bc9e64f8292f894f66fbfcaf781e868751794fd7b85b5224d81732f37f",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ouraFraming.ts": {
+      "sha256": "7dca8109d6bd068c7ef2b67883aafca7d08d0ad9d2d5a973fd9e8bb1977b57cb",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ouraInsights.ts": {
+      "sha256": "06abe7ade11b0c5938beb9b6a35c39b531922bffdd9a9a6e0cb5c5f0150a4582",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ouraLocation.ts": {
+      "sha256": "fac6607da93d0d746bff19cf75778f71f325369f25d0c2d22551e830adf0d802",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ouraScores.ts": {
+      "sha256": "c4766c6f3d3db52edc7914011a855b80e51e0e56983b196745b794f5cc80ed33",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ouraSleepStages.ts": {
+      "sha256": "e4fd74a93a84c2e5786abfb3b10798f763a07b0c5ec6acf6bda61b0df1c24526",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/ouraStore.ts": {
+      "sha256": "eacab3c1e6914f31694fb361cf9440e767b2ea388443f05d95704da5bcc3bdc6",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/perfLog.ts": {
+      "sha256": "16a67fee1f2f816555cc1b1f6a04fac66ddb1efbef592419488867139237a9e2",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/profileStorage.ts": {
+      "sha256": "d738c3cea6536168df746fa1660b8677dc4c4b74366450b28ec662c3625fc766",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/sleepnet.ts": {
+      "sha256": "84dadb299fa5264af34f4bb404171fd5f2812b02c1ca0dd3faace50ab22859d3",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/sleepnetRun.ts": {
+      "sha256": "86c64091f9a1934f82c568dca30d57bca9e4319bc59885e029f1d4eb1718eddb",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/sri.ts": {
+      "sha256": "7cb3cf40e0b3a311e4bf1192d2403a1c9ab9f92bbd2d1e89c6be20e2307d4cc5",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/stBaselines.ts": {
+      "sha256": "1324c325062af1153352a7b2adb76491584758fa40b658e7c994cf7126d83ea3",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/steps.ts": {
+      "sha256": "570e5da9d25af2bc3eacdf7271bcc66129506c2095c7f447975d011af39032fa",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/stepsRun.ts": {
+      "sha256": "cc8bfb0d1dec1eb6807dae348e12f70ccb672eefd994f010e327bb74e2fc9b21",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/stress.ts": {
+      "sha256": "85df19253a6bbe85b29732272b22c33089f02985ee68a2a6e8a36fe72baefea8",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/stressCloudSeed.ts": {
+      "sha256": "cb22029fcfee6b33a5fac5137d2e8e4307628f606865a6b284246e595ab4dcab",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/stressResilience.ts": {
+      "sha256": "347b618bc6f18bdf59dd44fa99c63a5ffc7f1d469f2f99eb7e6b318e7db5df90",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/stressResilienceRun.ts": {
+      "sha256": "04e80d534fa161220159980f70a68da847045073779b8e3fd7b6917a9e75eda8",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/stressRun.ts": {
+      "sha256": "164565f629ab3ef6400e0883fcda44de867b4b428106ae1c7d52eec9175862ed",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/trainingStress.ts": {
+      "sha256": "cd1d3b16f4e8f3e90ae679065a54893d0db4c98d7de84a0b33bda0f468d2f077",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/types.ts": {
+      "sha256": "9d29a4f3a33be57214610b0f483fdfc487afc491803578fa2ca822294d07a21f",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/typicalRange.ts": {
+      "sha256": "1a2b7ead57bb7603407821d6dad3d80323c545d8ed3084a9f61af17e60682ff6",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/util.ts": {
+      "sha256": "981667ed1540eda0c885af90e46b5cf74734573b11ed9f2de03c5e1369b99bdb",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/v2/classifierV2.ts": {
+      "sha256": "46d2e0335c906131d6796a26ffae354b646d0a378c8fb58aa10a4a72518c4cd7",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/v2/columns.ts": {
+      "sha256": "bcbbf4b29fe3c4dd427b77611ddda884b47708528b9f0ed60e203d43947783ee",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/v2/dspV2.ts": {
+      "sha256": "3e58aa59c824d548c7d627c0454c44767cc0fbec6431abbec399e13e6ab7c583",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/v2/featuresV2.ts": {
+      "sha256": "5f7348a89e9e5c6554579c3a5dc54d9cfe39658dc49f4fb9f2bdd5d4abd2a725",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/v2/hypnoV2.ts": {
+      "sha256": "6caec5b657022e5fa4becc8786e071f7be93ad522e29280dc6f8ff11fc01115b",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/v2/irLoader.ts": {
+      "sha256": "d503ce3ea9c0dd1bf986da97e71b40011c1c3c939514d962901b417c72bb4050",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/v2/irPack.ts": {
+      "sha256": "6e85bc7be658a12351a6e9bc8e9567d32017fa1e65e484ed996c755287e63f57",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/v2/v2Input.ts": {
+      "sha256": "03e7826e196946c260333d06700c701de7ba28f5ed87d18bd9ab4d30531724eb",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/v2/v2Run.ts": {
+      "sha256": "be762094ef0fc5614563a1c23159722d69370e43ccf03b1c5411b9a6587de5e9",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/whr.ts": {
+      "sha256": "f0a74c3b057e2ca93988545172b1aa46b113e4f3d033f2df4b6b3d7612b2f9ea",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/whrRun.ts": {
+      "sha256": "e02313e8c6e3bce9c2b72c29b26b359e671eccadcf7944142ed001def11c8558",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/widgetBridge.ts": {
+      "sha256": "72767d19da3e837d835a00540b35a599a9fec0b7b4494d0f6e7f32d3474871f8",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/src/wochenbericht.ts": {
+      "sha256": "b5efd83d59c9c271d5d8d497c7405e6ee15c11a84fa9604cff9e137131368403",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/aadConfirmed.test.ts": {
+      "sha256": "f9a456ed0e04b752b66f4f2bb6405662faf765564754515dc378508491d4227e",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/aadHistory.oracle.test.ts": {
+      "sha256": "a4c775d417ccb04874232cef4463133f288a94687de999150a86d8dddbc722b7",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/aadPost.confidence.test.ts": {
+      "sha256": "f45387d1851a78b5a2cd68b236d5e6f8646eb13eecba21c0dc55045838af9941",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/b64.test.ts": {
+      "sha256": "1f34fc70264b5b29295ffb60fbb454d04c04ed98a8382c37019af699c9d9f8bb",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/bdi.oracle.test.ts": {
+      "sha256": "9c5642f0cb8a9f477425eb300dde860ec4f7c0ab96219b80a65ca082c7dc46a3",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/calculationDefaults.test.ts": {
+      "sha256": "9c99825dbed65f120088e5ede4fbd3505d9af9a6a843caec466390464310014c",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/cumulativeStress.oracle.test.ts": {
+      "sha256": "789b3083cb25a966978a446c2680948596eb3c567167ce1f2517caa93b60264b",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/cva.oracle.test.ts": {
+      "sha256": "4b375e93c2520638592c356cd72feb0eef4498c132545bb8e275020805056884",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/dbCore.test.ts": {
+      "sha256": "51eedbdffb9c85c84e874c18ff4faf1537007448df369ac364a7bd32c804a6e6",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/ecoreActinfo.test.ts": {
+      "sha256": "321493093d3bdeca7fd09291318d2092a3f0b89d12b4d29c5fb170c1dca008dd",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/ecoreActivityScore.test.ts": {
+      "sha256": "71ede6e5f3481c8f55ea94b582ac6f70dcf51142f4d776338774799fa6bb15f2",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/ecoreReadinessScore.test.ts": {
+      "sha256": "1e0d63c4cf7797fb2eb736e03d09a991ec7cc22a75a563bf721bf6a081cd11e6",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/ecoreScoreWiring.test.ts": {
+      "sha256": "232023ac22cad6253f8faa2492f31f7213aaab8c06537ca11655af7385ec65cb",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/ecoreSleepScore.test.ts": {
+      "sha256": "d2cc4ae38d0e366b0f14b2dd1053fc7d970126c6fed24e374c018009fe5234da",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/eqDistance.test.ts": {
+      "sha256": "d2173f8664df5c845be108019993923d430fafb19b4725ab0c33c3ec064ea747",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/ergebnisMerge.test.ts": {
+      "sha256": "3989ebbb81d36271d607b80a37dc569b63caf567e1ca90daae609b202c43a68c",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/erholungRegel.test.ts": {
+      "sha256": "e617dd2b1d73063895e5bb0fe9284ca91804e291bd590200c7551c2ccb2728f4",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/golden/MANIFEST.json": {
+      "sha256": "64927842d54cfadea73bca590e3be8f71066be74901e43846bed8dbd6d50afb6",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/README.md": {
+      "sha256": "3220b81aaaa5668aae0eda37b518e7140e13856ec602c2230d1244d4c5c62522",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/aad_anchors.json": {
+      "sha256": "149406d0895ff58c877fa5cd2b08e51446b09250c6fd710c91ab028cc09bdd35",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/aad_synth_predictor_raw.json": {
+      "sha256": "0bb41deeb3b3b6c9d2d8cbe95f09f79bc4c5267b5e7047b39e7ad82e2b424497",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/actinfo_cases.json": {
+      "sha256": "454766bfcf8e26a890ab87fe4b453dc5a39fb963d18ace7524497bf9423e36c6",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/actinfo_tables.json": {
+      "sha256": "3acbde65c1ec47fef54ad91a9bf5d812fff819350e2c51d3c15be6cf8f670241",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/activity_fuzz_emu.json": {
+      "sha256": "aca004ba2c8931069ff7e8d75f5acb40c132dfb68283ce39e64fd500e4f7cb4b",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/bdi_apnea_logits.npy": {
+      "sha256": "b72faf98b76c210d920fca5796160d151930e56b2680690b50596c4c1f0c1e08",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/bdi_high_res.npy": {
+      "sha256": "9c9bb59f1f08e7ca6397135638a5665549d1710aca8d85b147ffd4c20c00948a",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/bdi_oracle.json": {
+      "sha256": "98186ea6e8ef87d04d3d1caaf0d00e014d2cd56cc194a6c4b975ae227d0de410",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/bdi_staging_logits.npy": {
+      "sha256": "aeab58f10ac818170faf49a3eca5950d62c8ffa310a8edbf0edad8d42a03a5b0",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/cumstress_golden.json": {
+      "sha256": "ae092189877dae20afdfff3ecdfec206794d487714fb47408241493131366c6e",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/cva_emb_ref.npy": {
+      "sha256": "7b2a9e49b362cd2ced9918ac4384eb1d3975d9c077396a36d785fd3d372c695c",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/cva_ground_truth.json": {
+      "sha256": "cd90e5fe474ec1f1a013d09b81aca905ef8d6743ab92af264e512fd0aef2ccd2",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/cva_pulses.npy": {
+      "sha256": "0711c6af50310bfeb79463cd66d655b281c0da5f348bb93858de10176bc623dd",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/db_fixture.ndjson": {
+      "sha256": "2244a45e68dcf3fea208d87f94fef42ce63941e4807bb4d3984c2542fcec6da2",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/eq_distance_days.json": {
+      "sha256": "1d4350586efd035a2f91f0554272baf0a10b2893ee48504545e5a455cc2b86d5",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/erholung_cloud.json": {
+      "sha256": "3690dd2da6286261258c1cb3623b388d8533ba94233c4f4f2815ea4ca83bf197",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/golden_aad_synth.json": {
+      "sha256": "e3e61684acf250771efe3d674bca529ebbfe955aebc97c9df22ce1f8c81ee277",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/golden_awhr.json": {
+      "sha256": "4ec3909ffc7630cfaa8ac80ba3e23bdf53da86b2dbab118a3d0ae572f2f48a8a",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/golden_cva_cal.json": {
+      "sha256": "fc25118a8f22cb6fb79e2d57e915ebac3ab562ecdd349eece522f2475c9671e7",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/golden_dhrv.json": {
+      "sha256": "647228d87a8027a40226e37513680debe4e5a15c61a0100ec3085851e8114cad",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/golden_dm.json": {
+      "sha256": "ec740ac587b44c24feb921c990a6fc4cd6d63b84ffcc0cc215643d08184134c5",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/golden_ee.json": {
+      "sha256": "fccf9a2534a27784b7a7f8ce2632d0ccde165e397f98d9f70b3299b0565da887",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/golden_illness.json": {
+      "sha256": "281c3dc55dbe04fbdc5cfaaf5b2f2a33a08c8fa932c6d120f6f52d897bf4fe27",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/golden_lineaa.json": {
+      "sha256": "454c84f03c1bd7c5f63c5d62cf18171d6caa0aa7724182bb71970f5cc8ff8b18",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/golden_location.json": {
+      "sha256": "1b9b5a9e71113848fd532ebb215d0a770539abb1c8c49d886fffb233baba4b78",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/golden_stbaselines.json": {
+      "sha256": "f82d646daba428d7fc5560dedeb82075dec80f54ab96b3324a89d6d74bf8a83f",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/golden_tss.json": {
+      "sha256": "c605c2a0c9fd93c02662993eed35e3607543a8d2fec713e1e4b6e0c710ae9824",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/golden_whr_encoder.json": {
+      "sha256": "c9c63f10bb0521f2124ff669c713d2733a3682d170a02e44ae62be0450b57e80",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/golden_whr_windows.json": {
+      "sha256": "69067cd49e5fccceaab2bb2ca47b6ad50e4345d52e8ec059f150ae6d3fcb0116",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/halite_emb_ref.npy": {
+      "sha256": "b6e0127cf4615596873cc803f8c369a0e89a8115d68ceaab3dac28c7e984ef05",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/halite_feats_ref.npy": {
+      "sha256": "3a04005d930e23f841f20a70bdf4c0056167f609f281142aea9f0d370137adc1",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/halite_filt_ref.npy": {
+      "sha256": "6c14576b3c9db91ec12ace1b13f71e5f0d6da13abbf1930969ead9dade7e43fd",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/halite_ground_truth.json": {
+      "sha256": "33f59d7b23bb3ad6af57f171b7f293c3e8837d65cc62a3d3f302e4ceca494eaa",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/histprep_const.json": {
+      "sha256": "c69b4f67f71062e75548df1bb3fa78e740bf148011370ad58814e2cf9eb83a31",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/histprep_ref.json": {
+      "sha256": "27a95a8a20675eff3111d541de997d0ec0ec06e32e30f667771379f3089892aa",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/longnight_bdi_high_res.npy": {
+      "sha256": "db8f30e5c03c471cae9be4958c59ee91aecdad2e91ca6631df311192d30a9f54",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/longnight_bdi_meta.json": {
+      "sha256": "9230f86bb16f8c49352c9bed08c5f38686d5001e7c79d75338803304e94515d9",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/longnight_input.json": {
+      "sha256": "5f664a918be611e5d77c6c7f49b603570640b5a4ec8ea94dfbd4af3d5d968967",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/longnight_sleepnet_high_res.npy": {
+      "sha256": "ea378ad4d61bdf2e5cfaaf07c90e7d1a62df279f02cc83c674886158e4e5c51a",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/longnight_sleepnet_low_res.npy": {
+      "sha256": "0131ee802f6aea61b40a4b95b70c4f71288ee5bd0280611afb56932a1d8d0822",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/longnight_sleepnet_meta.json": {
+      "sha256": "703654675386453d69152a58c4bd5c3289762654713b92e13b95b5aa639d9998",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/longnight_sleepnet_staging_logits.npy": {
+      "sha256": "349376dbd014f86b087f5bb521830cf55ff5555d80f07e27e7d59fed40595f2f",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/nightly_temperature.json": {
+      "sha256": "bb0f032ee60a75abcca2efbf3161bf1991bb47fa34d966f06df0a37586eb6511",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/oracle_motion.json": {
+      "sha256": "c3400330ecfcb90850673d5fcf9fed15a3124833e245124fb63fd533248cc4d6",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/oracle_motion_high_res.npy": {
+      "sha256": "850013db1ca69f87848907e84c143208a2559f9befaeef2edb2e88525bf9d27e",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/oracle_motion_low_res.npy": {
+      "sha256": "8b6b22dbbb3447515ec1d1255083ba843054cacc2f03ec260e46deed59049b49",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/oracle_motion_staging_logits.npy": {
+      "sha256": "62d14401396da4d048d983ed02b3b98ed5ccf47447dfa183252777b9ef8e9f4f",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/oracle_zero.json": {
+      "sha256": "88c38819a74cdd5496b79e5a56ff07d105ce0171f4dcc8575de3d33ee00deb4c",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/oracle_zero_high_res.npy": {
+      "sha256": "850013db1ca69f87848907e84c143208a2559f9befaeef2edb2e88525bf9d27e",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/oracle_zero_low_res.npy": {
+      "sha256": "7792fb9b45a8424123326ac3504e7b1892abf2ab0634155e1bd2f64c794e467a",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/oracle_zero_staging_logits.npy": {
+      "sha256": "2daf305a2a9a74f84de5498582eff6788dda49a2982f0192810c6e8483affe59",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/resilience_golden.json": {
+      "sha256": "f7bb625b5c2000ec55b6c298ef984031a7ddd7c593635e5cb4cd5621d54efa85",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/score_formulas.py": {
+      "sha256": "1f04d95b543bf1fc473f87817d7a7aad80714d7898ff4806987a6a51da2230a0",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/steps_golden.json": {
+      "sha256": "9742eaf7d27819c771dd829e691e22f76360c9fff86652f8a364d9f4fdd72622",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/stress_golden.json": {
+      "sha256": "2ac17b1cfa99c21b07e9d8fb6aa33814ae442b33b320ba6861620523e736b4eb",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/synth_ppg.npy": {
+      "sha256": "affee2ffc66038c3ded98136b953cea454d031fc9f9203a4ece4520de8b6cd8e",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/v2/synth_night.json": {
+      "sha256": "bb1a987f52e7b2047ac88d6bf7360e711ce31005993fea105271883db2ac2d85",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/v2/synth_oracle.json": {
+      "sha256": "5afadc5ec40260cc36b6cd29171b81ec40268b5146037d600e8a532539a40ac8",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/golden/vo2max_ukk.json": {
+      "sha256": "6e5fa29bc824e1425bd362e45e26de4913ae62a8c0a07fe29105498500caf0e7",
+      "kind": "synthetic-fixture"
+    },
+    "ring_reader/test/halite.oracle.test.ts": {
+      "sha256": "c32f0130bd3ccbe0c1849f1773be804d40e708bdf58f7a30714d3e9041e1cfed",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/kaltLauf.test.ts": {
+      "sha256": "027fe9bd32dd21cf16044ae8640e5d9bb7bc62540acd44467656cd74204c79a3",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/keyIndex.test.ts": {
+      "sha256": "c9b752141834c634f5bcadbac035c86e12097a3fc6382efe1fe9540d606bde57",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/lineaa.test.ts": {
+      "sha256": "403f9f703c70f447831106bb657b93375a591b4207d5c5073960bdf70ec90789",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/nightlyTemp.test.ts": {
+      "sha256": "25aa04ee2a59ca4d8b2445cb680834a2258224e976a8cecd1da1a3264fadfbda",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/ordnerSicherung.test.ts": {
+      "sha256": "dd0ecea9c9d93d20726ee2874a35c16a52c8aaee072790154bf8f33af7a52e4b",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/readinessBaselines.test.ts": {
+      "sha256": "d48884d3cddaf9bf192b3fc925705d30156ea5e65e2ca397833637d73dd7b661",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/readinessLangzeit.test.ts": {
+      "sha256": "1ac1019172ea9dff3f77593e62a32956faae8023614c42d0a0a05db5cae2cf25",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/run.sh": {
+      "sha256": "de7c3fa4221a58dd5de762e67083da390108eb18f10fd329a331194859415759",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/sleepDebtOura.test.ts": {
+      "sha256": "231408286b98b707106f3cc08ec3280bb263a8f70fe8e8921fb751bef5130638",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/sleepFaktorenCloud.test.ts": {
+      "sha256": "f261379c6b9803830e18c951c7359ea24237d5739e3e01b1df6b430899b292d0",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/sleepV2.oracle.test.ts": {
+      "sha256": "8783c45a70fcde639657e01307d134d1fc8d14c68e62e2d3fc8cc663892e756b",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/sleepnet.oracle.test.ts": {
+      "sha256": "ee412eebb43d9078a1bcb5fa359d9396c167921867fb8e82954f8e89146f5d2c",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/steps.oracle.test.ts": {
+      "sha256": "23163b8017f2a22e650dca803754e10e62d82e85d7cb12be856f42eb8a041ca2",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/stepsIncremental.test.ts": {
+      "sha256": "19849e9dea52aea825030b76ed881a45b30917674ace917dcae60da8307b4367",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/stress.oracle.test.ts": {
+      "sha256": "d5e82995b7bcd41016ef02ccdbc687e46f52f3b2d93893faa9d873166b4cd592",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/stressLocality.test.ts": {
+      "sha256": "ce69f652e079366cbdb61eafd9c7def8c36b6f80b54d20c0033b6089caae5d14",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/stressResilience.oracle.test.ts": {
+      "sha256": "41b7042027fe14a0ff1bd2f142839caaa4745454d2a847a1ff5852cbf7737cd8",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/temperatur.test.ts": {
+      "sha256": "85baf42d610dfa08d2ad8aa3f2d91aa8c03b37fa28b978cacd8c58d310c94a49",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/tsresolve.mjs": {
+      "sha256": "ec082d187fc4ca0cf1baaf0b3abab5bde3c76de7104145953752347637310216",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/typicalRange.test.ts": {
+      "sha256": "beda4eea46be8911ac182ac09507905ac1fd8a17d9ad434f5d7068d82eb071ed",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/userProfile.test.ts": {
+      "sha256": "b7db1200d649cef4ce454540b789a7a661f763b5bbb3a7784b2cb565a07c818a",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/v2AppPathDemo.ts": {
+      "sha256": "c89e86476564048b86d7addf4f088d6df2b8743f7474e5f0fd0ddcf198e6d36e",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/v2SynthInputs.ts": {
+      "sha256": "c8ff95f863e33bd220b3a5687d653551291c41b68e37d5457f9250994ba4796a",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/vo2maxUkk.test.ts": {
+      "sha256": "badb5bcaafc01b506e4d5dec2dddad6086fc9b263f1a1235c84923fc52ad051c",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/whrEncoder.test.ts": {
+      "sha256": "cbe69132aa57b31c93c59e326d8a192317e52e15204d05d5729c91088a0d3ea1",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/whrInterpolateGuard.test.ts": {
+      "sha256": "e7b76c2f33a4e9c7bd02238911530925b12012ef6513bd36aab112394953264f",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/whrMemProbe.ts": {
+      "sha256": "e2f6f06350c8d94e016a0ff69e0e75cd2dff0dc7b1b83231e905fd974269af9d",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/whrWindows.test.ts": {
+      "sha256": "275f1cad507afc0ea2dd5c1df96614b9569ac892782fcaad1eac9d6a5cc29cb1",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/widgetBridge.test.ts": {
+      "sha256": "3293033d3392007b61dcec8e69bbc29406653f409cc34a3374dc6488b68ffaf6",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/windowLoad.test.ts": {
+      "sha256": "cb13a84e1e630a8781219d5aa2ca9fda4074a619dfb80fe383eb5204564dbd1d",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/test/zielUndAnker.test.ts": {
+      "sha256": "c5e1cea1f4b0574710ceda6fb7eeadfb3452f98294e8ff22ca73c5b118069d3b",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/tools/debug_ingest.py": {
+      "sha256": "b22c4b0a889ab7296d880edd82480325eea29454a7a90dd95dc85f7adfad55a8",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/tools/emu/act_golden.py": {
+      "sha256": "a7d4421090fb182787ac94ced79afef82f866fcf9e34a34001adf6f7059d7d57",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/tools/emu/act_score_golden.py": {
+      "sha256": "65bd4988cc95f41530e6a76e6bb5a721224d1874ef8975cb43fa6834494df206",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/tools/emu/annot.py": {
+      "sha256": "ce3a04982f27d30ca8f2379beb32a050b0b9e8f95f67d1ac8176095fd0a94e31",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/tools/emu/emu.py": {
+      "sha256": "f9c22e52fcfa2d65d50eb06e6544c52f729d5ffc80e1818ed8603abda3f7bbaf",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/tools/emu/emu_corr.py": {
+      "sha256": "b56df37106b620da593995b0a364c33a655ef79435c5ef03308baf7f3481ae59",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/tools/emu/emu_jni_act.py": {
+      "sha256": "33088631ca4d8d8623c30848b4d8b6f0dcb1bb75b1b70fb9e3b364876f6fcbf5",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/tools/emu/plt_map.py": {
+      "sha256": "4f56754dfae2a91051b052ee56401e78ee4e28c9217428a3db1d0ad18a577d96",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/tools/geraet/geraet_cmd.sh": {
+      "sha256": "dfcc5d93f34918d729962e4aafdaaf79b042459f88483779399d5ff2bee088c5",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/tools/geraet/geraet_harness.sh": {
+      "sha256": "8e5d549feaca63f30d97937395aaedabc0fe4b2c04db3067633a77c19cb48320",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/tools/geraet/geraet_monitor.sh": {
+      "sha256": "3a27d77e1d56323fe6936358f173f2dce2e47eb3c72f8bef49d2e50c3e24ccb3",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/tools/geraet/geraet_pull.sh": {
+      "sha256": "9342eb1b7cb35fff030ab05c2130fd27e3195552450187f27c769aec616f0713",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/tools/spread_baseline.txt": {
+      "sha256": "b6ab90c376416dfcb92597355440b4611d5a109b1d383a148fb258556e2bf972",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/tsconfig.app.json": {
+      "sha256": "8e5d12ba330e7d86409edec74b95451e0db22ee09b9426c94b5bf817571eddb0",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/tsconfig.json": {
+      "sha256": "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/tsconfig.node.json": {
+      "sha256": "d366cc0827139db39c61815f22491bbfda56c654354a42ad7795143d314e45e8",
+      "kind": "source-or-documentation"
+    },
+    "ring_reader/vite.config.ts": {
+      "sha256": "464fba0618784e046143f593b4f1603a300fec7643d16d9ed95f67e905db643e",
+      "kind": "source-or-documentation"
+    },
+    "scripts/build.sh": {
+      "sha256": "27f475bd0e1cbc72dced13931ab0a8d05cea519b1a8e17b4e25eac2e7f43da99",
+      "kind": "source-or-documentation"
+    },
+    "scripts/ipa.sh": {
+      "sha256": "210ee45220a77905a736d861d0d864e33a4799c50b16a6c9117f860a208959ee",
+      "kind": "source-or-documentation"
+    },
+    "scripts/model_assets.py": {
+      "sha256": "943faccd385d08efac7478708777e5f4f556e6d0b73c6702028e467b162338bc",
+      "kind": "source-or-documentation"
+    },
+    "scripts/package_ipa.py": {
+      "sha256": "0f577b6e2570f432b0866501685873e40bf4b0fdc76445e57c5530cbd8279704",
+      "kind": "source-or-documentation"
+    },
+    "scripts/run_tests.py": {
+      "sha256": "574660cd10da65f8c7204be09e4065aa42893f848fd0e0e4e2639e7fde5f0af2",
+      "kind": "source-or-documentation"
+    },
+    "scripts/setup.sh": {
+      "sha256": "b92d0651035a6c11e419f6e3cc0fcd7bb3d5c16caf7d009dc39c9fde0fa29704",
+      "kind": "source-or-documentation"
+    },
+    "scripts/setup_anon_git.sh": {
+      "sha256": "04c2cf00e7913e1d93abfa704c21a932b749f647619e57a37c9c627ee58e5f20",
+      "kind": "source-or-documentation"
+    },
+    "scripts/sim.sh": {
+      "sha256": "b40b216bcb7ae21648d2fcc340fdf1f54295c09fa26b0c45eb3438b70157fa75",
+      "kind": "source-or-documentation"
+    },
+    "scripts/test.sh": {
+      "sha256": "02f34f2edd593492721820e14b3caa05a2a53532074c55ee43dc20d04327fbd6",
+      "kind": "source-or-documentation"
+    },
+    "scripts/test_inventory.json": {
+      "sha256": "3430d38582aa5ec65be36bfe87366662b26f6a2f5cb6cac061b988cf95300b6f",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/PRED_RESULT.md": {
+      "sha256": "c4834c3f7cb0b75ba8ae31dea6e20d5e40e1513bb17a82480f3bf3bf9180232d",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/SPEC_predictor.md": {
+      "sha256": "e8bb9d5ac5968fc774ab27f6a6de2ecf479622395be1b1d9e5057cc4612b95f4",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/SPEC_segmentation.md": {
+      "sha256": "e999d2ba368749387875bbec6da2e461484d12ce2e7647b4b76941f456ea3dba",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/aadChain.test.mts": {
+      "sha256": "e31322190209e70f1a967dd5d003afbd4806d8ddd7ac30b4581d7c4b1426d13c",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/aadClassify.test.mts": {
+      "sha256": "2090b1786f8a886681c5ac80e8eba285ca84e8ee62f2afd33003ff2de90e6ffe",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/aadCycling.test.mts": {
+      "sha256": "d651fcd3c40f611f1d8b3ecc53b2bccb771426a4898077a20b6bd40a36464d37",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/aadFeatures.test.mts": {
+      "sha256": "81d450e2fac99c73b9c12f84a002941ef8499fa37cabee364dc609828b55d305",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/aadPost.test.mts": {
+      "sha256": "5ddef2c73e4f1fafbe7cc864a6a77ebd7e4a6b0b2e7b3753e7200c920be1bfcc",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/aadPre.test.mts": {
+      "sha256": "9f7b6a185674eb24df07ec2fe71b8344b97d2e1b379f79ec130178d2946cc19a",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/aadSeg.test.mts": {
+      "sha256": "5a050303bab2a521ef329809a026f3d71b77c91fe1aa5aff1092f0875d7038f2",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/actinfo_get_5_min_class.asm": {
+      "sha256": "e78b8324df6cb4f0694bd59dbd36a7e6a7c59d7ea45e511d720ad537246b1d1e",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/awhrPre.test.mts": {
+      "sha256": "7c58a627255532e9971da1cedfed578e306a09e592bc409ab68563600e5cfc3c",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/build_predictor.py": {
+      "sha256": "0081c03ce94a6f60eb6f44022755bd5b4c67b4bff5b58ff30f295173f25d591f",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/convert_awhr.py": {
+      "sha256": "2dbcaed41f3685c37eba3cc6eb4b68900df947c1bc57407f6306bc4e269aede2",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/convert_ee.py": {
+      "sha256": "a5b2f547412e1acd85cddf1cde2405652f452564a3f094a85d6d19a16579276d",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/convert_illness.py": {
+      "sha256": "a15b6fa991092c236358d0f1492325e73fc264be4f6a3be47092ed5f14b0e8b2",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/convert_illness2.py": {
+      "sha256": "7700ae1a336556531f96ddc2c3270c2bd5732b7f1991dcdb4975a134e326bb63",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/convert_pred.py": {
+      "sha256": "86277d5a22df3d0667a5051dae7fda5346ddbfe95d1793a5c952e2654162f1dc",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/convert_pred_hist.py": {
+      "sha256": "aa4bfa867592b6a3f10272196bee9cc4d15c52b4728cc7a7ff72b366d55cfaa7",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/convert_pred_hist2.py": {
+      "sha256": "ba0c10f5da55a138bf089b51390679b6f9457de8ae7d9c6c228f94d91435558b",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/convert_pred_hist3.py": {
+      "sha256": "cc4397f37b17842394e5e9b675decf69bc346e6523c672d67b933b50a5aded02",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/convert_pred_hist4.py": {
+      "sha256": "70d5009f4dc0aa2c4c09bd49f10f7bb01d764b1fa7478a85c661a1781a7b47a5",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/convert_pred_hist5.py": {
+      "sha256": "3c7af502a4b6beb68241e37f276122d731941ba848fe6b0f09a2b7548893f08e",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/convert_seg.py": {
+      "sha256": "5b687e5fa5475f451bfbd287f10307beaa90c4d63ad50f3327b11ea58389c463",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/convert_whr.py": {
+      "sha256": "e4d53dd4c30f98ae61ad3c412ba732db981c40daa65cbc8b71df1dd127edf734",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/convert_whr_unet.py": {
+      "sha256": "901de03ce82d8481c42340b707251a2dd5a8e4cffe288c9681756ddcdb4b03ac",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/cs_ref.py": {
+      "sha256": "81713e2ddb0c4d6b036d18ca167267788a0fed11f8147da588135ec88088cfb9",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/cvaCalibrator.test.mts": {
+      "sha256": "a3fce6fc78d9fae59bf7710c7a2d504a57e4e312cf98441b5b17b5fddbde2d5e",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dailyMedians.test.mts": {
+      "sha256": "736e73122cdf5523d1cfb7943e095bf0b93ff5c1f128d498ce232a294d6b8301",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dhrv.test.mts": {
+      "sha256": "2b2568087e8adb9a50a62f49150145f66c737b3b28e5ee9bddad0486077a7adc",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_aad_anchors.py": {
+      "sha256": "28cde67032072788f857243fb070631c1a92de686eb2e39a21d1a8631cbb2a7b",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_actinfo_tables.py": {
+      "sha256": "5bf9eed5ed6d6ac9c111cbec6d9c9ec25d90ad24abb480126059d02547ff75b1",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_awhr_golden.py": {
+      "sha256": "9466c460e18d54e162bc28d63c0884e928b8fa82f85e85cf08654b8fd9c00f22",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_bdi_golden.py": {
+      "sha256": "940bfa2e7e50b5e182a94f54a2aee35c4c25bb81139185a2f5db43b5d215a085",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_cva_golden.py": {
+      "sha256": "7c513bfce345cdc399a32a2ddb948e188440d1b54245d5e2ac2db6de1d5a4e0d",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_cva_oracle_golden.py": {
+      "sha256": "dea09df2cceb0b65c1f9007122837d37d2145d576f42f152684523e76747e88f",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_db_fixture.py": {
+      "sha256": "a4753981ef4159cf37d00c88bbc1d1f8edce224b45897b19ed3b9a7572a6764d",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_dhrv_golden.py": {
+      "sha256": "abf6b897f99db6be6c632b1a58aa2e9e6043351d5ee0aa03669652d4ef4d87f3",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_dm_golden.py": {
+      "sha256": "5872481eed90ef1ced37161e21e0b8d37ab9f37c66eb9aa8de0cc52a25c4bfcf",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_eq_distance_days.py": {
+      "sha256": "17d90a10059f1526bc34e5a780e8ef81d4bf1c8f4a9c2633fe7a9d84f40defa1",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_erholung_golden.py": {
+      "sha256": "2798be25fe532ff5a60ffe46d8d3cbc035821a952b2b0f15b5ac18ae5f4b3a5d",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_golden.py": {
+      "sha256": "c62c1cdff80923410366e17a57d2a10020175ee7c091078581ac8218b460091c",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_halite_oracle_golden.py": {
+      "sha256": "5151bfdb18820ac9e36931a04e5e322c0604be20a74aafdc348358eb3e2569b3",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_histprep.py": {
+      "sha256": "235285e64536d743b9b294f927fdce7f782fdde4dd7e8d81f1852cccf5444b3c",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_illness_golden.py": {
+      "sha256": "39d71311679160be92916591707d8ec415237a3470b9d9eec7235e9c126b3c32",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_intermediates.py": {
+      "sha256": "7baf69b569d5b73c66fcfc5c433f9d7193d1645f27b7e9dcd5f6228d6c90e889",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_lineaa_golden.py": {
+      "sha256": "b2b2b28b875c3d7f332db95b032d148a845fde085ac38b262769907e8cf79563",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_loc_golden.py": {
+      "sha256": "9b0f2494410a4af56465f5c019086c446d9422ab77ca6e2bd24d08270e09e6a5",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_long_night_golden.py": {
+      "sha256": "4e8b6266eaae7150970eff7a941a14d5903873f4efd36afe09d9fc9fd0f5bb56",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_resilience_golden.py": {
+      "sha256": "f523622c2342f654b7b11ce30fd8380c91500288ef2ba325833014ac7dcb3a0c",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_sleepnet_golden.py": {
+      "sha256": "e4feb5f5212ef2c970a222a2ce57fd5a5f8e505f09bd609ff9ba9e9d5c3bb2a7",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_stbaselines_golden.py": {
+      "sha256": "1b168d97a4dd290bb80e890383692f1d89883adebbbbea01b2ef90b7879f5ddf",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_steps_golden.py": {
+      "sha256": "b4971ae02b71693410a030f4cedd477f7dfb6d0fc3034295986148ef23fa76a5",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_stress_golden.py": {
+      "sha256": "46a1d1c0d7860cc80ad9e7c9b4df2646af34e52e428b5299d5afeb84346f52c4",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_temperature_golden.py": {
+      "sha256": "602f17394f4939b2f99c0d3a960049444e6ba62b1d8d2b558079a9f9a8c3af9b",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_tss_golden.py": {
+      "sha256": "31e200bb673e6e7abc199dcca7bdbb972a1157007ebae63557fde605d93fe511",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_v2_input.py": {
+      "sha256": "71f7c4bd33bb83c318a7b68b538cc8ce3f2b415a1f78a75943ffbc064f5f9571",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_v2_selfconsistency.mts": {
+      "sha256": "70dfd8b1fc1855b3344c7b43a609514454d71bda938f4272bdc28dee006da3fe",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_vo2max_golden.py": {
+      "sha256": "7cb4ab4e5262344f94a6cbf38a7d2c0e4413eba62d8c878c0fa29e3387e0b571",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_whr_golden.py": {
+      "sha256": "971f2cb6aca3f6d53286f74aeec94efa1bb96e3dafdcb3b7700e8ff0fd01f7b3",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/dump_whr_windows.py": {
+      "sha256": "1967d45c9c64b48a9879c2b5ad7ecfd5531c3310862a367aee395e6ce1b27fee",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/ecore_dis.py": {
+      "sha256": "6d883fe3dc0ebdcfa13fb2ba2ed7b7629728eb0ebe3f525b6d63e6e68886e2dc",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/ee.test.mts": {
+      "sha256": "14c713d6977db0137b61a3cfe7e9f21209a05afc7a3f8573f1c2577769d6dd94",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/ee_reference.py": {
+      "sha256": "2f7f14a04a9b4218c696a6a8f4d1b961aaef664b44f9d4517646113770639466",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/illness.test.mts": {
+      "sha256": "0c808d07ef6af6feb8d59f2495bb4bb512dcd1e2df8c58661582644001258901",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/location.test.mts": {
+      "sha256": "0afcc2ae3c78512fd1043965b674ffe22424e44ed67ed5daf3043fb80a22d73b",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/probe_aad.py": {
+      "sha256": "54a47959dc31b4765dcd26823dbc9bccae9043ac76cb0ae3a224159ae7817c83",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/probe_bdi.py": {
+      "sha256": "0f60fe31bc41e29e32d7f27c75ad3e54a6ce04055f202acc8f4f5b0fa60813ad",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/probe_cva.py": {
+      "sha256": "f79943823ca1547d591e228d38fd94760a9e27945eafb89a89951fe3dca9a899",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/probe_emu.py": {
+      "sha256": "dbfce6fe39ab7865fd1cb6de181369760d8c54b5033490f41f9161019fda5de2",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/probe_halite.py": {
+      "sha256": "75c684e37c438f780af51d739c47ed0131eb5c66b69787af176e624a4adba175",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/probe_sleepnet.py": {
+      "sha256": "21b394dccab30f9ad274f47fd1afc9d106ba568f47b1b7adf088e2c7c9d332c6",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/probe_steps.py": {
+      "sha256": "ec2ecb8d1e1d854da53344ab01840dc6c382cbf548600df6e1ecf3ea721cd51a",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/probe_whr.py": {
+      "sha256": "baab2c675c8f3062a545f8d343e259781ba66efc4b996afb2e360eb69250f423",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/regen_goldens.py": {
+      "sha256": "8d147a106994f4ca73b692e5fdc310ce5d19177bbec7a6ce53671517485ba940",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/requirements.lock": {
+      "sha256": "7c0abee3482f5556340656631058dfabd8694dee7d436121d94fbab37fcf488c",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/requirements.txt": {
+      "sha256": "39d2ee9211b8fd81d75177c4107cec7fb43d3a71043e8b5eeadd6fbddecb8f04",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/stBaselines.test.mts": {
+      "sha256": "7a77662212591a0c6bda03ece2b694e2050690b7e9db8fd87fa2c93918f28b50",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/stressResilience.test.mts": {
+      "sha256": "fefca79150df2c7c66affd389b47c1c26489ae318d183191b8d76a0de6492a4b",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/synth/__init__.py": {
+      "sha256": "d133ae02b01c3dcb87716870ff08fa8b248d8a6069b0f2850d6133dc749a0985",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/synth/day.py": {
+      "sha256": "a9689165afc90182e0643231209e6025422632368627e5f785356a154bf0803a",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/synth/night.py": {
+      "sha256": "8209cbf3d3685550714d130e86f96f9dd5207e80f0d0c887c3804141165f3fb0",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/synth/ppg.py": {
+      "sha256": "a31892477795488dfe4f5caf7ec5553d80602ea8c82f2825c38cca03689e215d",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/synth/ringbytes.py": {
+      "sha256": "a3ff1cb42c7e8e8cb0d2c2e1cc73f56b1c43d3de56032ab2d11bf59e62355f9e",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/synth/ringrecords.py": {
+      "sha256": "df3c579b8ee4c0a498fce91034fdcb002e9f8b13384ca80b21c3d521c5f035b8",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/synth/traces.py": {
+      "sha256": "cfd6ee1887c48a25e08ad16882d6a3bef35b5d25d7011e25dd0602fc04c1f0bc",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/trainingStress.test.mts": {
+      "sha256": "ce9d2f63b851ee4b8a3af9f009ea842b16f380ee1c4ed7d2eaaf2aabbedc4b57",
+      "kind": "source-or-documentation"
+    },
+    "tools/aad_build/user_profile.py": {
+      "sha256": "91dea04548f3b77472bf7da051444f1fbc06321c535e4e50d463f2602463e286",
+      "kind": "source-or-documentation"
+    },
+    "tools/audit/normalize_pt_timestamps.py": {
+      "sha256": "2a176e32bf0993145b4d2db8f958739f2fcf80388da131c06576dcd50ca1b724",
+      "kind": "source-or-documentation"
+    }
+  }
+}

@@ -1,0 +1,275 @@
+{
+ "generated_with": {
+  "torch_python_version": "3.12.13",
+  "torch": "2.5.1",
+  "numpy": "2.5.1",
+  "skimage": "0.26.0",
+  "emu_python_version": "3.14.4",
+  "unicorn": "2.1.4",
+  "node": "v23.7.0"
+ },
+ "steps": {
+  "cva": {
+   "script": "tools/aad_build/dump_cva_oracle_golden.py",
+   "ok": true,
+   "outputs": {
+    "synth_ppg.npy": "affee2ffc66038c3ded98136b953cea454d031fc9f9203a4ece4520de8b6cd8e",
+    "cva_pulses.npy": "0711c6af50310bfeb79463cd66d655b281c0da5f348bb93858de10176bc623dd",
+    "cva_emb_ref.npy": "7b2a9e49b362cd2ced9918ac4384eb1d3975d9c077396a36d785fd3d372c695c",
+    "cva_ground_truth.json": "cd90e5fe474ec1f1a013d09b81aca905ef8d6743ab92af264e512fd0aef2ccd2"
+   }
+  },
+  "halite": {
+   "script": "tools/aad_build/dump_halite_oracle_golden.py",
+   "ok": true,
+   "outputs": {
+    "halite_filt_ref.npy": "6c14576b3c9db91ec12ace1b13f71e5f0d6da13abbf1930969ead9dade7e43fd",
+    "halite_emb_ref.npy": "b6e0127cf4615596873cc803f8c369a0e89a8115d68ceaab3dac28c7e984ef05",
+    "halite_feats_ref.npy": "3a04005d930e23f841f20a70bdf4c0056167f609f281142aea9f0d370137adc1",
+    "halite_ground_truth.json": "33f59d7b23bb3ad6af57f171b7f293c3e8837d65cc62a3d3f302e4ceca494eaa"
+   }
+  },
+  "cva_cal": {
+   "script": "tools/aad_build/dump_cva_golden.py",
+   "ok": true,
+   "outputs": {
+    "golden_cva_cal.json": "fc25118a8f22cb6fb79e2d57e915ebac3ab562ecdd349eece522f2475c9671e7"
+   }
+  },
+  "sleepnet": {
+   "script": "tools/aad_build/dump_sleepnet_golden.py",
+   "ok": true,
+   "outputs": {
+    "oracle_zero.json": "88c38819a74cdd5496b79e5a56ff07d105ce0171f4dcc8575de3d33ee00deb4c",
+    "oracle_zero_high_res.npy": "850013db1ca69f87848907e84c143208a2559f9befaeef2edb2e88525bf9d27e",
+    "oracle_zero_low_res.npy": "7792fb9b45a8424123326ac3504e7b1892abf2ab0634155e1bd2f64c794e467a",
+    "oracle_zero_staging_logits.npy": "2daf305a2a9a74f84de5498582eff6788dda49a2982f0192810c6e8483affe59",
+    "oracle_motion.json": "c3400330ecfcb90850673d5fcf9fed15a3124833e245124fb63fd533248cc4d6",
+    "oracle_motion_high_res.npy": "850013db1ca69f87848907e84c143208a2559f9befaeef2edb2e88525bf9d27e",
+    "oracle_motion_low_res.npy": "8b6b22dbbb3447515ec1d1255083ba843054cacc2f03ec260e46deed59049b49",
+    "oracle_motion_staging_logits.npy": "62d14401396da4d048d983ed02b3b98ed5ccf47447dfa183252777b9ef8e9f4f"
+   }
+  },
+  "bdi": {
+   "script": "tools/aad_build/dump_bdi_golden.py",
+   "ok": true,
+   "outputs": {
+    "bdi_oracle.json": "98186ea6e8ef87d04d3d1caaf0d00e014d2cd56cc194a6c4b975ae227d0de410",
+    "bdi_high_res.npy": "9c9bb59f1f08e7ca6397135638a5665549d1710aca8d85b147ffd4c20c00948a",
+    "bdi_staging_logits.npy": "aeab58f10ac818170faf49a3eca5950d62c8ffa310a8edbf0edad8d42a03a5b0",
+    "bdi_apnea_logits.npy": "b72faf98b76c210d920fca5796160d151930e56b2680690b50596c4c1f0c1e08"
+   }
+  },
+  "longnight": {
+   "script": "tools/aad_build/dump_long_night_golden.py",
+   "ok": true,
+   "outputs": {
+    "longnight_input.json": "5f664a918be611e5d77c6c7f49b603570640b5a4ec8ea94dfbd4af3d5d968967",
+    "longnight_sleepnet_high_res.npy": "ea378ad4d61bdf2e5cfaaf07c90e7d1a62df279f02cc83c674886158e4e5c51a",
+    "longnight_sleepnet_low_res.npy": "0131ee802f6aea61b40a4b95b70c4f71288ee5bd0280611afb56932a1d8d0822",
+    "longnight_sleepnet_staging_logits.npy": "349376dbd014f86b087f5bb521830cf55ff5555d80f07e27e7d59fed40595f2f",
+    "longnight_sleepnet_meta.json": "703654675386453d69152a58c4bd5c3289762654713b92e13b95b5aa639d9998",
+    "longnight_bdi_high_res.npy": "db8f30e5c03c471cae9be4958c59ee91aecdad2e91ca6631df311192d30a9f54",
+    "longnight_bdi_meta.json": "9230f86bb16f8c49352c9bed08c5f38686d5001e7c79d75338803304e94515d9"
+   }
+  },
+  "v2_input": {
+   "script": "tools/aad_build/dump_v2_input.py",
+   "ok": true,
+   "outputs": {
+    "v2/synth_night.json": "bb1a987f52e7b2047ac88d6bf7360e711ce31005993fea105271883db2ac2d85"
+   }
+  },
+  "v2_oracle": {
+   "script": "tools/aad_build/dump_v2_selfconsistency.mts",
+   "ok": true,
+   "outputs": {
+    "v2/synth_oracle.json": "5afadc5ec40260cc36b6cd29171b81ec40268b5146037d600e8a532539a40ac8"
+   }
+  },
+  "steps": {
+   "script": "tools/aad_build/dump_steps_golden.py",
+   "ok": true,
+   "outputs": {
+    "steps_golden.json": "9742eaf7d27819c771dd829e691e22f76360c9fff86652f8a364d9f4fdd72622"
+   }
+  },
+  "whr_enc": {
+   "script": "tools/aad_build/dump_whr_golden.py",
+   "ok": true,
+   "outputs": {
+    "golden_whr_encoder.json": "c9c63f10bb0521f2124ff669c713d2733a3682d170a02e44ae62be0450b57e80"
+   }
+  },
+  "whr_win": {
+   "script": "tools/aad_build/dump_whr_windows.py",
+   "ok": true,
+   "outputs": {
+    "golden_whr_windows.json": "69067cd49e5fccceaab2bb2ca47b6ad50e4345d52e8ec059f150ae6d3fcb0116"
+   }
+  },
+  "lineaa": {
+   "script": "tools/aad_build/dump_lineaa_golden.py",
+   "ok": true,
+   "outputs": {
+    "golden_lineaa.json": "454c84f03c1bd7c5f63c5d62cf18171d6caa0aa7724182bb71970f5cc8ff8b18"
+   }
+  },
+  "aad": {
+   "script": "tools/aad_build/dump_golden.py",
+   "ok": true,
+   "outputs": {
+    "golden_aad_synth.json": "e3e61684acf250771efe3d674bca529ebbfe955aebc97c9df22ce1f8c81ee277",
+    "aad_synth_predictor_raw.json": "0bb41deeb3b3b6c9d2d8cbe95f09f79bc4c5267b5e7047b39e7ad82e2b424497"
+   }
+  },
+  "histprep": {
+   "script": "tools/aad_build/dump_histprep.py",
+   "ok": true,
+   "outputs": {
+    "histprep_const.json": "c69b4f67f71062e75548df1bb3fa78e740bf148011370ad58814e2cf9eb83a31",
+    "histprep_ref.json": "27a95a8a20675eff3111d541de997d0ec0ec06e32e30f667771379f3089892aa"
+   }
+  },
+  "ee": {
+   "script": "tools/aad_build/ee_reference.py",
+   "ok": true,
+   "outputs": {
+    "golden_ee.json": "fccf9a2534a27784b7a7f8ce2632d0ccde165e397f98d9f70b3299b0565da887"
+   }
+  },
+  "awhr": {
+   "script": "tools/aad_build/dump_awhr_golden.py",
+   "ok": true,
+   "outputs": {
+    "golden_awhr.json": "4ec3909ffc7630cfaa8ac80ba3e23bdf53da86b2dbab118a3d0ae572f2f48a8a"
+   }
+  },
+  "dhrv": {
+   "script": "tools/aad_build/dump_dhrv_golden.py",
+   "ok": true,
+   "outputs": {
+    "golden_dhrv.json": "647228d87a8027a40226e37513680debe4e5a15c61a0100ec3085851e8114cad"
+   }
+  },
+  "stbase": {
+   "script": "tools/aad_build/dump_stbaselines_golden.py",
+   "ok": true,
+   "outputs": {
+    "golden_stbaselines.json": "f82d646daba428d7fc5560dedeb82075dec80f54ab96b3324a89d6d74bf8a83f"
+   }
+  },
+  "stress": {
+   "script": "tools/aad_build/dump_stress_golden.py",
+   "ok": true,
+   "outputs": {
+    "stress_golden.json": "2ac17b1cfa99c21b07e9d8fb6aa33814ae442b33b320ba6861620523e736b4eb"
+   }
+  },
+  "cumstress": {
+   "script": "tools/aad_build/cs_ref.py",
+   "ok": true,
+   "outputs": {
+    "cumstress_golden.json": "ae092189877dae20afdfff3ecdfec206794d487714fb47408241493131366c6e"
+   }
+  },
+  "resilience": {
+   "script": "tools/aad_build/dump_resilience_golden.py",
+   "ok": true,
+   "outputs": {
+    "resilience_golden.json": "f7bb625b5c2000ec55b6c298ef984031a7ddd7c593635e5cb4cd5621d54efa85"
+   }
+  },
+  "tss": {
+   "script": "tools/aad_build/dump_tss_golden.py",
+   "ok": true,
+   "outputs": {
+    "golden_tss.json": "c605c2a0c9fd93c02662993eed35e3607543a8d2fec713e1e4b6e0c710ae9824"
+   }
+  },
+  "illness": {
+   "script": "tools/aad_build/dump_illness_golden.py",
+   "ok": true,
+   "outputs": {
+    "golden_illness.json": "281c3dc55dbe04fbdc5cfaaf5b2f2a33a08c8fa932c6d120f6f52d897bf4fe27"
+   }
+  },
+  "dm": {
+   "script": "tools/aad_build/dump_dm_golden.py",
+   "ok": true,
+   "outputs": {
+    "golden_dm.json": "ec740ac587b44c24feb921c990a6fc4cd6d63b84ffcc0cc215643d08184134c5"
+   }
+  },
+  "location": {
+   "script": "tools/aad_build/dump_loc_golden.py",
+   "ok": true,
+   "outputs": {
+    "golden_location.json": "1b9b5a9e71113848fd532ebb215d0a770539abb1c8c49d886fffb233baba4b78"
+   }
+  },
+  "erholung": {
+   "script": "tools/aad_build/dump_erholung_golden.py",
+   "ok": true,
+   "outputs": {
+    "erholung_cloud.json": "3690dd2da6286261258c1cb3623b388d8533ba94233c4f4f2815ea4ca83bf197"
+   }
+  },
+  "dbfixture": {
+   "script": "tools/aad_build/dump_db_fixture.py",
+   "ok": true,
+   "outputs": {
+    "db_fixture.ndjson": "2244a45e68dcf3fea208d87f94fef42ce63941e4807bb4d3984c2542fcec6da2"
+   }
+  },
+  "anchors": {
+   "script": "tools/aad_build/dump_aad_anchors.py",
+   "ok": true,
+   "outputs": {
+    "aad_anchors.json": "149406d0895ff58c877fa5cd2b08e51446b09250c6fd710c91ab028cc09bdd35"
+   }
+  },
+  "actinfo_tab": {
+   "script": "tools/aad_build/dump_actinfo_tables.py",
+   "ok": true,
+   "outputs": {
+    "actinfo_tables.json": "3acbde65c1ec47fef54ad91a9bf5d812fff819350e2c51d3c15be6cf8f670241"
+   }
+  },
+  "actinfo": {
+   "script": "ring_reader/tools/emu/act_golden.py",
+   "ok": true,
+   "outputs": {
+    "actinfo_cases.json": "454766bfcf8e26a890ab87fe4b453dc5a39fb963d18ace7524497bf9423e36c6"
+   }
+  },
+  "act_fuzz": {
+   "script": "ring_reader/tools/emu/act_score_golden.py",
+   "ok": true,
+   "outputs": {
+    "activity_fuzz_emu.json": "aca004ba2c8931069ff7e8d75f5acb40c132dfb68283ce39e64fd500e4f7cb4b"
+   }
+  },
+  "eqdays": {
+   "script": "tools/aad_build/dump_eq_distance_days.py",
+   "ok": true,
+   "outputs": {
+    "eq_distance_days.json": "1d4350586efd035a2f91f0554272baf0a10b2893ee48504545e5a455cc2b86d5"
+   }
+  },
+  "temperature": {
+   "script": "tools/aad_build/dump_temperature_golden.py",
+   "ok": true,
+   "outputs": {
+    "nightly_temperature.json": "bb0f032ee60a75abcca2efbf3161bf1991bb47fa34d966f06df0a37586eb6511"
+   }
+  },
+  "vo2max": {
+   "script": "tools/aad_build/dump_vo2max_golden.py",
+   "ok": true,
+   "outputs": {
+    "vo2max_ukk.json": "6e5fa29bc824e1425bd362e45e26de4913ae62a8c0a07fe29105498500caf0e7"
+   }
+  }
+ }
+}

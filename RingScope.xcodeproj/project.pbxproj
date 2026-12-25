@@ -28,6 +28,7 @@
 		C72961A94D8EA5E2B113474E /* TrendChart.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B1455F483ED77C9C8A4E7E5 /* TrendChart.swift */; };
 		CC0E7E66BFF1DD468F94F966 /* RingScopeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89052F920FC1008C9C2C7318 /* RingScopeApp.swift */; };
 		D2E3D2FFE0494AA965C97E17 /* RingArchive.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D42FA6F3FED2370D53423A /* RingArchive.swift */; };
+		D8B3D61242AE5FA88833D651 /* RingClock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65B38B335BBFE44708A3C8F4 /* RingClock.swift */; };
 		E4242F7A65F04D486B7F7B50 /* RingKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FE1E0E17FE7EF9894A48028 /* RingKey.swift */; };
 		E8EE4F25B3C5A62CAC05BBDF /* LivePulse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F0309F3571643A3227A86EF /* LivePulse.swift */; };
 		E9C37E6CF582D5401A63A66B /* BatteryAlerts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DA1596C60F626A5756431A4 /* BatteryAlerts.swift */; };
@@ -58,6 +59,7 @@
 		4D7FEEEF8842877B49D7F0A6 /* RingScopeUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = RingScopeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		5F3390732D5B61219F3BE2AE /* RingMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingMetrics.swift; sourceTree = "<group>"; };
 		631422C44C3FF264DD643607 /* RingScope.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = RingScope.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		65B38B335BBFE44708A3C8F4 /* RingClock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingClock.swift; sourceTree = "<group>"; };
 		6BB5CB4065EF6BD160FFD68A /* HistoryInbox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryInbox.swift; sourceTree = "<group>"; };
 		7027E7D329EDD3DFB1C10BEB /* AccessoryAccess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessoryAccess.swift; sourceTree = "<group>"; };
 		796F593AA7FD2E2A494C2F20 /* RingScopeLayoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingScopeLayoutTests.swift; sourceTree = "<group>"; };
@@ -111,6 +113,7 @@
 				087864DF4C755F25FC1D11DC /* OpticalTrace.swift */,
 				A70ADF22D6FCFFAFE4ED18E0 /* ResetReceipt.swift */,
 				30D42FA6F3FED2370D53423A /* RingArchive.swift */,
+				65B38B335BBFE44708A3C8F4 /* RingClock.swift */,
 				0C8E164294FCC8D77BA23BA3 /* RingHistory.swift */,
 				5F3390732D5B61219F3BE2AE /* RingMetrics.swift */,
 				BB4FE3ED51ABD1A612C299C6 /* RingSession.swift */,
@@ -246,6 +249,7 @@
 				AB19BD0D4F1208F70991C642 /* OpticalWaveform.swift in Sources */,
 				22A5FD0F355678896E993E6F /* ResetReceipt.swift in Sources */,
 				D2E3D2FFE0494AA965C97E17 /* RingArchive.swift in Sources */,
+				D8B3D61242AE5FA88833D651 /* RingClock.swift in Sources */,
 				1B7C380CBC309C26F1EFAB06 /* RingHistory.swift in Sources */,
 				E4242F7A65F04D486B7F7B50 /* RingKey.swift in Sources */,
 				8EFCBBE2593B9B33676E0F38 /* RingLink.swift in Sources */,
