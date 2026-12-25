@@ -6,16 +6,16 @@ private struct MetricsCSV: FileDocument {
     static let readableContentTypes: [UTType] = [.commaSeparatedText]
     let records: [SensorRecord]
     let readings: [HeartReading]
-    let epoch: TimeInterval?
+    let clock: RingClock?
 
-    init(_ records: [SensorRecord], _ readings: [HeartReading], epoch: TimeInterval?) {
-        self.epoch = epoch
+    init(_ records: [SensorRecord], _ readings: [HeartReading], clock: RingClock?) {
+        self.clock = clock
         self.records = records
         self.readings = readings
     }
     init(configuration: ReadConfiguration) throws { throw CocoaError(.fileReadUnsupportedScheme) }
     func fileWrapper(configuration: WriteConfiguration) throws -> FileWrapper {
-        FileWrapper(regularFileWithContents: Data(SensorRecord.export(records, readings: readings, epoch: epoch).utf8))
+        FileWrapper(regularFileWithContents: Data(SensorRecord.export(records, readings: readings, clock: clock).utf8))
     }
 }
 
@@ -72,9 +72,9 @@ struct MetricView: View {
     }
 
     private func loadTrace(_ start: UInt32) throws {
-        if let store = link.archive, let epoch = store.epoch {
+        if let store = link.archive, let clock = store.clock {
             trace = try store.opticalTrace(start:start)
-            traceDate = Date(timeIntervalSince1970:epoch + Double(start)/10)
+            traceDate = clock.date(at:start)
         }
         #if DEBUG && targetEnvironment(simulator)
         previewTrace(start)
@@ -223,12 +223,12 @@ struct MetricView: View {
                 }
                 if kind != .walk {
                     if kind == .all || kind == .sensors {
-                        RecordSections(records: Array(rows.suffix(displayLimit)), readings: Array(readings.suffix(displayLimit)), epoch: link.archive?.epoch)
+                        RecordSections(records: Array(rows.suffix(displayLimit)), readings: Array(readings.suffix(displayLimit)), clock: link.archive?.clock)
                     } else if !rows.isEmpty || !readings.isEmpty {
                         Section {
                             NavigationLink {
                                 List {
-                                    RecordSections(records: Array(rows.suffix(displayLimit)), readings: Array(readings.suffix(displayLimit)), epoch: link.archive?.epoch)
+                                    RecordSections(records: Array(rows.suffix(displayLimit)), readings: Array(readings.suffix(displayLimit)), clock: link.archive?.clock)
                                 }.navigationTitle("Source records")
                             } label: { Label("Source records & CSV", systemImage: "square.and.arrow.up") }
                         }
@@ -337,7 +337,7 @@ struct MetricView: View {
                                 Text("No readings between these syncs.").foregroundStyle(.secondary)
                             }
                         }
-                        if kind != .walk { RecordSections(records: interval, readings: samples, epoch: link.archive?.epoch) }
+                        if kind != .walk { RecordSections(records: interval, readings: samples, clock: link.archive?.clock) }
                     }.navigationTitle(activity.label)
                 } label: {
                     HStack {
@@ -395,7 +395,7 @@ private struct PulseChart: View {
 struct RecordSections: View {
     let records: [SensorRecord]
     let readings: [HeartReading]
-    var epoch: TimeInterval? = nil
+    var clock: RingClock? = nil
     @State private var exporting = false
     @State private var exportError = false
     @State private var shown = 100
@@ -406,7 +406,7 @@ struct RecordSections: View {
                 Button { exporting = true } label: {
                     Label("Export CSV", systemImage: "square.and.arrow.up")
                 }.tint(mint)
-                .fileExporter(isPresented: $exporting, document: MetricsCSV(records, readings, epoch: epoch),
+                .fileExporter(isPresented: $exporting, document: MetricsCSV(records, readings, clock: clock),
                               contentType: .commaSeparatedText, defaultFilename: "RingScope.csv") { result in
                     if case .failure = result { exportError = true }
                 }
@@ -432,8 +432,8 @@ struct RecordSections: View {
                         HStack {
                             Text(record.category).font(.headline)
                             Spacer()
-                            if let epoch {
-                                Text(Date(timeIntervalSince1970: epoch + Double(record.ringTicks)/10),
+                            if let clock {
+                                Text(clock.date(at: record.ringTicks),
                                      format: .dateTime.month().day().hour().minute().second())
                                     .font(.caption).foregroundStyle(.secondary)
                             }

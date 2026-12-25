@@ -91,12 +91,12 @@ extension SensorRecord {
         return first.filter { $0 < .max && second.contains($0+1) }.count
     }
 
-    static func export(_ records: [SensorRecord], readings: [HeartReading], epoch: TimeInterval? = nil) -> String {
+    static func export(_ records: [SensorRecord], readings: [HeartReading], clock: RingClock? = nil) -> String {
         var lines = ["estimated_utc,ring_ticks_100ms,observed_utc,event_type,category,payload_hex,bpm_values"]
         for item in records {
             let tag = String(format: "0x%02X", item.type)
             let samples = item.heartRates.map(String.init).joined(separator: " ")
-            let stamp = epoch.map { Date(timeIntervalSince1970: $0+Double(item.ringTicks)/10).ISO8601Format(Date.ISO8601FormatStyle(includingFractionalSeconds: true)) } ?? ""
+            let stamp = clock.map { $0.date(at: item.ringTicks).ISO8601Format(Date.ISO8601FormatStyle(includingFractionalSeconds: true)) } ?? ""
             lines.append("\(stamp),\(item.ringTicks),,\(tag),\(item.category),0x\(item.payloadHex),\(samples)")
         }
         for reading in readings {

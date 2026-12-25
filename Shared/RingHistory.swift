@@ -21,6 +21,7 @@ struct SensorRecord: Codable, Hashable {
         case 0x59: return "Ambient"
         case 0x4a, 0x67, 0x68, 0x81: return "Optical"
         case 0x5d: return "HRV"
+        case 0x45 where stopsClock: return "Ring state"
         case 0x6e, 0x6f, 0x70, 0x77, 0x7b, 0x7c, 0x8b: return "Oxygen sensing"
         default: return "Other"
         }

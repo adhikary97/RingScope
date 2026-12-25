@@ -383,7 +383,7 @@ func testStepEstimates() throws {
     // Simulate an existing v1 archive, with no step series yet.
     var old: OpaquePointer?
     precondition(sqlite3_open(root.appending(path:"RingHistory/03.sqlite").path, &old) == SQLITE_OK)
-    precondition(sqlite3_exec(old,"DELETE FROM points WHERE channel=17; PRAGMA user_version=1;",nil,nil,nil)==SQLITE_OK)
+    precondition(sqlite3_exec(old,"DELETE FROM points WHERE channel=17; ALTER TABLE mapping DROP COLUMN first_tick; PRAGMA user_version=1;",nil,nil,nil)==SQLITE_OK)
     sqlite3_close(old)
     for _ in 0..<2 {
         let db = try RingArchive(id, directory:root)
@@ -697,3 +697,88 @@ func testDashboardPreviews() throws {
 }
 try testDashboardPreviews()
 print("Compact charts, preserved gaps, full days, weighted averages and earlier workout detail passed")
+
+// A dead battery freezes the ring's ticks. This one lost ten hours.
+func check(_ passed: Bool, line: Int = #line) { precondition(passed, "Line \(line)") }
+
+func testStoppedClock() throws {
+    let root = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
+    defer { try? FileManager.default.removeItem(at: root) }
+    let id = Data([77]), origin = 1_800_000_000.0, stopped = 36_000.0
+    let shutdown = "09" + SensorRecord.hibernation
+    func at(_ tick: UInt32, _ late: Double = 0) -> Date { Date(timeIntervalSince1970: origin + late + Double(tick)/10) }
+    func save(_ db: RingArchive, _ events: [(UInt8,UInt32,String)]) throws {
+        var page = HistoryPage(start: 0)
+        for (tag, tick, body) in events {
+            let bytes = stride(from: 0, to: body.count, by: 2).map { i -> UInt8 in
+                let from = body.index(body.startIndex, offsetBy: i)
+                return UInt8(body[from..<body.index(from, offsetBy: 2)], radix: 16)!
+            }
+            let ticks = (0..<4).map { UInt8(truncatingIfNeeded: tick >> ($0*8)) }
+            try page.receive(Data([tag, UInt8(bytes.count+4)] + ticks + bytes))
+        }
+        try page.receive(Data([0x11,1,UInt8(events.count)]))
+        try db.save(page)
+    }
+    precondition(sample(0x45, shutdown).category == "Ring state")
+    precondition(sample(0x45, "0a77616b65").category == "Other")
+    do {
+        let db = try RingArchive(id, directory: root)
+        try save(db, [(0x46,1000,"b80b"),(0x81,2000,"0102030405")])
+        try db.markSynced(at: at(2000), battery: 5)
+        // A long silence alone is not evidence that the clock stopped.
+        try db.markSynced(at: at(2000, 7200), battery: 4)
+        precondition(db.clock?.segments == [.init(first: 0, origin: origin)])
+        try save(db, [(0x46,3000,"b80b"),(0x45,4000,shutdown),(0x46,5000,"6810"),(0x81,6000,"0102030405")])
+        for _ in 0..<2 { try db.markSynced(at: at(6000, stopped), battery: 80) }
+        // Later syncs, including a second shutdown without a stop, add nothing.
+        try save(db, [(0x45,7000,shutdown),(0x46,8000,"6810")])
+        try db.markSynced(at: at(8000, stopped + 60), battery: 80)
+    }
+    let db = try RingArchive(id, directory: root)
+    guard let clock = db.clock else { preconditionFailure("No clock") }
+    precondition(clock.segments == [.init(first: 0, origin: origin), .init(first: 4001, origin: origin + stopped)])
+    precondition(clock.date(at: 4000) == at(4000) && clock.date(at: 4001) == at(4001, stopped))
+    let before = DateInterval(start: at(0), end: at(4500)), after = DateInterval(start: at(4500, stopped), end: at(9000, stopped))
+    let all = DateInterval(start: at(0), end: at(9000, stopped))
+    try check(db.records(in: before).map(\.ringTicks) == [1000,2000,3000,4000])
+    try check(db.records(in: after).map(\.ringTicks) == [5000,6000,7000,8000])
+    try check(db.records(in: DateInterval(start: at(4500), end: at(0, stopped))).isEmpty)
+    try check(db.records(in: all, limit: 5).map(\.ringTicks) == [4000,5000,6000,7000,8000])
+    try check(db.opticalStarts(in: all) == [6000,2000] && db.opticalStarts(in: before) == [2000])
+    // 30 °C before the stop, 42 °C after. No bucket falls in the missing hours.
+    let day = try db.trend(.temperature, horizon: .day, end: at(9000, stopped))
+    precondition(day.count == 4 && day.value == 36 && day.low == 30 && day.high == 42)
+    precondition(day.points.allSatisfy { $0.date < at(9000) || $0.date > at(0, stopped) })
+    // Both sides of the stop share this bucket, so they must be combined.
+    let year = try db.trend(.temperature, horizon: .year, end: at(9000, stopped))
+    precondition(year.points.count == 1 && year.count == 4 && year.value == 36)
+    try check(db.calibrateSteps(in: all, measured: 100) == nil)
+    precondition(SensorRecord.export([sample(0x46,"b80b")], readings: [], clock: clock).contains("2027-01-15T08:"))
+}
+try testStoppedClock()
+
+func testClockUpgrade() throws {
+    let folder = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
+    defer { try? FileManager.default.removeItem(at: folder) }
+    let time = Date(timeIntervalSince1970: 1_800_000_000)
+    do {
+        let db = try RingArchive(Data([9]), directory: folder)
+        var page = HistoryPage(start: 0)
+        try page.receive(Data([0x46,6,100,0,0,0,0xb8,0x0b,0x11,1,1]))
+        try db.save(page)
+        try db.markSynced(at: time, battery: 50)
+    }
+    // Restore the version 3 table shipped in earlier builds.
+    var old: OpaquePointer?
+    precondition(sqlite3_open(folder.appending(path: "RingHistory/09.sqlite").path, &old) == SQLITE_OK)
+    precondition(sqlite3_exec(old, "ALTER TABLE mapping DROP COLUMN first_tick; PRAGMA user_version=3", nil, nil, nil) == SQLITE_OK)
+    sqlite3_close(old)
+    for _ in 0..<2 {
+        let db = try RingArchive(Data([9]), directory: folder)
+        precondition(db.clock?.date(at: 100) == time)
+        try check(db.trend(.temperature, horizon: .hour, end: time.addingTimeInterval(60)).value == 30)
+    }
+}
+try testClockUpgrade()
+print("Stopped ring clock, quiet ring, merged buckets, limits and version 3 upgrade passed")
