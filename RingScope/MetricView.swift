@@ -333,7 +333,7 @@ struct MetricView: View {
                             let steps = try? link.archive?.estimatedSteps(in: activity)
                             LabeledContent("Estimated steps", value: steps?.formatted() ?? "—")
                             PulseChart(records: interval)
-                            if interval.isEmpty && samples.isEmpty {
+                            if interval.allSatisfy({ $0.category == "Other" }) && samples.isEmpty {
                                 Text("No readings between these syncs.").foregroundStyle(.secondary)
                             }
                         }

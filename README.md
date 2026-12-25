@@ -94,7 +94,7 @@ The [event layouts](https://github.com/ringverse/protocol/blob/main/oura/events/
 | Blood oxygen | Experimental overnight percentages | Also accessible through Sleep. A recording mode alone provides no measurement. |
 | Optical pulse | Capture counts and a waveform for each decodable recording | Drag to inspect a sample in raw counts and use the arrows by its time to move between recordings. |
 | Other sensors | Feature markers | Ambient, optical and related packets are available in the raw list. |
-| Raw records | Saved events, feature markers and CSV or database export | Radio diagnostics are excluded. Original sensor payloads remain available for later analysis. |
+| Raw records | Saved events, feature markers and CSV or database export | Only Bluetooth link diagnostics (0x5B) are excluded. Event types without a display category, such as wear state, time sync and activity summary records, are listed as Other and keep their original payload for later analysis. These can include debug text and, if the ring sends it, the profile record (age, weight, sex and height). |
 
 Average plots weight by the number of usable samples. Total plots sum observed values. Empty periods stay empty. A comparison needs at least three populated bins in both windows. Check coverage before comparing totals, especially during the first days of use. The thin vertical marks on average plots show the within-bin range. A bin is centered on the time axis. The graph records packet times, without inventing individual beat timestamps.
 

@@ -30,6 +30,8 @@ struct SensorRecord: Codable, Hashable {
 struct HistoryPage {
     enum Fault: Error, Equatable { case malformed, authenticationRequired, limit }
     static let size = 128
+    // Never stored. ble_connection_ind describes the phone's radio link.
+    static let excludedTypes: Set<UInt8> = [0x5b]
     private(set) var events = 0
     private(set) var tags: [UInt8: Int] = [:]
     private(set) var records = [SensorRecord]()
@@ -79,9 +81,12 @@ struct HistoryPage {
             let ticks = number(b, index+2)
             guard ticks >= start else { continue }
             lastTick = max(ticks, lastTick ?? 0)
+            // The checkpoint moves past this event either way, so anything
+            // left out here is lost once the ring overwrites it.
+            guard !Self.excludedTypes.contains(tag) else { continue }
             let hex = b[(index+6)..<next].map { String(format: "%02x", $0) }.joined()
             let record = SensorRecord(ringTicks: ticks, type: tag, payloadHex: hex)
-            if record.category != "Other" { records.append(record) }
+            records.append(record)
         }
     }
 

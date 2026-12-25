@@ -95,6 +95,25 @@ var lockedPage = HistoryPage(start: 0)
 do { try lockedPage.receive(Data([47,2,47,1])); preconditionFailure("locked page accepted") }
 catch HistoryPage.Fault.authenticationRequired {}
 print("History tests passed")
+// A page moves the checkpoint past every event, so a type dropped here is
+// lost once it is older than the short overlap that syncs repeat.
+func testEventRetention() throws {
+    var page = HistoryPage(start: 0)
+    for tag in UInt8(0x41)...0x8b { try page.receive(Data([tag,5,tag,0,0,0,1])) }
+    try page.receive(Data([0x11,1,75]))
+    let kept = Set(page.records.map(\.type))
+    precondition(Set(UInt8(0x41)...0x8b).subtracting(kept) == [0x5b], "Discarded a ring event")
+    let root = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
+    defer { try? FileManager.default.removeItem(at: root) }
+    let db = try RingArchive(Data([53]), directory: root)
+    try db.save(page)
+    let stored = try db.records()
+    precondition(stored.count == 74 && stored.filter { $0.type == 0x53 }.map(\.payloadHex) == ["01"])
+    precondition(SensorRecord.csv(stored).contains("83,0x53,Other,0x01"))
+}
+try testEventRetention()
+print("Unrecognized event retention passed")
+
 precondition(SensorRecord.csv(history.records).hasSuffix("305419896,0x46,Temperature,0x010203040506"))
 
 func sample(_ type: UInt8, _ hex: String) -> SensorRecord {

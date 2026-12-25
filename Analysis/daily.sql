@@ -8,7 +8,7 @@ WITH series(code, name, units, is_total) AS (
            (7,'Bedtime windows','minutes',1), (8,'Sleep period HR','bpm',0),
            (9,'Breathing rate','breaths/min',0), (10,'HRV','ms',0),
            (11,'Activity','estimated MET',0), (13,'Sleep movement','counts',0),
-           (14,'Oxygen','percent',0), (15,'Sensor records','events',1),
+           (14,'Oxygen','percent',0), (15,'Records saved','events',1),
            (16,'Feature markers','events',1), (17,'Estimated steps','steps',1)
 ), optical_starts AS (
     -- Count the start once even for recordings spanning local midnight.

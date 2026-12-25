@@ -621,7 +621,7 @@ private struct Dashboard: View {
                             List { RecordSections(records: link.rawRecords, readings: link.heartReadings) }
                                 .navigationTitle("Raw records")
                         }
-                    } header: { Text("Recent sensor records") }
+                    } header: { Text("Recent ring records") }
                     footer: { Text("Showing up to 1,000 recent records. Open Raw records on the dashboard for the full history.") }
                 }
                 Section("Bluetooth session") {
